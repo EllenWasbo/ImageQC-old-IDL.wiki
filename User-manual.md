@@ -19,4 +19,4 @@ text
 to
 test
 with
-## <a id='kick'></a>Kick-start guide
+## <a id="kick"></a>Kick-start guide
