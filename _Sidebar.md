@@ -1,5 +1,6 @@
 * [Getting started](https://github.com/EllenWasbo/ImageQC/wiki/Getting-started)
+* [Planned fixes and functionalities](https://github.com/EllenWasbo/ImageQC/wiki/Getting-started)
 * User manual
- * Marking images (X)
- * Sentering
- * Exporting results
+ * [Marking images (X)](https://github.com/EllenWasbo/ImageQC/wiki/Getting-started)
+ * [Sentering](https://github.com/EllenWasbo/ImageQC/wiki/Getting-started)
+ * [Exporting results](https://github.com/EllenWasbo/ImageQC/wiki/Getting-started)
