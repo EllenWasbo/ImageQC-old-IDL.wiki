@@ -1,3 +1,5 @@
 Welcome to the ImageQC wiki!
 
 Use the sidebar to navigate to the different wiki-pages.
+
+![](https://cloud.githubusercontent.com/assets/16964680/12798266/bae10f8e-cac8-11e5-9dc5-182a22abf630.png)
