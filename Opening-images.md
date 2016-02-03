@@ -1,0 +1,1 @@
+To open images, you can use either the 
