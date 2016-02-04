@@ -4,5 +4,5 @@
 * User manual
  * [Opening images](https://github.com/EllenWasbo/ImageQC/wiki/Opening-images)
  * [Marking images (X)](https://github.com/EllenWasbo/ImageQC/wiki/Marking-images-(X))
- * [Sentering](https://github.com/EllenWasbo/ImageQC/wiki/Getting-started)
- * [Exporting results](https://github.com/EllenWasbo/ImageQC/wiki/Getting-started)
+ * [Centering](https://github.com/EllenWasbo/ImageQC/wiki/Centering)
+ * Exporting results
