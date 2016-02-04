@@ -1,4 +1,4 @@
-You are welcome to contribute to this Project and improve the code or simply by reporting errors.
+You are welcome to contribute to this Project and improve the code or simply by reporting errors and wishes by adding comments as [issues](https://github.com/EllenWasbo/ImageQC/issues).
 
 ### How to run the execuatble ImageQC without coding skills
 Download [ImageQC.zip](https://www.dropbox.com/s/mrz46mwp78fr46x/ImageQC.zip?dl=0)
