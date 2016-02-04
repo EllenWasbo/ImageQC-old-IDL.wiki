@@ -1,4 +1,4 @@
-## Getting Started
+You are welcome to contribute to this Project and improve the code or simply by reporting errors.
 
 ### How to run the execuatble ImageQC without coding skills
 Download [ImageQC.zip](https://www.dropbox.com/s/mrz46mwp78fr46x/ImageQC.zip?dl=0)
