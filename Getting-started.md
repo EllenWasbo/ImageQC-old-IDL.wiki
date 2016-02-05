@@ -1,8 +1,9 @@
 You are welcome to contribute to this Project and improve the code or simply by reporting errors and wishes by adding comments as [issues](https://github.com/EllenWasbo/ImageQC/issues).
 
+The software is licensed under the terms of [GPL v2](http://choosealicense.com/licenses/gpl-2.0/) which include the text 'BECAUSE THE PROGRAM IS LICENSED FREE OF CHARGE, THERE IS NO WARRANTY FOR THE PROGRAM .... THE ENTIRE RISK AS TO THE QUALITY AND PERFORMANCE OF THE PROGRAM IS WITH YOU'. I can promise to do my best, though.
+
 ### How to run the execuatble ImageQC without coding skills
-Download [ImageQC.zip](https://www.dropbox.com/s/mrz46mwp78fr46x/ImageQC.zip?dl=0)
-Unzip and run ImageQC.exe.
+Download [ImageQC.zip](https://www.dropbox.com/s/mrz46mwp78fr46x/ImageQC.zip?dl=0), unzip and run ImageQC.exe.
 It is recommended to use [RenameDICOM](https://www.dropbox.com/s/koib0v1v6czgkrh/RenameDICOM.zip?dl=0) to rename DICOM files that have cryptic filenames. With RenameDICOM you can set a naming-convention based on parameters from the DICOM header.
 
 **If running exe files are prohibited by your system:**
