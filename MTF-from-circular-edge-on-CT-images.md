@@ -1,27 +1,30 @@
 _References:_
 
 Principle based on:
-* [Baer R.L., The Circular-edge Spatial Frequency Response Test, SPIE Proc 5294 (2003)](
+* [_Baer R.L., The Circular-edge Spatial Frequency Response Test, SPIE Proc 5294 (2003)_](
 http://www.kilopixel.net/publications/EI5294-11.pdf)
 
-Read more here about use of this principle for CT phantoms and iterative reconstructions:
-* [Richard et al, Towards task-based assessment of CT performance, Med Phys 39:7 (2012), pp4115-22
-](http://www.ncbi.nlm.nih.gov/pubmed/22830744)
-* [Takenaga et al, MTF measurement of CT images by use of a circular edge method with a logistic curve-fitting technique, Radiol Phys Technol (2015) 8:53-59](http://www.ncbi.nlm.nih.gov/pubmed/25142743)
+Read about others implementation of this principle for CT phantoms and iterative reconstructions:
+* [_Richard et al, Towards task-based assessment of CT performance, Med Phys 39:7 (2012), pp4115-22
+_](http://www.ncbi.nlm.nih.gov/pubmed/22830744)
+* [_Takenaga et al, MTF measurement of CT images by use of a circular edge method with a logistic curve-fitting technique, Radiol Phys Technol (2015) 8:53-59_](http://www.ncbi.nlm.nih.gov/pubmed/25142743)
 
+## MTF from circular edge in ImageQC
 To minimize noise in the MTF measurements there are several options that all can be used alone or in combination in ImageQC:
-* Sampling from more than one slice
-* Curvefitting of a smoothed LSF and subsequent correction of this smoothing
-* Removing noise from the tails of LSF
+* [Sampling from more than one slice](https://github.com/EllenWasbo/ImageQC/wiki/MTF-from-circular-edge-on-CT-images#sampling-from-more-than-one-slice)
+* [Curvefitting of a smoothed LSF and subsequent correction of this smoothing](https://github.com/EllenWasbo/ImageQC/wiki/MTF-from-circular-edge-on-CT-images/_edit#curvefitting-of-lsf)
+* [Removing noise from the tails of LSF](https://github.com/EllenWasbo/ImageQC/wiki/MTF-from-circular-edge-on-CT-images/_edit#removing-noise-from-the-tails-of-lsf)
 
-## Sampling from more than one slice
+If you have a cylinder of air ar cylinder in air: Note that when you have a very noise image and/or edge enhancement you might get a cutoff in your signal for pixels supposed to have values lower than -1024. Watch the sorted pixel values to detect truncated signal and don't use the results. The LSF will be asymmetric, though fitted to a symmetric double gaussian. The MTF will be underestimated.
+
+### Sampling from more than one slice
 Data from all marked images (X) or all images (if none marked) are sampled together. If you want MTF slice by slice you will need to repeat for each image and keep only one image marked at the time. (For NM there is an option 3d which let you decide wether the calculations should be done for each slice separately or in combination. This option might be added to CT mode too some time.) 
 
 Be aware that a cylinder should be accurately aligned with the central axis when sampling from many images. A misalignement might blur the total MTF. Watch the overlayed x/y profiles to detect a skew.
 
-## Curvefitting of LSF
+### Curvefitting of LSF
 The ESF is smoothed by a gaussian smoothing filter (hardcoded at the moment with sigma equal to half the original pixelsize). Then the LSF will be fitted to a double gaussian (it is double to allow for edge enhancement). The MTF is calculated from the fourier transform of this double gaussian function and corrected by the fourier of the smoothing filter. Compare the gaussian fit with the smoothed LSF to verify the fit (plotting LSF). Compare the gaussian MTF to the discrete MTF to verify the gaussian MTF. A difference might reflect a incorrect fit or a successful noise-reduction.
 
-## Removing noise from the tails of LSF
+### Removing noise from the tails of LSF
 This will only affect the discrete MTF as the smoothed LSF used for the gaussian fit will not be affected by this option. To remove noise from the tails of the discrete LSF one can fade out and cut the curve. The curve starts to fade out a distance A*FWHM from the center of LSF and fades gradually off an additional distance B*FWHM. A and B is set by the user. For relatively sharp filters I have good experience With A=2 and B=1.
 
