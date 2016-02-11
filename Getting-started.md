@@ -4,7 +4,7 @@ The software is licensed under the terms of [GPL v2](http://choosealicense.com/l
 
 ### How to run the execuatble ImageQC without coding skills
 Download [ImageQC.zip](https://dl.orangedox.com/RrIGbHgV8D0SVPWJF9), unzip and run ImageQC.exe.
-It is recommended to use [RenameDICOM](https://dl.orangedox.com/6D6H4saLV97jWG7zkE) to rename DICOM files that have cryptic filenames. With RenameDICOM you can set a naming-convention based on parameters from the DICOM header.
+It is recommended to use [RenameDICOM](https://github.com/EllenWasbo/RenameDICOM/wiki) to rename DICOM files that have cryptic filenames. With RenameDICOM you can set a naming-convention based on parameters from the DICOM header. Download [RenameDICOM.zip](https://dl.orangedox.com/6D6H4saLV97jWG7zkE).
 
 **If running exe files are prohibited by your system:**
 If you have IDL installed on your computer (I guess IDL VM will be sufficient) you can simply run the ImageQC.sav instead.  The only thing the .exe file does is to run the ImageQC.sav.
