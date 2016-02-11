@@ -5,8 +5,7 @@ Principle based on:
 http://www.kilopixel.net/publications/EI5294-11.pdf)
 
 Read about others implementation of this principle for CT phantoms and iterative reconstructions:
-* [_Richard et al, Towards task-based assessment of CT performance, Med Phys 39:7 (2012), pp4115-22
-_](http://www.ncbi.nlm.nih.gov/pubmed/22830744)
+* [_Richard et al, Towards task-based assessment of CT performance, Med Phys 39:7 (2012), pp4115-22_](http://www.ncbi.nlm.nih.gov/pubmed/22830744)
 * [_Takenaga et al, MTF measurement of CT images by use of a circular edge method with a logistic curve-fitting technique, Radiol Phys Technol (2015) 8:53-59_](http://www.ncbi.nlm.nih.gov/pubmed/25142743)
 
 ## MTF from circular edge in ImageQC
