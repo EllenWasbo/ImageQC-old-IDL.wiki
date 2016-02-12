@@ -1,4 +1,4 @@
-Welcome to the ImageQC wiki!
+ImageQC - Quality Control for medical imaging
 
 Use the sidebar to navigate to the different wiki-pages.
 
