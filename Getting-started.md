@@ -1,6 +1,8 @@
-You are welcome to contribute to this Project and improve the code or simply by reporting errors and wishes by adding comments as [issues](https://github.com/EllenWasbo/ImageQC/issues).
+You are welcome to contribute to this project and improve the code or simply by reporting errors and wishes by adding comments as [issues](https://github.com/EllenWasbo/ImageQC/issues).
 
 The software is licensed under the terms of [GPL v2](http://choosealicense.com/licenses/gpl-2.0/) which include the text 'BECAUSE THE PROGRAM IS LICENSED FREE OF CHARGE, THERE IS NO WARRANTY FOR THE PROGRAM .... THE ENTIRE RISK AS TO THE QUALITY AND PERFORMANCE OF THE PROGRAM IS WITH YOU'. I can promise to do my best, though.
+
+The project is coded in IDLv8.3+.
 
 ### How to run the execuatble ImageQC without coding skills
 Download [ImageQC.zip](https://dl.orangedox.com/RrIGbHgV8D0SVPWJF9), unzip and run ImageQC.exe.
