@@ -4,7 +4,7 @@ The software is licensed under the terms of [GPL v2](http://choosealicense.com/l
 
 The project is coded in IDLv8.3+.
 
-### How to run the execuatble ImageQC without coding skills
+### How to run the executable ImageQC without coding skills
 Download [ImageQC.zip](https://dl.orangedox.com/RrIGbHgV8D0SVPWJF9), unzip and run ImageQC.exe.
 It is recommended to use [RenameDICOM](https://github.com/EllenWasbo/RenameDICOM/wiki) to rename DICOM files that have cryptic filenames. With RenameDICOM you can set a naming-convention based on parameters from the DICOM header. Download [RenameDICOM.zip](https://dl.orangedox.com/6D6H4saLV97jWG7zkE).
 
