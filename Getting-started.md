@@ -10,7 +10,7 @@ It is recommended to use [RenameDICOM](https://github.com/EllenWasbo/RenameDICOM
 
 **If running exe files are prohibited by your system:**
 If you have IDL installed on your computer (I guess IDL VM will be sufficient) you can simply run the ImageQC.sav instead.  The only thing the .exe file does is to run the ImageQC.sav.
-If you don't have IDL, I guess you have to contact your local system admin to prepare a distribution for you.
+If you don't have IDL, I guess you have to contact your local system admin to prepare a distribution of ImageQC.exe for you.
 
 When I upgrade the software it will normally be enough to replace ImageQC.sav.
  
