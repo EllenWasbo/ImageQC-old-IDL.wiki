@@ -4,4 +4,4 @@ To open images, you can use either of the two open buttons.
 
 ![Open button](https://github.com/EllenWasbo/ImageQC/blob/master/images/open.bmp) gives you the standard option to select file(s) from one folder.
 
-![Open from multiple folders](https://github.com/EllenWasbo/ImageQC/blob/master/images/open.bmp) gives you the option to select a folder with subfolders that contain DICOM images. After selecting the main-folder you get a new window where you can select the subfolders where you want to open all DICOM images.
+![Open from multiple folders](https://github.com/EllenWasbo/ImageQC/blob/master/images/openM.bmp) gives you the option to select a folder with subfolders that contain DICOM images. After selecting the main-folder you get a new window where you can select the subfolders where you want to open all DICOM images.
