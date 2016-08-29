@@ -1,10 +1,13 @@
+General functionalities
  * [Opening images](https://github.com/EllenWasbo/ImageQC/wiki/Opening-images)
  * [Marking images (X)](https://github.com/EllenWasbo/ImageQC/wiki/Marking-images-(X))
  * [Centering](https://github.com/EllenWasbo/ImageQC/wiki/Centering)
  * [Exporting results](https://github.com/EllenWasbo/ImageQC/wiki/Exporting-results)
 
+Modality specific tests
  * [CT tests](https://github.com/EllenWasbo/ImageQC/wiki/CT-tests)
  * [X-ray tests](https://github.com/EllenWasbo/ImageQC/wiki/Xray-tests)
  * [NM tests](https://github.com/EllenWasbo/ImageQC/wiki/NM-tests)
 
+Algorithms
  * [MTF](https://github.com/EllenWasbo/ImageQC/wiki/MTF)
