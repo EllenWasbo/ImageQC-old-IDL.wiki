@@ -7,4 +7,5 @@
  * [Centering](https://github.com/EllenWasbo/ImageQC/wiki/Centering)
  * [Exporting results](https://github.com/EllenWasbo/ImageQC/wiki/Exporting-results)
  * [CT tests](https://github.com/EllenWasbo/ImageQC/wiki/CT-tests)
+ * [Xray tests](https://github.com/EllenWasbo/ImageQC/wiki/Xray-tests)
  * [MTF](https://github.com/EllenWasbo/ImageQC/wiki/MTF)
