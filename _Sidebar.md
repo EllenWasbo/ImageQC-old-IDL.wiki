@@ -6,4 +6,5 @@
  * [Marking images (X)](https://github.com/EllenWasbo/ImageQC/wiki/Marking-images-(X))
  * [Centering](https://github.com/EllenWasbo/ImageQC/wiki/Centering)
  * [Exporting results](https://github.com/EllenWasbo/ImageQC/wiki/Exporting-results)
+ * [CT tests](https://github.com/EllenWasbo/ImageQC/wiki/CT-tests)
  * [MTF](https://github.com/EllenWasbo/ImageQC/wiki/MTF)
