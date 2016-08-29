@@ -2,14 +2,17 @@
 
 ## Linear dimensions
 CatPhan module CTP401 or CTP404 is used to measure the distance between the air and Teflon rods. The actual distance is 50mm. Also the diagonal distance is calculated (actual distance=sqrt(2*50mm^2)=70.71mm).
+
 <img src="https://cloud.githubusercontent.com/assets/16964680/18046981/bd037616-6dda-11e6-951f-c2cc329daabc.png" width="150">
 
 ## Homogeneity
 Mean value and standard deviation is calculated for one central and four periferal circular ROIs. The ROI radius and position can be edited.
+
 <img src="https://cloud.githubusercontent.com/assets/16964680/18046983/bd06d450-6dda-11e6-8c93-97d8611f53c7.png" width="150">
 
 ## Noise
 Mean value and standard deviation is calculated for one central, circular ROI. The radius can be edited.
+
 <img src="https://cloud.githubusercontent.com/assets/16964680/18046985/bd0e1eae-6dda-11e6-9db6-e4ec152938f8.png" width="150">
 
 ## MTF
@@ -21,15 +24,18 @@ Define a specific ROI using the IDL ROI tool. When you close the ROI tool minimu
 
 ## CT number linearity
 Calculate mean value in 8 ROIs based on CatPhan 600 (CTP404 module). The mean values are plotted against relative mass density to calculate R^2. For other configurations of the sensitometry samples the naming, position and density can be changed in the file data/CTlinearity.csv.
+
 <img src="https://cloud.githubusercontent.com/assets/16964680/18046982/bd03693c-6dda-11e6-8ec2-9a76cfdf85f5.png" width="128">
 
 ## Slice thickness
 ### Axial
 CTP401/CTP404 and CTP682 have 23deg wire ramps to measure slice thickness for axial sequences. CTP682 (CatPhan 700) have only two horisontal ramps. Ignore the vertical results for this module.
+
 <img src="https://cloud.githubusercontent.com/assets/16964680/18046984/bd070060-6dda-11e6-8253-90989e5012fe.png" width="150">
 
 ### Helical
 CTP591 have beaded ramps to measure slice thickness for helical series. The distance to these beaded ramps are for now hard coded. I'm not sure if this will work for CTP682 (CatPhan 700) or others. In that case use the Issues option to tell me about it.
+
 <img src="https://cloud.githubusercontent.com/assets/16964680/18046980/bd02eb7e-6dda-11e6-8b7a-31266aa496de.png" width="150">
 
 ## FWHM
