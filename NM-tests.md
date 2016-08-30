@@ -10,6 +10,8 @@
 ## Energy spectrum
 Probably for Siemens e-cam/symbia only: Load text file (.txt) with energy curve to calculate the energy resolution.
 
+The energy resolution is calculated based on an interpolated curve or a gaussian fit to the measurements. Typically the interpolated curve have a higher maximum than the gaussian fit. This will affect the half-max value and thus the FWHM value and finally the energy resolution.
+
 ## Uniformity
 Calculate mean and standard deviation for a central and four periferal circular ROIs.
 
