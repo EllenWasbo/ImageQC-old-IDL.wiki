@@ -27,7 +27,7 @@ Mean value and standard deviation is calculated for one central, circular ROI. T
 ## MTF
 MTF can be calculated from
 * Bead
-(* Wire - not ready yet, but the code is practically finished, though not verified)
+* (Wire - not ready yet, but the code is practically finished, though not verified)
 * [Circular edge](https://github.com/EllenWasbo/ImageQC/wiki/MTF-from-circular-edge-on-CT-images)
 
 ## NPS
