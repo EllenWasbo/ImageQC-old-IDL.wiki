@@ -7,5 +7,5 @@ Current Version: 1.001
 * Added label with number of loaded files
 
 ## Version history
-1.0:   actually many subversions
-1.001: Published 12.12.2016 (Version logging starts)
+* 1.0:   actually many subversions
+* 1.001: Published 12.12.2016 (Version logging starts)
