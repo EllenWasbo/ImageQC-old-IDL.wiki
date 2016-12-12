@@ -3,6 +3,7 @@
 * LSF cut tails gradually for all modes (like for CT mode)
 
 ## Planned new functions
-* Slice thickness for helical scan (CT)
 * Personal preferences: default values, export floating numbers with . or , ++
-* NM: image fusion tests for SPECT/CT, PET/CT
+* NM: 
+   * image fusion tests for SPECT/CT, PET/CT
+   * more PET tests
