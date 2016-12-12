@@ -25,6 +25,10 @@ Mean value and standard deviation is calculated for one central, circular ROI. T
 <img src="https://cloud.githubusercontent.com/assets/16964680/18046985/bd0e1eae-6dda-11e6-9db6-e4ec152938f8.png" width="150">
 
 ## MTF
+MTF can be calculated from
+* Bead
+(* Wire - not ready yet, but the code is practically finished, though not verified)
+* Circular edge
 
 ## NPS
 
