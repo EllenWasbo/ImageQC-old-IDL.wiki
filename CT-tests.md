@@ -36,9 +36,9 @@ MTF can be calculated from
 Define a specific ROI using the IDL ROI tool. When you close the ROI tool minimum, maximum, average and standard deviation within the ROI will be calculated for all (marked) images. 
 
 ## CT number linearity
-Calculate mean value in 8 ROIs based on CatPhan 600 (CTP404 module). The mean values are plotted against relative mass density to calculate R^2. For other configurations of the sensitometry samples the naming, position and density can be changed in the file data/CTlinearity.csv.
+Calculate mean value in user-defined ROIs. The material, size, position and density can be set by the user. The mean values are plotted against the user-defined density. The defined positions sets a search ROI and then the center of the cylinders is fine-tuned. This fine-tuning can optionally be avoided.
 
-<img src="https://cloud.githubusercontent.com/assets/16964680/18046982/bd03693c-6dda-11e6-8ec2-9a76cfdf85f5.png" width="170">
+<img src="https://cloud.githubusercontent.com/assets/16964680/21609481/f3d5682e-d1c2-11e6-9f7d-ac953ce54cbe.png" width="170">
 
 ## Slice thickness
 ### Axial
