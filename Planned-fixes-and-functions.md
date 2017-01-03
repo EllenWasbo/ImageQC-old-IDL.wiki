@@ -1,5 +1,4 @@
 ## Fixes
-* CT linearity ROIs more robust placement and more flexible for other phantoms than CatPhan
 * LSF cut tails gradually for all modes (like for CT mode)
 
 ## Planned new functions
