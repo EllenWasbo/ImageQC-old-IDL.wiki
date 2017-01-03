@@ -31,6 +31,7 @@ MTF can be calculated from
 * [Circular edge](https://github.com/EllenWasbo/ImageQC/wiki/MTF-from-circular-edge-on-CT-images)
 
 ## NPS
+<img src="https://cloud.githubusercontent.com/assets/16964680/21609611/b2184a2c-d1c3-11e6-9cc1-a24fb4444c2e.png" width="170">
 
 ## ROI
 Define a specific ROI using the IDL ROI tool. When you close the ROI tool minimum, maximum, average and standard deviation within the ROI will be calculated for all (marked) images. 
