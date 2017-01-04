@@ -8,6 +8,7 @@ Modality specific tests
  * [CT tests](https://github.com/EllenWasbo/ImageQC/wiki/CT-tests)
  * [X-ray tests](https://github.com/EllenWasbo/ImageQC/wiki/Xray-tests)
  * [NM tests](https://github.com/EllenWasbo/ImageQC/wiki/NM-tests)
+ * [PET tests](https://github.com/EllenWasbo/ImageQC/wiki/PET-tests)
 
 Algorithms
  * [MTF](https://github.com/EllenWasbo/ImageQC/wiki/MTF)
