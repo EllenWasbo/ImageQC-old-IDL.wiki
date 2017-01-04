@@ -9,11 +9,6 @@
 * [Slice thickness](https://github.com/EllenWasbo/ImageQC/wiki/CT-tests#slice-thickness)
 * [FWHM](https://github.com/EllenWasbo/ImageQC/wiki/CT-tests#fwhm)
 
-## Linear dimensions
-CatPhan module CTP401 or CTP404 is used to measure the distance between the air and Teflon rods. The actual distance is 50mm. Also the diagonal distance is calculated (actual distance=sqrt(2*50mm^2)=70.71mm).
-
-<img src="https://cloud.githubusercontent.com/assets/16964680/21636878/ae323f98-d264-11e6-9920-aebe280e8e88.png" width="200">
-
 ## Homogeneity
 Mean value and standard deviation is calculated for one central and four periferal circular ROIs. The ROI radius and position can be edited.
 
@@ -23,18 +18,6 @@ Mean value and standard deviation is calculated for one central and four perifer
 Mean value and standard deviation is calculated for one central, circular ROI. The radius can be edited.
 
 <img src="https://cloud.githubusercontent.com/assets/16964680/18046985/bd0e1eae-6dda-11e6-9db6-e4ec152938f8.png" width="200">
-
-## MTF
-MTF can be calculated from
-* Bead
-* (Wire - not ready yet, but the code is practically finished, though not verified)
-* [Circular edge](https://github.com/EllenWasbo/ImageQC/wiki/MTF-from-circular-edge-on-CT-images)
-
-## NPS
-<img src="https://cloud.githubusercontent.com/assets/16964680/21609611/b2184a2c-d1c3-11e6-9cc1-a24fb4444c2e.png" width="200">
-
-## ROI
-Define a specific ROI using the IDL ROI tool. When you close the ROI tool minimum, maximum, average and standard deviation within the ROI will be calculated for all (marked) images. 
 
 ## CT number linearity
 Calculate mean value in user-defined ROIs. The material, size, position and density can be set by the user. The mean values are plotted against the user-defined density. The defined positions sets a search ROI and then the center of the cylinders is fine-tuned. This fine-tuning can optionally be avoided.
@@ -51,5 +34,25 @@ CTP401/CTP404 and CTP682 have 23deg wire ramps to measure slice thickness for ax
 CTP591 have beaded ramps to measure slice thickness for helical series. The distance to these beaded ramps are for now hard coded. I'm not sure if this will work for CTP682 (CatPhan 700) or others. In that case use the Issues option to tell me about it.
 
 <img src="https://cloud.githubusercontent.com/assets/16964680/18046980/bd02eb7e-6dda-11e6-8b7a-31266aa496de.png" width="200">
+
+## Linear dimensions
+CatPhan module CTP401 or CTP404 is used to measure the distance between the air and Teflon rods. The actual distance is 50mm. Also the diagonal distance is calculated (actual distance=sqrt(2*50mm^2)=70.71mm).
+
+<img src="https://cloud.githubusercontent.com/assets/16964680/21636878/ae323f98-d264-11e6-9920-aebe280e8e88.png" width="200">
+
+## MTF
+MTF can be calculated from
+* Bead
+* (Wire - not ready yet, but the code is practically finished, though not verified)
+* [Circular edge](https://github.com/EllenWasbo/ImageQC/wiki/MTF-from-circular-edge-on-CT-images)
+
+## NPS
+Noise Power Spectrum is calculated from ROIs at a given distance from center. See fx ICRU87 for more details on how this is calculated. The user can set the ROI size, number of ROIs and distance from center. The user can also add smoothing to the NPS curve (careful) and set the sampling frequncy of the curve. There is also an option to plot the average of NPS for all slices or to have the results slice by slice
+<img src="https://cloud.githubusercontent.com/assets/16964680/21609611/b2184a2c-d1c3-11e6-9cc1-a24fb4444c2e.png" width="200">
+
+## ROI
+Define a specific ROI using the IDL ROI tool. When you close the ROI tool minimum, maximum, average and standard deviation within the ROI will be calculated for all (marked) images. 
+
+
 
 ## FWHM
