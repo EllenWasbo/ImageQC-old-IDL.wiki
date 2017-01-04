@@ -1,12 +1,13 @@
 # Summary of CT tests
-* [Linear dimensions](https://github.com/EllenWasbo/ImageQC/wiki/CT-tests#linear-dimensions)
+
 * [Homogeneity](https://github.com/EllenWasbo/ImageQC/wiki/CT-tests#homogeneity)
 * [Noise](https://github.com/EllenWasbo/ImageQC/wiki/CT-tests#noise)
+* [CT number linearity](https://github.com/EllenWasbo/ImageQC/wiki/CT-tests#ct-number-linearity)
+* [Slice thickness](https://github.com/EllenWasbo/ImageQC/wiki/CT-tests#slice-thickness)
+* [Linear dimensions](https://github.com/EllenWasbo/ImageQC/wiki/CT-tests#linear-dimensions)
 * [MTF](https://github.com/EllenWasbo/ImageQC/wiki/CT-tests#mtf)
 * [NPS](https://github.com/EllenWasbo/ImageQC/wiki/CT-tests#nps)
 * [Userdefined ROI](https://github.com/EllenWasbo/ImageQC/wiki/CT-tests#roi)
-* [CT number linearity](https://github.com/EllenWasbo/ImageQC/wiki/CT-tests#ct-number-linearity)
-* [Slice thickness](https://github.com/EllenWasbo/ImageQC/wiki/CT-tests#slice-thickness)
 * [FWHM](https://github.com/EllenWasbo/ImageQC/wiki/CT-tests#fwhm)
 
 ## Homogeneity
@@ -53,6 +54,6 @@ Noise Power Spectrum is calculated from ROIs at a given distance from center. Se
 ## ROI
 Define a specific ROI using the IDL ROI tool. When you close the ROI tool minimum, maximum, average and standard deviation within the ROI will be calculated for all (marked) images. 
 
-
-
 ## FWHM
+This is a test that is inheritaged from DNR (Oslo, Norway). The code is based on PSF.pro & CALCULATE_LSF_LIST.pro developed by Arne Skretting, Wibeke Nordhøy, Alise Larsen and Kristine Eldevik.
+Set the senter in the tungsten bead typically With FOV 100mm. FWHM is calculated from the avarege of 10 pixelrows. The area used to calculate the background value is visualized for verification.
