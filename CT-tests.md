@@ -17,7 +17,7 @@ CatPhan module CTP401 or CTP404 is used to measure the distance between the air 
 ## Homogeneity
 Mean value and standard deviation is calculated for one central and four periferal circular ROIs. The ROI radius and position can be edited.
 
-<img src="https://cloud.githubusercontent.com/assets/16964680/18046983/bd06d450-6dda-11e6-8c93-97d8611f53c7.png" width="200">
+<img src="https://cloud.githubusercontent.com/assets/16964680/21637006/48736c26-d265-11e6-954f-eddab3698f7c.png" width="200">
 
 ## Noise
 Mean value and standard deviation is calculated for one central, circular ROI. The radius can be edited.
