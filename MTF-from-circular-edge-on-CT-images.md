@@ -1,3 +1,6 @@
+##The technique in a few Words
+The principle of MTF from slanted edge frequently used for xray images is used to obtain presampling by sorting the pixel values by its distance to the edge. The same presampling effect can be obtained from a circular edge by sorting the pixel values by distance to the center of the circle. For CT this is convenient as CatPhan contain cylindrical sensitometric targets. Also, as described by [_Richard et al_](http://www.ncbi.nlm.nih.gov/pubmed/22830744), for iterative reconstruction the MTF is dependent on contrast and thus this technique can be used to explore this dependency.
+
 _References:_
 
 Principle based on:
@@ -9,12 +12,14 @@ Read about others implementation of this principle for CT phantoms and iterative
 * [_Takenaga et al, MTF measurement of CT images by use of a circular edge method with a logistic curve-fitting technique, Radiol Phys Technol (2015) 8:53-59_](http://www.ncbi.nlm.nih.gov/pubmed/25142743)
 
 ## MTF from circular edge in ImageQC
+
 To minimize noise in the MTF measurements there are several options that all can be used alone or in combination in ImageQC:
 * [Sampling from more than one slice](https://github.com/EllenWasbo/ImageQC/wiki/MTF-from-circular-edge-on-CT-images#sampling-from-more-than-one-slice)
 * [Curvefitting of a smoothed LSF and subsequent correction of this smoothing](https://github.com/EllenWasbo/ImageQC/wiki/MTF-from-circular-edge-on-CT-images/_edit#curvefitting-of-lsf)
 * [Removing noise from the tails of LSF](https://github.com/EllenWasbo/ImageQC/wiki/MTF-from-circular-edge-on-CT-images/_edit#removing-noise-from-the-tails-of-lsf)
 
-If you have a cylinder of air or cylinder in air: Note that when you have a very noisy image and/or edge enhancement you might get a cutoff in your signal for pixels supposed to have values lower than -1024. Watch the sorted pixel values to detect truncated signal and don't use the results. The LSF will be asymmetric, though fitted to a symmetric double gaussian. The MTF will be underestimated.
+Warning:
+With a cylinder of air or cylinder in air: Note that With a very noisy image and/or edge enhancement you might get a cutoff in your signal for pixels supposed to have values lower than -1024. Watch the sorted pixel values to detect truncated signal and don't use the results. The LSF will be asymmetric, though fitted to a symmetric double gaussian. The MTF will be underestimated.
 
 ### Sampling from more than one slice
 Data from all marked images (X) or all images (if none marked) are sampled together. If you want MTF slice by slice you will need to repeat for each image and keep only one image marked at the time. (For NM there is an option 3d which let you decide wether the calculations should be done for each slice separately or in combination. This option might be added to CT mode too some time.) 
