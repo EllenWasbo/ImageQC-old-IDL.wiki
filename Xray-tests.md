@@ -13,12 +13,22 @@ Finds mean value of circular ROI. This can be used to plot as function of dose t
 ## Homogeneity
 Circular ROIs are placed in center of image and in center of each quadrant where mean and standard deviation is calculated.
 
+![xhomog](https://cloud.githubusercontent.com/assets/16964680/21641493/78a48792-d27c-11e6-8f04-b6d6bb06a1f4.png)
+
 ## Noise
 A rectangle covering 90 % of the image is used as the ROI to calculated mean and standard deviation. The standard deviations is a measure of the noise in the image.
 
+![xnoise](https://cloud.githubusercontent.com/assets/16964680/21641498/7cbb0676-d27c-11e6-886c-f5ba74360679.png)
+
 ## MTF
+MTF is calculated from slanted edge. To minimize effect of noise the LSF can be fitted to a gaussian or exponential. The discrete MTF is still visualized to evaluate how well the fitting works. Also the tails of the LSF can be cut to reduce noise outside the edge in addition to set a narrow ROI width (slanted edge may restrict the narrowing of the ROI).
+
+![xmtf](https://cloud.githubusercontent.com/assets/16964680/21641502/81d7ede0-d27c-11e6-8f4c-9513fffb8f56.png)
 
 ## NPS
+Calculate noise power spectrum and optionally variance image.
+
+![xnps](https://cloud.githubusercontent.com/assets/16964680/21641500/7f72892a-d27c-11e6-8ba7-2cd1b9882058.png)
 
 ## ROI
 Define a ROI as desired using the IDL ROI tool. Probably not working very well for X-ray images as they tend to be larger than the screen. Try using the ROI option in the iImage tool (the first button on the toolbar below the sentering of image section). 
