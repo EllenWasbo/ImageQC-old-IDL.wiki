@@ -21,4 +21,4 @@ A rectangle covering 90 % of the image is used as the ROI to calculated mean and
 ## NPS
 
 ## ROI
-Define a ROI as desired using the IDL ROI tool. Probably not working very well for X-ray images as they tent to be larger than the screen. Try using the ROI option in the iImage tool (the first button on the toolbar below the sentering of image section). 
+Define a ROI as desired using the IDL ROI tool. Probably not working very well for X-ray images as they tend to be larger than the screen. Try using the ROI option in the iImage tool (the first button on the toolbar below the sentering of image section). 
