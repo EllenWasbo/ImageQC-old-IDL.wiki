@@ -12,7 +12,7 @@
 ## Linear dimensions
 CatPhan module CTP401 or CTP404 is used to measure the distance between the air and Teflon rods. The actual distance is 50mm. Also the diagonal distance is calculated (actual distance=sqrt(2*50mm^2)=70.71mm).
 
-<img src="https://cloud.githubusercontent.com/assets/16964680/18046981/bd037616-6dda-11e6-951f-c2cc329daabc.png" width="200">
+<img src="https://cloud.githubusercontent.com/assets/16964680/21636878/ae323f98-d264-11e6-9920-aebe280e8e88.png" width="200">
 
 ## Homogeneity
 Mean value and standard deviation is calculated for one central and four periferal circular ROIs. The ROI radius and position can be edited.
