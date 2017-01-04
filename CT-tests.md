@@ -12,17 +12,17 @@
 ## Linear dimensions
 CatPhan module CTP401 or CTP404 is used to measure the distance between the air and Teflon rods. The actual distance is 50mm. Also the diagonal distance is calculated (actual distance=sqrt(2*50mm^2)=70.71mm).
 
-<img src="https://cloud.githubusercontent.com/assets/16964680/18046981/bd037616-6dda-11e6-951f-c2cc329daabc.png" width="170">
+<img src="https://cloud.githubusercontent.com/assets/16964680/18046981/bd037616-6dda-11e6-951f-c2cc329daabc.png" width="200">
 
 ## Homogeneity
 Mean value and standard deviation is calculated for one central and four periferal circular ROIs. The ROI radius and position can be edited.
 
-<img src="https://cloud.githubusercontent.com/assets/16964680/18046983/bd06d450-6dda-11e6-8c93-97d8611f53c7.png" width="170">
+<img src="https://cloud.githubusercontent.com/assets/16964680/18046983/bd06d450-6dda-11e6-8c93-97d8611f53c7.png" width="200">
 
 ## Noise
 Mean value and standard deviation is calculated for one central, circular ROI. The radius can be edited.
 
-<img src="https://cloud.githubusercontent.com/assets/16964680/18046985/bd0e1eae-6dda-11e6-9db6-e4ec152938f8.png" width="170">
+<img src="https://cloud.githubusercontent.com/assets/16964680/18046985/bd0e1eae-6dda-11e6-9db6-e4ec152938f8.png" width="200">
 
 ## MTF
 MTF can be calculated from
@@ -31,7 +31,7 @@ MTF can be calculated from
 * [Circular edge](https://github.com/EllenWasbo/ImageQC/wiki/MTF-from-circular-edge-on-CT-images)
 
 ## NPS
-<img src="https://cloud.githubusercontent.com/assets/16964680/21609611/b2184a2c-d1c3-11e6-9cc1-a24fb4444c2e.png" width="170">
+<img src="https://cloud.githubusercontent.com/assets/16964680/21609611/b2184a2c-d1c3-11e6-9cc1-a24fb4444c2e.png" width="200">
 
 ## ROI
 Define a specific ROI using the IDL ROI tool. When you close the ROI tool minimum, maximum, average and standard deviation within the ROI will be calculated for all (marked) images. 
@@ -39,17 +39,17 @@ Define a specific ROI using the IDL ROI tool. When you close the ROI tool minimu
 ## CT number linearity
 Calculate mean value in user-defined ROIs. The material, size, position and density can be set by the user. The mean values are plotted against the user-defined density. The defined positions sets a search ROI and then the center of the cylinders is fine-tuned. This fine-tuning can optionally be avoided.
 
-<img src="https://cloud.githubusercontent.com/assets/16964680/21609481/f3d5682e-d1c2-11e6-9f7d-ac953ce54cbe.png" width="170">
+<img src="https://cloud.githubusercontent.com/assets/16964680/21609481/f3d5682e-d1c2-11e6-9f7d-ac953ce54cbe.png" width="200">
 
 ## Slice thickness
 ### Axial
 CTP401/CTP404 and CTP682 have 23deg wire ramps to measure slice thickness for axial sequences. CTP682 (CatPhan 700) have only two horisontal ramps. Ignore the vertical results for this module.
 
-<img src="https://cloud.githubusercontent.com/assets/16964680/18046984/bd070060-6dda-11e6-8253-90989e5012fe.png" width="170">
+<img src="https://cloud.githubusercontent.com/assets/16964680/18046984/bd070060-6dda-11e6-8253-90989e5012fe.png" width="200">
 
 ### Helical
 CTP591 have beaded ramps to measure slice thickness for helical series. The distance to these beaded ramps are for now hard coded. I'm not sure if this will work for CTP682 (CatPhan 700) or others. In that case use the Issues option to tell me about it.
 
-<img src="https://cloud.githubusercontent.com/assets/16964680/18046980/bd02eb7e-6dda-11e6-8b7a-31266aa496de.png" width="170">
+<img src="https://cloud.githubusercontent.com/assets/16964680/18046980/bd02eb7e-6dda-11e6-8b7a-31266aa496de.png" width="200">
 
 ## FWHM
