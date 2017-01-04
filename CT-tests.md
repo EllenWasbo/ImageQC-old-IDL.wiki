@@ -22,7 +22,7 @@ Mean value and standard deviation is calculated for one central, circular ROI. T
 ## CT number linearity
 Calculate mean value in user-defined ROIs. The material, size, position and density can be set by the user. The mean values are plotted against the user-defined density. The defined positions sets a search ROI and then the center of the cylinders is fine-tuned. This fine-tuning can optionally be avoided.
 
-<img src="https://cloud.githubusercontent.com/assets/16964680/21609481/f3d5682e-d1c2-11e6-9f7d-ac953ce54cbe.png" width="200">
+<img src="https://cloud.githubusercontent.com/assets/16964680/21638714/d65c4164-d26c-11e6-8010-84e4f420fc99.png" width="200">
 
 ## Slice thickness
 ### Axial
