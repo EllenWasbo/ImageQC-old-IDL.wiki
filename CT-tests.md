@@ -57,3 +57,4 @@ Define a specific ROI using the IDL ROI tool. When you close the ROI tool minimu
 ## FWHM
 This is a test that is inheritaged from DNR (Oslo, Norway). The code is based on PSF.pro & CALCULATE_LSF_LIST.pro developed by Arne Skretting, Wibeke Nordhøy, Alise Larsen and Kristine Eldevik.
 Set the senter in the tungsten bead typically With FOV 100mm. FWHM is calculated from the avarege of 10 pixelrows. The area used to calculate the background value is visualized for verification.
+<img src="https://cloud.githubusercontent.com/assets/16964680/21641192/99adee58-d27a-11e6-9997-afde1ea34ea9.png" width="200">
