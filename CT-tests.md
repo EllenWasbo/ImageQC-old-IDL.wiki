@@ -48,7 +48,8 @@ MTF can be calculated from
 * [Circular edge](https://github.com/EllenWasbo/ImageQC/wiki/MTF-from-circular-edge-on-CT-images)
 
 ## NPS
-Noise Power Spectrum is calculated from ROIs at a given distance from center. See fx ICRU87 for more details on how this is calculated. The user can set the ROI size, number of ROIs and distance from center. The user can also add smoothing to the NPS curve (careful) and set the sampling frequncy of the curve. There is also an option to plot the average of NPS for all slices or to have the results slice by slice
+Noise Power Spectrum is calculated from ROIs at a given distance from center. See fx ICRU87 for more details on how this is calculated. The user can set the ROI size, number of ROIs and distance from center. The user can also add smoothing to the NPS curve (careful) and set the sampling frequncy of the curve. There is also an option to plot the average of NPS for all slices or to have the results slice by Slice.
+
 <img src="https://cloud.githubusercontent.com/assets/16964680/21609611/b2184a2c-d1c3-11e6-9cc1-a24fb4444c2e.png" width="200">
 
 ## ROI
@@ -57,4 +58,5 @@ Define a specific ROI using the IDL ROI tool. When you close the ROI tool minimu
 ## FWHM
 This is a test that is inheritaged from DNR (Oslo, Norway). The code is based on PSF.pro & CALCULATE_LSF_LIST.pro developed by Arne Skretting, Wibeke Nordhøy, Alise Larsen and Kristine Eldevik.
 Set the senter in the tungsten bead typically With FOV 100mm. FWHM is calculated from the avarege of 10 pixelrows. The area used to calculate the background value is visualized for verification.
+
 <img src="https://cloud.githubusercontent.com/assets/16964680/21641192/99adee58-d27a-11e6-9997-afde1ea34ea9.png" width="200">
