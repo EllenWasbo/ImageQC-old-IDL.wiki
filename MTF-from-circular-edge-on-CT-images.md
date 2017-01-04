@@ -11,15 +11,12 @@ Read about others implementation of this principle for CT phantoms and iterative
 * [_Richard et al, Towards task-based assessment of CT performance, Med Phys 39:7 (2012), pp4115-22_](http://www.ncbi.nlm.nih.gov/pubmed/22830744)
 * [_Takenaga et al, MTF measurement of CT images by use of a circular edge method with a logistic curve-fitting technique, Radiol Phys Technol (2015) 8:53-59_](http://www.ncbi.nlm.nih.gov/pubmed/25142743)
 
-## MTF from circular edge in ImageQC
+## Minimizing noise in ImageQC
 
-To minimize noise in the MTF measurements there are several options that all can be used alone or in combination in ImageQC:
+To minimize noise in the MTF measurements from circular edge there are several options that all can be used alone or in combination:
 * [Sampling from more than one slice](https://github.com/EllenWasbo/ImageQC/wiki/MTF-from-circular-edge-on-CT-images#sampling-from-more-than-one-slice)
 * [Curvefitting of a smoothed LSF and subsequent correction of this smoothing](https://github.com/EllenWasbo/ImageQC/wiki/MTF-from-circular-edge-on-CT-images/_edit#curvefitting-of-lsf)
 * [Removing noise from the tails of LSF](https://github.com/EllenWasbo/ImageQC/wiki/MTF-from-circular-edge-on-CT-images/_edit#removing-noise-from-the-tails-of-lsf)
-
-Warning:
-With a cylinder of air or cylinder in air: Note that With a very noisy image and/or edge enhancement you might get a cutoff in your signal for pixels supposed to have values lower than -1024. Watch the sorted pixel values to detect truncated signal and don't use the results. The LSF will be asymmetric, though fitted to a symmetric double gaussian. The MTF will be underestimated.
 
 ### Sampling from more than one slice
 Data from all marked images (X) or all images (if none marked) are sampled together. If you want MTF slice by slice you will need to repeat for each image and keep only one image marked at the time. (For NM there is an option 3d which let you decide wether the calculations should be done for each slice separately or in combination. This option might be added to CT mode too some time.) 
@@ -31,4 +28,8 @@ The edge spread function (ESF) is smoothed by a gaussian smoothing filter (hardc
 
 ### Removing noise from the tails of LSF
 To remove noise from the tails of the discrete LSF one can fade out and cut the curve. The curve starts to fade out a distance (A x FWHM) from the center of LSF and fades gradually off an additional distance (B x FWHM). A and B is set by the user. For relatively sharp filters I have good experience With A=2 and B=1.
+
+##Warning
+With a cylinder of air or cylinder in air: Note that With a very noisy image and/or edge enhancement you might get a cutoff in your signal for pixels supposed to have values lower than -1024. Watch the sorted pixel values to detect truncated signal and don't use the results. The LSF will be asymmetric, though fitted to a symmetric double gaussian. The MTF will be underestimated.
+
 
