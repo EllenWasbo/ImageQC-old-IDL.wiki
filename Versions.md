@@ -10,20 +10,20 @@
 * Added label with number of loaded files
 
 ## Fixes Version 1.002:
-###General
+### General
 * Problem with some DICOM tags saved as 8 byte array, converted to float
 * Function to get zpos of all marked images getZposMarked(struct, marked)
 
-###CT
+### CT
 * Changed order of CT tests
 * Changed CT linearity (CT number) to be more custimizable with userdefined table of materials and positions.
 * Changed CT homogeneity table to show mean values for all ROIs, not difference from center for the peripheral ROIs. Added also plot of the mean values.
 * MTF table values from gaussian MTF (if available)	
 
-###Xray
+### Xray
 * MTF(X ray) ignored possible frames>1 for DICOM images - fixed
 
-###PET
+### PET
 Added PET tests: 
 * Crosscalibration
 * Uniformity (similar to CT homogeneity, but calculate difference between slices rather than standard deviation for ROIs)
