@@ -8,4 +8,4 @@ The "Get center" button gives the opportunity to search for the centerposition b
 
 The "Set center" button sets the center to the position of your last mouseclick in the image.
 
-![](https://cloud.githubusercontent.com/assets/16964680/21636639/ba3b23d2-d263-11e6-9c21-b39fdd481a87.png)
+![](https://cloud.githubusercontent.com/assets/16964680/25075279/47aafe92-2311-11e7-8b94-7d0bc49052bd.png)
