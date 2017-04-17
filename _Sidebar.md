@@ -7,6 +7,7 @@
  * [Marking images (X)](https://github.com/EllenWasbo/ImageQC/wiki/Marking-images-(X))
  * [Centering](https://github.com/EllenWasbo/ImageQC/wiki/Centering)
  * [Exporting results](https://github.com/EllenWasbo/ImageQC/wiki/Exporting-results)
+ * [Configuring default parameters](https://github.com/EllenWasbo/ImageQC/wiki/Configuring-default-parameters)
  * [CT tests](https://github.com/EllenWasbo/ImageQC/wiki/CT-tests)
  * [Xray tests](https://github.com/EllenWasbo/ImageQC/wiki/Xray-tests)
  * [NM tests](https://github.com/EllenWasbo/ImageQC/wiki/NM-tests)
