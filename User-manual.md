@@ -3,6 +3,7 @@ General functionalities
  * [Marking images (X)](https://github.com/EllenWasbo/ImageQC/wiki/Marking-images-(X))
  * [Centering](https://github.com/EllenWasbo/ImageQC/wiki/Centering)
  * [Exporting results](https://github.com/EllenWasbo/ImageQC/wiki/Exporting-results)
+ * [Configuring default parameters](https://github.com/EllenWasbo/ImageQC/wiki/Configuring-default-parameters)
 
 Modality specific tests
  * [CT tests](https://github.com/EllenWasbo/ImageQC/wiki/CT-tests)
