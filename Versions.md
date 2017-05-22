@@ -1,36 +1,29 @@
 ## Version history
 * 1.0:   actually many subversions
-* 1.001: Published 12.12.2016 (Version logging starts)
+* [1.001: Published 12.12.2016] (Version logging starts)
 * [1.002: Published 03.01.2017](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-1002)
 * [1.1: Published 17.04.2017](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-11)
+* [1.101: Published 22.05.2017](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-)
 
-## Fixes Version 1.001:
-* CT number linearity - X/YSTYLE 2 instead of 1 to better visualize all datapoints
-* Error on missing (empty) STP when calculating NPS
-* Masking zero frequency on NPS image display to better visualize the rest of the image.
-* Added label with number of loaded files
-
-## Fixes Version 1.002:
-### General
-* Problem with some DICOM tags saved as 8 byte array, converted to float
-* Function to get zpos of all marked images getZposMarked(struct, marked)
-
+## Fixes Version 1.101:
+###General
+* Bugfixes avoiding program crashes
+	
 ### CT
-* Changed order of CT tests
-* Changed CT linearity (CT number) to be more custimizable with userdefined table of materials and positions.
-* Changed CT homogeneity table to show mean values for all ROIs, not difference from center for the peripheral ROIs. Added also plot of the mean values.
-* MTF table values from gaussian MTF (if available)	
-
+* Fixed: Updating ROI when switching between ramp or beaded ramp for slicethickness.
+	
 ### Xray
-* MTF(X ray) ignored possible frames>1 for DICOM images - fixed
+* Variance image removed from NPS test and added as a separate test. Added editable ROI size for variance calculation.
 
 ### PET
-Added PET tests: 
-* Crosscalibration
-* Uniformity (similar to CT homogeneity, but calculate difference between slices rather than standard deviation for ROIs)
+* Reads out more DICOM tags (injected dose and injection time)
+* Added Recovery Coefficient test. Still under construction. Pr se only max value in spheres found.
 
 
 ## Fixes Version 1.1:
+Quite a rebuild from previous versions: Not enough to just replace ImageQC.sav. 
+To keep default values established in config file. Save a backup of the config file (\data\config.dat) before replacing the program. To restore this config file use File->Restore default values from backup config file.
+
 ### General
 * Improved layout.
      * Plot using more modern functions. These plots can also be edited.
@@ -56,4 +49,29 @@ Added PET tests:
 
 ### PET
 * Crosscalibration and uniformity-test fixed and verified using real data.
+
+## Fixes Version 1.002:
+### General
+* Problem with some DICOM tags saved as 8 byte array, converted to float
+* Function to get zpos of all marked images getZposMarked(struct, marked)
+
+### CT
+* Changed order of CT tests
+* Changed CT linearity (CT number) to be more custimizable with userdefined table of materials and positions.
+* Changed CT homogeneity table to show mean values for all ROIs, not difference from center for the peripheral ROIs. Added also plot of the mean values.
+* MTF table values from gaussian MTF (if available)	
+
+### Xray
+* MTF(X ray) ignored possible frames>1 for DICOM images - fixed
+
+### PET
+Added PET tests: 
+* Crosscalibration
+* Uniformity (similar to CT homogeneity, but calculate difference between slices rather than standard deviation for ROIs)
+
+## Fixes Version 1.001:
+* CT number linearity - X/YSTYLE 2 instead of 1 to better visualize all datapoints
+* Error on missing (empty) STP when calculating NPS
+* Masking zero frequency on NPS image display to better visualize the rest of the image.
+* Added label with number of loaded files
 
