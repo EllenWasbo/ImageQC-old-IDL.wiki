@@ -6,7 +6,7 @@
 * [1.101: Published 22.05.2017](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-1101)
 
 ## Fixes Version 1.101:
-###General
+### General
 * Bugfixes avoiding program crashes
 	
 ### CT
