@@ -4,6 +4,18 @@
 * [1.002: Published 03.01.2017](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-1002)
 * [1.1: Published 17.04.2017](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-11)
 * [1.101: Published 22.05.2017](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-1101)
+* [1.102: Published 15.06.2017](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-1102)
+
+## Fixes Version 1.102:
+### General
+* Bugfixes avoiding program crashes
+* Changed collected date info from study date to acquistion date
+	
+### NM
+* Added MTF from edge (ongoing project)
+
+### PET
+* Update on Recovery Coefficient test.
 
 ## Fixes Version 1.101:
 ### General
