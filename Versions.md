@@ -5,6 +5,14 @@
 * [1.1: Published 17.04.2017](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-11)
 * [1.101: Published 22.05.2017](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-1101)
 * [1.102: Published 15.06.2017](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-1102)
+* [1.103: Published 04.08.2017](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-1103)
+
+## Fixes Version 1.103:
+### CT
+* Fixed some issues on adding more ROIs to the CT Number test.
+
+### PET
+* Fixed error in cross-calibration showing -1 instead of mean of means
 
 ## Fixes Version 1.102:
 ### General
