@@ -6,6 +6,25 @@
 * [1.101: Published 22.05.2017](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-1101)
 * [1.102: Published 15.06.2017](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-1102)
 * [1.103: Published 04.08.2017](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-1103)
+* [1.200: Published 25.10.2017](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-1200)
+
+## Fixes Version 1.200:
+### General
+*Working on QuickTest option. Numbered tests available for QuickTest which means that a set of tests can be performed with one click and results can be exported as a set. Per se only available for Xray.
+*Added 3d visualization through slicer3 IDL widget application. Not very intuitive to use. Some help can be found here from page 43 further http://www.geo.mtu.edu/geoschem/docs/IDL_Manuals/IMAGE%20PROCESSING.pdf 
+*Added movie visualization option. All images (if same size) shown with a user specified frame duration).
+*Saving structure of image(s) and header-info possible from the File menu to be able to edit files in IDL.
+*Added possibility to edit header-info fx to add missing values like pixel size which is important for most of the tests.
+*Acq.Date no longer mandatory in DICOM files.
+
+### Xray
+*Added Exposure Index as separate "test" to extract EI values from DICOM header for selected files
+*Ready for QuickTest
+*MTF calculation more robust on noise and angulation when finding the edge.
+
+### NM
+*Fixed bug importing images with more than one energywindow
+*Added FWHM/FWTM from final gaussian MTF for line and edge options
 
 ## Fixes Version 1.103:
 ### CT
