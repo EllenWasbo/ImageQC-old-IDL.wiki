@@ -4,6 +4,7 @@ General functionalities
  * [Centering](https://github.com/EllenWasbo/ImageQC/wiki/Centering)
  * [Exporting results](https://github.com/EllenWasbo/ImageQC/wiki/Exporting-results)
  * [Configuring default parameters](https://github.com/EllenWasbo/ImageQC/wiki/Configuring-default-parameters)
+ * [Saving and manipulating .dat files]https://github.com/EllenWasbo/ImageQC/wiki/Saving-and-manipulating-.dat-files
 
 Modality specific tests
  * [CT tests](https://github.com/EllenWasbo/ImageQC/wiki/CT-tests)
