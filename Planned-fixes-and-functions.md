@@ -1,8 +1,8 @@
 ## Fixes
+* Better suitability for smaller screens (laptop) and dual screen functionality.
 * LSF cut tails gradually for all modes (like for CT mode)
 
 ## Planned new functions
-* NM: 
-   * image fusion tests for SPECT/CT, PET/CT
-   * more PET tests
-* Autoreporting - especially CatPhan tests
+* QuickTest functionality also for CT
+* image fusion tests for SPECT/CT, PET/CT
+
