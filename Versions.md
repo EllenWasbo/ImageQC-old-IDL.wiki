@@ -7,7 +7,7 @@
 * [1.102: Published 15.06.2017](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-1102)
 * [1.103: Published 04.08.2017](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-1103)
 * [1.200: Published 25.10.2017](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-1200)
-* [1.300: Published 27???.03.2018](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-1300)
+* [1.300: Published 27???.03.2018](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-1300) Coming soon
 
 ## Fixes Version 1.300
 ### General
