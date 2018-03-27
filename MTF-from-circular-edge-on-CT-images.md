@@ -1,6 +1,6 @@
-* [The technique in a few Words](https://github.com/EllenWasbo/ImageQC/wiki/MTF-from-circular-edge-on-CT-images/_edit#the-technique-in-a-few-words)
-* [Minimizing noise in ImageQC](https://github.com/EllenWasbo/ImageQC/wiki/MTF-from-circular-edge-on-CT-images/_edit#minimizing-noise-in-imageqc)
-* [Warning air and high noise](https://github.com/EllenWasbo/ImageQC/wiki/MTF-from-circular-edge-on-CT-images/_edit#warning)
+* [The technique in a few Words](https://github.com/EllenWasbo/ImageQC/wiki/MTF-from-circular-edge-on-CT-images#the-technique-in-a-few-words)
+* [Minimizing noise in ImageQC](https://github.com/EllenWasbo/ImageQC/wiki/MTF-from-circular-edge-on-CT-images#minimizing-noise-in-imageqc)
+* [Warning air and high noise](https://github.com/EllenWasbo/ImageQC/wiki/MTF-from-circular-edge-on-CT-images#warning)
 
 ## The technique in a few Words
 The principle of MTF from slanted edge frequently used for xray images is used to obtain presampling by sorting the pixel values by its distance to the edge. The same presampling effect can be obtained from a circular edge by sorting the pixel values by distance to the center of the circle. For CT this is convenient as CatPhan contain cylindrical sensitometric targets. Also, as described by [_Richard et al_](http://www.ncbi.nlm.nih.gov/pubmed/22830744), for iterative reconstruction the MTF is dependent on contrast and thus this technique can be used to explore this dependency.
