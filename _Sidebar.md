@@ -4,7 +4,7 @@
 * [Versions](https://github.com/EllenWasbo/ImageQC/wiki/Versions)
 * [User manual](https://github.com/EllenWasbo/ImageQC/wiki/User-manual)
  * [Open DICOM images](https://github.com/EllenWasbo/ImageQC/wiki/Open-DICOM-images)
- * [Marking images (X)](https://github.com/EllenWasbo/ImageQC/wiki/Marking-images-(X))
+ * [Marking images (X)](https://github.com/EllenWasbo/ImageQC/wiki/Marking-images)
  * [Centering](https://github.com/EllenWasbo/ImageQC/wiki/Centering)
  * [Exporting results](https://github.com/EllenWasbo/ImageQC/wiki/Exporting-results)
  * [Configuring default parameters](https://github.com/EllenWasbo/ImageQC/wiki/Configuring-default-parameters)
