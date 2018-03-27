@@ -4,10 +4,10 @@ The structure with the selected header info can be saved together with the image
 * When the user have reasons to save single images from a multiframe DICOM file.
 
 The structure is saved using the following command:
-`SAVE, imageQCmatrix, FILENAME='.....dat'`
+`SAVE, imageQCmatrix, FILENAME='<filename>.dat'`
 
 To restore this structure using IDL you can use this command:
-`RESTORE, '.....dat'`
+`RESTORE, '<filename>.dat'`
 
 This function will show the content of the structure:
 `HELP, imageQCmatrix, /STRUCTURE`
