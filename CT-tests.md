@@ -1,12 +1,15 @@
 # Summary of CT tests
 
+With QuickTest option:
 * [Homogeneity](https://github.com/EllenWasbo/ImageQC/wiki/CT-tests#homogeneity)
 * [Noise](https://github.com/EllenWasbo/ImageQC/wiki/CT-tests#noise)
-* [CT number linearity](https://github.com/EllenWasbo/ImageQC/wiki/CT-tests#ct-number-linearity)
 * [Slice thickness](https://github.com/EllenWasbo/ImageQC/wiki/CT-tests#slice-thickness)
-* [Linear dimensions](https://github.com/EllenWasbo/ImageQC/wiki/CT-tests#linear-dimensions)
 * [MTF](https://github.com/EllenWasbo/ImageQC/wiki/CT-tests#mtf)
+
+Without QuickTest option:
 * [NPS](https://github.com/EllenWasbo/ImageQC/wiki/CT-tests#nps)
+* [CT number linearity](https://github.com/EllenWasbo/ImageQC/wiki/CT-tests#ct-number-linearity)
+* [Linear dimensions](https://github.com/EllenWasbo/ImageQC/wiki/CT-tests#linear-dimensions)
 * [Userdefined ROI](https://github.com/EllenWasbo/ImageQC/wiki/CT-tests#roi)
 * [FWHM](https://github.com/EllenWasbo/ImageQC/wiki/CT-tests#fwhm)
 
@@ -20,11 +23,6 @@ Mean value and standard deviation is calculated for one central, circular ROI. T
 
 <img src="https://cloud.githubusercontent.com/assets/16964680/18046985/bd0e1eae-6dda-11e6-9db6-e4ec152938f8.png" width="200">
 
-## CT number linearity
-Calculate mean value in user-defined ROIs. The material, size, position and density can be set by the user. The mean values are plotted against the user-defined density. The defined positions sets a search ROI and then the center of the cylinders is fine-tuned based on the sum of all (or selected) images. This fine-tuning can optionally be avoided.
-
-<img src="https://cloud.githubusercontent.com/assets/16964680/21638714/d65c4164-d26c-11e6-8010-84e4f420fc99.png" width="200">
-
 ## Slice thickness
 ### Axial
 CTP401/CTP404 and CTP682 have 23deg wire ramps to measure slice thickness for axial sequences. CTP682 (CatPhan 700) have only two horisontal ramps. Ignore the vertical results for this module.
@@ -35,11 +33,6 @@ CTP401/CTP404 and CTP682 have 23deg wire ramps to measure slice thickness for ax
 CTP591 have beaded ramps to measure slice thickness for helical series. The distance to these beaded ramps are for now hard coded. I'm not sure if this will work for CTP682 (CatPhan 700) or others. In that case use the Issues option to tell me about it.
 
 <img src="https://cloud.githubusercontent.com/assets/16964680/18046980/bd02eb7e-6dda-11e6-8b7a-31266aa496de.png" width="200">
-
-## Linear dimensions
-CatPhan module CTP401 or CTP404 is used to measure the distance between the air and Teflon rods. The actual distance is 50mm. Also the diagonal distance is calculated (actual distance=sqrt(2*50mm^2)=70.71mm).
-
-<img src="https://cloud.githubusercontent.com/assets/16964680/21636878/ae323f98-d264-11e6-9920-aebe280e8e88.png" width="200">
 
 ## MTF
 MTF can be calculated from
@@ -53,6 +46,16 @@ Using smoothed curves for the sorted pixel values (edge spread function ESF) and
 Noise Power Spectrum is calculated from ROIs at a given distance from center. See fx ICRU87 for more details on how this is calculated. The user can set the ROI size, number of ROIs and distance from center. The user can also add smoothing to the NPS curve (careful) and set the sampling frequncy of the curve. There is also an option to plot the average of NPS for all slices or to have the results slice by Slice.
 
 <img src="https://cloud.githubusercontent.com/assets/16964680/21609611/b2184a2c-d1c3-11e6-9cc1-a24fb4444c2e.png" width="200">
+
+## CT number linearity
+Calculate mean value in user-defined ROIs. The material, size, position and density can be set by the user. The mean values are plotted against the user-defined density. The defined positions sets a search ROI and then the center of the cylinders is fine-tuned based on the sum of all (or selected) images. This fine-tuning can optionally be avoided.
+
+<img src="https://cloud.githubusercontent.com/assets/16964680/21638714/d65c4164-d26c-11e6-8010-84e4f420fc99.png" width="200">
+
+## Linear dimensions
+CatPhan module CTP401 or CTP404 is used to measure the distance between the air and Teflon rods. The actual distance is 50mm. Also the diagonal distance is calculated (actual distance=sqrt(2*50mm^2)=70.71mm).
+
+<img src="https://cloud.githubusercontent.com/assets/16964680/21636878/ae323f98-d264-11e6-9920-aebe280e8e88.png" width="200">
 
 ## ROI
 Define a specific ROI using the IDL ROI tool. When you close the ROI tool minimum, maximum, average and standard deviation within the ROI will be calculated for all (marked) images. 
