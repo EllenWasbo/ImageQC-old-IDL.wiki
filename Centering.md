@@ -8,4 +8,4 @@ The spyglass-button gives the opportunity to search for the center based on a th
 
 The arrow-button sets the center to the position of your last mouseclick in the image.
 
-![](https://cloud.githubusercontent.com/assets/16964680/25075279/47aafe92-2311-11e7-8b94-7d0bc49052bd.png)
+![](https://user-images.githubusercontent.com/16964680/37991145-aff9a460-3208-11e8-885f-4aec3bbe82d3.png)
