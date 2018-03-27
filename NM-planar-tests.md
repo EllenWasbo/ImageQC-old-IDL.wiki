@@ -9,10 +9,6 @@ Without QuickTest option:
 * [Scan speed](https://github.com/EllenWasbo/ImageQC/wiki/NM-tests#scan-speed)
 * [MTF](https://github.com/EllenWasbo/ImageQC/wiki/NM-tests#mtf)
 
-* [MTF](https://github.com/EllenWasbo/ImageQC/wiki/NM-tests#mtf)
-* [Contrast](https://github.com/EllenWasbo/ImageQC/wiki/NM-tests#contrast)
-* [Radial profile](https://github.com/EllenWasbo/ImageQC/wiki/NM-tests#radial-profile)
-
 ## Uniformity
 Calculate uniformity according to NEMA NU-1 2007.
 
