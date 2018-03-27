@@ -12,6 +12,6 @@
   * [QuickTest](https://github.com/EllenWasbo/ImageQC/wiki/QuickTest)
   * [CT tests](https://github.com/EllenWasbo/ImageQC/wiki/CT-tests)
   * [Xray tests](https://github.com/EllenWasbo/ImageQC/wiki/Xray-tests)
-  * [NM planar tests](https://github.com/EllenWasbo/ImageQC/wiki/NM-tests)
+  * [NM planar tests](https://github.com/EllenWasbo/ImageQC/wiki/NM-planar-tests)
   * SPECT tests
   * [PET tests](https://github.com/EllenWasbo/ImageQC/wiki/PET-tests)
