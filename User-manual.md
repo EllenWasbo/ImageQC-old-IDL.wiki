@@ -10,6 +10,6 @@ General functionalities
 Modality specific tests
  * [CT tests](https://github.com/EllenWasbo/ImageQC/wiki/CT-tests)
  * [X-ray tests](https://github.com/EllenWasbo/ImageQC/wiki/Xray-tests)
- * [NM tests](https://github.com/EllenWasbo/ImageQC/wiki/NM-tests)
+ * [NM planar tests](https://github.com/EllenWasbo/ImageQC/wiki/NM-planar-tests)
  * [SPECT tests](https://github.com/EllenWasbo/ImageQC/wiki/SPECT-tests)
  * [PET tests](https://github.com/EllenWasbo/ImageQC/wiki/PET-tests)
