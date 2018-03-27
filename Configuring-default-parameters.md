@@ -1,9 +1,7 @@
-Many user-definable settings can be saved to the config-file. If you upgrade to a new version this config file will be a new default one. From Version 1.1 you can restore your own parameters if you have a backup of your config file. 
+Many user-definable settings can be saved to the config-file. All settings are saved as a parameter-set. More than one named parameter-sets can be defined. Use the options in the Settings-menu or edit/manange the parameter-sets with the button
 
-To overwrite current config file or save as a backup file:_File->Save or backup current default values to config file_
+When upgrading to a new version you could backup your old config file to be able to keep your preferred settings.
 
-Or you can simply copy the file _data/config.dat_ from the ImageQC folder.
+Copy the file _data/config.dat_ from the ImageQC folder and overwrite the new config-file when you have the new version in place. Do not change the name of the file.
 
-To restore this config for use with a new version of the program: _File->Restore default values from backup config file_.
-
-The default path when selecting files can also be set and saved to the config file: _File->Define default path_
+The default path when selecting files can also be set and saved to the config file: _Settings->Define default path...._
