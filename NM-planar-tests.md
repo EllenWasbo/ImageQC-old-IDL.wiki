@@ -17,6 +17,8 @@ Structured Noise Index (SNI) is a measure of structured noise calculated from NP
 
 SNI is calculated for two large and six smaller quadratic ROIs shown in figure 1 in the paper by Nelson et al. The maximum value off all SNI values is calculated as the SNI value for the image. A 256x256 matrix with 4 MCts were used with a flatfield-source. For uniform images the SNI values in the paper was about 0.12 which are very similar to our own results. The authors suggest a threshold of 0.5 for the SNI value.
 
+See also [this link about the SNI metric.](https://www.aapm.org/MedPhys30/articles/QCNuclearImaging.asp)
+
 ## Energy spectrum
 Probably for Siemens e-cam/symbia only: Load text file (.txt) with energy curve to calculate the energy resolution.
 
