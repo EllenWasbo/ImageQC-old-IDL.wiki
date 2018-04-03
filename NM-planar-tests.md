@@ -15,7 +15,9 @@ Calculate uniformity according to NEMA NU-1 2007.
 ## SNI
 Structured Noise Index (SNI) is a measure of structured noise calculated from NPS. The test is based on the works by [_Nelson et al., J Nucl Med 2014; 55:169-174_](https://www.ncbi.nlm.nih.gov/pubmed/24212975)
 
-SNI is calculated for two large and six smaller quadratic ROIs shown in figure 1 in the paper by Nelson et al. The maximum value off all SNI values is calculated as the SNI value for the image. A 256x256 matrix with 4 MCts were used with a flatfield-source. For uniform images the SNI values in the paper was about 0.12 which are very similar to our own results. The authors suggest a threshold of 0.5 for the SNI value.
+SNI is calculated for two large and six smaller quadratic ROIs defined in the paper by Nelson et al. The numbering of the ROIs are shown below. 
+![](https://user-images.githubusercontent.com/16964680/38246015-a198ada2-3740-11e8-9d70-d82775d46ad8.png)
+The maximum value off all SNI values is calculated as the SNI value for the image. A 256x256 matrix with 4 MCts were used with a flatfield-source. For uniform images the SNI values in the paper was about 0.12 which are very similar to our own results. The authors suggest a threshold of 0.5 for the SNI value.
 
 See also [this link about the SNI metric.](https://www.aapm.org/MedPhys30/articles/QCNuclearImaging.asp)
 
