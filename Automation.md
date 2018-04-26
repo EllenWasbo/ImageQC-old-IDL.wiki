@@ -7,7 +7,7 @@ In the automation template the following can be specified:
 * Including images in subfolders
 * Only including last date images - based on file creation date
 * [Parameterset](https://github.com/EllenWasbo/ImageQC/wiki/Parameterset) to use with the images
-* [QuickTest template](https://github.com/EllenWasbo/ImageQC/wiki/QuickTest_template) to use on the images
+* [QuickTest](https://github.com/EllenWasbo/ImageQC/wiki/QuickTest) template to use on the images
  * If QuickTest template is not specified - all images matching the previous selections will open (all acquisition dates)
 * Path for result-file (txt) to append the exported results for each aquistion date in image-set
  * If QuickTest template is not specified this path is ignored
