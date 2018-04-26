@@ -3,9 +3,10 @@ General functionalities
  * [Marking images](https://github.com/EllenWasbo/ImageQC/wiki/Marking-images)
  * [Centering](https://github.com/EllenWasbo/ImageQC/wiki/Centering)
  * [Exporting results](https://github.com/EllenWasbo/ImageQC/wiki/Exporting-results)
- * [Configuring default parameters](https://github.com/EllenWasbo/ImageQC/wiki/Configuring-default-parameters)
+ * [Parametersets](https://github.com/EllenWasbo/ImageQC/wiki/Parametersets)
  * [Saving and manipulating .dat files](https://github.com/EllenWasbo/ImageQC/wiki/Saving-and-manipulating-.dat-files)
  * [QuickTest](https://github.com/EllenWasbo/ImageQC/wiki/QuickTest)
+ * [Automation templates](https://github.com/EllenWasbo/ImageQC/wiki/Automation)
 
 Modality specific tests
  * [CT tests](https://github.com/EllenWasbo/ImageQC/wiki/CT-tests)
