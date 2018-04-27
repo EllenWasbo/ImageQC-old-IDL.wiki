@@ -5,12 +5,12 @@ The software is licensed under the terms of [GPL v2](http://choosealicense.com/l
 The project is coded in IDLv8.5+.
 
 ### How to run the executable ImageQC without coding skills
-Download [ImageQC.zip](https://dl.orangedox.com/HREXv5o3Q0g7bp8e9O), unzip and run ImageQC.exe.
+Download [ImageQC.zip](https://dl.orangedox.com/hCHcIVToQYVtLurevZ), unzip and run ImageQC.exe.
 It is recommended to use [RenameDICOM](https://github.com/EllenWasbo/RenameDICOM/wiki) to rename DICOM files that have cryptic filenames. With RenameDICOM you can set a naming-convention based on parameters from the DICOM header. Download [RenameDICOM.zip](https://dl.orangedox.com/6D6H4saLV97jWG7zkE).
 
 **If running exe files are prohibited by your system:**
 If you have IDL installed on your computer (I guess IDL VM will be sufficient) you can simply run the ImageQC.sav instead.  The only thing the .exe file does is to run the ImageQC.sav.
 If you don't have IDL, I guess you have to contact your local system admin to prepare a distribution of ImageQC.exe for you.
 
-When I upgrade the software it will normally be enough to replace ImageQC.sav. When more than the sav file is needed you might want to backup the config file before replacing the program. Then restore the old config file from the File-menu.
+When upgrading you might want to backup the config file (data/config.dat) before replacing the program. Then restore the old config file from the File-menu.
  
