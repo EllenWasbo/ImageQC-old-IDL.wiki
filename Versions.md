@@ -9,6 +9,11 @@
 * [1.200: Published 25.10.2017](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-1200)
 * [1.300: Published 03.04.2018](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-1300) Sorry - a few quite irritating bugs. Version 1.40 coming up in a few days.
 * [1.40: Published 27.04.2018](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-140)
+* [1.41: Published 14.05.2018](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-141)
+
+## Fixes Version 1.41
+* Fixed error when saving first QuickTemp.
+* Fixed error with centering profiles. Error was a problem with CT MTF from bead where profile have few points. MTF calculations with circular edge change little (1-2%) and is more correct. For bead measurements and sharp filters (not optimal method anyways) some erroneous results might previously occur that are now corrected. For smooth filters the results change by 1-2 %.
 
 ## Fixes Version 1.40
 ### General
