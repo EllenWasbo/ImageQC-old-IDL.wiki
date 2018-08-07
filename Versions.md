@@ -1,15 +1,15 @@
 ## Version history
-* 1.0:   actually many subversions
-* [1.001: Published 12.12.2016](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-1001)(Version logging starts)
-* [1.002: Published 03.01.2017](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-1002)
-* [1.1: Published 17.04.2017](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-11) GUI rebuild
-* [1.101: Published 22.05.2017](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-1101)
-* [1.102: Published 15.06.2017](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-1102)
-* [1.103: Published 04.08.2017](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-1103)
-* [1.200: Published 25.10.2017](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-1200) QuickTest introduced
-* [1.300: Published 03.04.2018](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-1300) Config rebuild (Sorry - a few quite irritating bugs. Version 1.40 coming up in a few days.)
+* Current version [1.41: Published 14.05.2018](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-141)
 * [1.40: Published 27.04.2018](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-140) Automation introduced
-* [1.41: Published 14.05.2018](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-141)
+* [1.300: Published 03.04.2018](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-1300) Config rebuild (Sorry - a few quite irritating bugs. Version 1.40 coming up in a few days.)
+* [1.200: Published 25.10.2017](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-1200) QuickTest introduced
+* [1.103: Published 04.08.2017](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-1103)
+* [1.102: Published 15.06.2017](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-1102)
+* [1.101: Published 22.05.2017](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-1101)
+* [1.1: Published 17.04.2017](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-11) GUI rebuild
+* [1.002: Published 03.01.2017](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-1002)
+* [1.001: Published 12.12.2016](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-1001)(Version logging starts)
+* 1.0:   actually many subversions
 
 ## Fixes Version 1.41
 * Fixed error when saving first QuickTemp.
