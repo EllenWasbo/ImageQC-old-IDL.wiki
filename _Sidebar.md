@@ -1,6 +1,5 @@
 * [Home](https://github.com/EllenWasbo/ImageQC/wiki)
 * [Getting started](https://github.com/EllenWasbo/ImageQC/wiki/Getting-started)
-* [Planned fixes and functionalities](https://github.com/EllenWasbo/ImageQC/wiki/Planned-fixes-and-functions)
 * [Versions](https://github.com/EllenWasbo/ImageQC/wiki/Versions)
 * [User manual](https://github.com/EllenWasbo/ImageQC/wiki/User-manual)
   * [Open DICOM images](https://github.com/EllenWasbo/ImageQC/wiki/Open-DICOM-images)
