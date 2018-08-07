@@ -1,6 +1,6 @@
-* [MTF](https://github.com/EllenWasbo/ImageQC/wiki/NM-tests#mtf)
-* [Radial profile](https://github.com/EllenWasbo/ImageQC/wiki/NM-tests#radial-profile)
-* [Contrast](https://github.com/EllenWasbo/ImageQC/wiki/NM-tests#contrast)
+* [MTF](https://github.com/EllenWasbo/ImageQC/wiki/SPECT-tests#mtf)
+* [Radial profile](https://github.com/EllenWasbo/ImageQC/wiki/SPECT-tests#radial-profile)
+* [Contrast](https://github.com/EllenWasbo/ImageQC/wiki/SPECT-tests#contrast)
 
 ## MTF
 MTF can be calulated from
