@@ -10,7 +10,6 @@ With QuickTest option:
 Without QuickTest option:
 * [NPS](https://github.com/EllenWasbo/ImageQC/wiki/Xray-tests#nps)
 * [Variance image](https://github.com/EllenWasbo/ImageQC/wiki/Xray-tests#variance-image)
-* [ROI](https://github.com/EllenWasbo/ImageQC/wiki/Xray-tests#roi)
 
 ## STP
 Finds mean value of circular ROI. This can be used to plot as function of dose to calculate STP. As I've never had non-linear data to work on this is, for now, just a test to verify the linear STP.
@@ -41,7 +40,4 @@ Calculate noise power spectrum and optionally variance image.
 ![xnps](https://cloud.githubusercontent.com/assets/16964680/21641500/7f72892a-d27c-11e6-8ba7-2cd1b9882058.png)
 
 ## Variance image
-This test is briefly described in IPEM Report 32 Part VII. An image of the local variance of a defined ROI size is calculated and can be used to detect artifacts in the image. In my experience it is not very effectively doing that. 
-
-## ROI
-Define a ROI as desired using the IDL ROI tool. Probably not working very well for X-ray images as they tend to be larger than the screen. Try using the ROI option in the iImage tool (the first button on the toolbar below the sentering of image section). 
+This test is briefly described in IPEM Report 32 Part VII. An image of the local variance of a defined ROI size is calculated and can be used to detect artifacts in the image. In my experience it is not very effectively doing that.
