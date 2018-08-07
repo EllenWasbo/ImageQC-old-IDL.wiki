@@ -1,5 +1,5 @@
 ## Version history
-* **Current version [1.41**: Published 14.05.2018](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-141)
+* _**Current version [1.41**_: Published 14.05.2018](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-141)
 * [1.40: Published 27.04.2018](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-140) Automation introduced
 * [1.300: Published 03.04.2018](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-1300) Config rebuild (Sorry - a few quite irritating bugs. Version 1.40 coming up in a few days.)
 * [1.200: Published 25.10.2017](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-1200) QuickTest introduced
