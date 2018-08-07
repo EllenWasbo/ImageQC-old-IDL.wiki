@@ -34,6 +34,8 @@ CatPhan module CTP591 and the GE CT phantom have beaded ramps to measure slice t
 
 <img src="https://cloud.githubusercontent.com/assets/16964680/18046980/bd02eb7e-6dda-11e6-8b7a-31266aa496de.png" width="200">
 
+<img src="https://user-images.githubusercontent.com/16964680/43760321-fbca6164-9a21-11e8-9be6-e647474022b9.png" width="200">
+
 ## MTF
 MTF can be calculated from
 * Bead
