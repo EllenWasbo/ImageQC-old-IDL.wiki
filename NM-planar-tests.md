@@ -1,14 +1,14 @@
 # Summary of NM tests
 
 With QuickTest option:
-* [Uniformity](https://github.com/EllenWasbo/ImageQC/wiki/NM-tests#uniformity)
-* [Structured Noise Index (SNI)](https://github.com/EllenWasbo/ImageQC/wiki/NM-tests#sni)
-* [Acquisition](https://github.com/EllenWasbo/ImageQC/wiki/NM-tests#acquisition)
+* [Uniformity](https://github.com/EllenWasbo/ImageQC/wiki/NM-planar-tests#uniformity)
+* [Structured Noise Index (SNI)](https://github.com/EllenWasbo/ImageQC/wiki/NM-planar-tests#sni)
+* [Acquisition](https://github.com/EllenWasbo/ImageQC/wiki/NM-planar-tests#acquisition)
 
 Without QuickTest option:
-* [Energy spectrum](https://github.com/EllenWasbo/ImageQC/wiki/NM-tests#energy-spectrum)
-* [Scan speed](https://github.com/EllenWasbo/ImageQC/wiki/NM-tests#scan-speed)
-* [MTF](https://github.com/EllenWasbo/ImageQC/wiki/NM-tests#mtf)
+* [Energy spectrum](https://github.com/EllenWasbo/ImageQC/wiki/NM-planar-tests#energy-spectrum)
+* [Scan speed](https://github.com/EllenWasbo/ImageQC/wiki/NM-planar-tests#scan-speed)
+* [MTF](https://github.com/EllenWasbo/ImageQC/wiki/NM-planar-tests#mtf)
 
 ## Uniformity
 Calculate uniformity according to NEMA NU-1 2007.
