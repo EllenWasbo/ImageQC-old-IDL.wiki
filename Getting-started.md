@@ -13,4 +13,5 @@ If you have IDL installed on your computer (I guess IDL VM will be sufficient) y
 If you don't have IDL, I guess you have to contact your local system admin to prepare a distribution of ImageQC.exe for you.
 
 When upgrading you might want to backup the config file (data/config.dat) before replacing the program. Then restore the old config file from the File-menu.
+
  
