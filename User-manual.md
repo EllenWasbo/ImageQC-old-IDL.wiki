@@ -7,6 +7,7 @@ General functionalities
  * [Saving and manipulating .dat files](https://github.com/EllenWasbo/ImageQC/wiki/Saving-and-manipulating-.dat-files)
  * [QuickTest](https://github.com/EllenWasbo/ImageQC/wiki/QuickTest)
  * [Automation templates](https://github.com/EllenWasbo/ImageQC/wiki/Automation)
+ * [Visualization](https://github.com/EllenWasbo/ImageQC/wiki/Visualization)
 
 Modality specific tests
  * [CT tests](https://github.com/EllenWasbo/ImageQC/wiki/CT-tests)
