@@ -4,8 +4,8 @@ The following can be specified in the automation template:
 * Path where the images are located
 * Sorting of the images found in the path based on information from the DICOM-header
    * Always sorted by acquistion date as first level
-* Including images in subfolders
-* Only including last date images - based on file creation date
+* Option to include images in subfolders
+* Option to include last date images only - based on file creation date (not necessarily equal to acquisition date)
 * [Parameterset](https://github.com/EllenWasbo/ImageQC/wiki/Parameterset) to use with the images
 * [QuickTest](https://github.com/EllenWasbo/ImageQC/wiki/QuickTest) template to use on the images
 * If QuickTest template is not specified - all images matching the previous selections will open (all acquisition dates)
