@@ -28,5 +28,8 @@ In some situations one might want to visualize a sum of several images. The sum 
 ## 3D using Slicer3
 For tomographic images there is 3d visualization options throught the IDL tool [Slicer3](https://www.harrisgeospatial.com/docs/slicer3.html). This is not a very intuitive tool to use so go to the link to read more on how to use it.
 
+Visualizing the hard stuff in CatPhan fx:
+<img src="https://user-images.githubusercontent.com/16964680/44081576-50fb10d8-9faf-11e8-9348-62197380c23f.png" heigth="200">
+
 ## Movie
 The option to visualize all loaded images as a movie was added with the rotating MIP in mind, but this could be used for any images if desirable. ![play](https://github.com/EllenWasbo/ImageQC/blob/master/images/play.bmp)
