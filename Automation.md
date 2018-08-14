@@ -9,7 +9,7 @@ The following can be specified in the automation template:
 * [Parameterset](https://github.com/EllenWasbo/ImageQC/wiki/Parameterset) to use with the images
 * [QuickTest](https://github.com/EllenWasbo/ImageQC/wiki/QuickTest) template to use on the images for each acquisition date found in the image-set matching the previous selections
 * If QuickTest template is not specified - all images matching the previous selections will open
-* Path for result-file (txt) to append the exported results for each aquistion date in image-set
+* Path for result-file (txt) to add the exported results for each aquistion date in image-set
    * If QuickTest template is not specified this path is ignored
    * If QuickTest template is specified, but path is empty the program will stop between each acquisition date to give the oportunity to paste the results from clipboard into Excel or txt-file manually.
 * Option to automatically move analysed images to folder \Archive\<aquisition date>
