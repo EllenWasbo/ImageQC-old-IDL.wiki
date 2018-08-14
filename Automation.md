@@ -16,7 +16,7 @@ The following can be specified in the automation template:
 
 ## How we use this at our location (Stavanger University Hospital)
 (PS - this is per se the intention - a full test of the workflow is not yet finished).
-Constancy tests are defined for each imager with a specified test-patient and test-protocol. To get the DICOM files available the images are sent automatically to a path that ImageQC can reach.
+Constancy tests are defined for each imager with a specified test-patient and test-protocol. To get the DICOM files available the images are sent automatically to a path that ImageQC can reach. To do this we send the images via PACS.
 
 ### Setup on PACS
 We serve two centers with different PACS and they have different options on how to automatically forward DICOM files. In Conquest the images are sorted on patient id so make the id describe which equiment it is. For one of the PACS systems we have a standard patient name to trigger automatic forwarding. For the other PACS system we have a standard Referring Physician name to trigger the automatic forwarding. We already use automated forwarding from PACS to OpenRem so that is why we use this via PACS option. We could probably send the images to the conquest server directly, but as for now we don't. 
