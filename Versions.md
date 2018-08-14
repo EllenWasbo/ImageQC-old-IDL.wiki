@@ -1,10 +1,11 @@
 ## Current version
 
-Current version [1.42: Published 14.08.2018](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-142)
+Current version [1.43: Published 14.08.2018](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-143)
 
 Get notified when a new version is available. Send me an e-mail ellen.wasbo(-the-curly-a-)sus.no and I'll put you on the notify-list.
 
 ## Version history
+* [1.42: Published 14.08.2018](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-142)
 * [1.41: Published 14.05.2018](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-141)
 * [1.40: Published 27.04.2018](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-140) Automation introduced
 * [1.300: Published 03.04.2018](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-1300) Config rebuild (Sorry - a few quite irritating bugs. Version 1.40 coming up in a few days.)
@@ -16,6 +17,12 @@ Get notified when a new version is available. Send me an e-mail ellen.wasbo(-the
 * [1.002: Published 03.01.2017](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-1002)
 * [1.001: Published 12.12.2016](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-1001)(Version logging starts)
 * 1.0:   actually many subversions
+
+## Version 1.43
+
+* Fixed errors when restoring old config-file. Added option to backup config file from menu Settings.
+* Fixed error when deleting 1 of 1 automation templates.
+
 
 ## Version 1.42
 
