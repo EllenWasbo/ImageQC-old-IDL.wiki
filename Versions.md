@@ -2,6 +2,8 @@
 
 Current version [1.41: Published 14.05.2018](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-141)
 
+Get notified when a new version is available. Send me an e-mail ellen.wasbo(-the-curly-a-)sus.no and I'll put you on the notify-list.
+
 ## Version history
 * [1.40: Published 27.04.2018](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-140) Automation introduced
 * [1.300: Published 03.04.2018](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-1300) Config rebuild (Sorry - a few quite irritating bugs. Version 1.40 coming up in a few days.)
