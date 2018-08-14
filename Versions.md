@@ -1,10 +1,11 @@
 ## Current version
 
-Current version [1.41: Published 14.05.2018](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-141)
+Current version [1.42: Published 14.08.2018](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-142)
 
 Get notified when a new version is available. Send me an e-mail ellen.wasbo(-the-curly-a-)sus.no and I'll put you on the notify-list.
 
 ## Version history
+* [1.41: Published 14.05.2018](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-141)
 * [1.40: Published 27.04.2018](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-140) Automation introduced
 * [1.300: Published 03.04.2018](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-1300) Config rebuild (Sorry - a few quite irritating bugs. Version 1.40 coming up in a few days.)
 * [1.200: Published 25.10.2017](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-1200) QuickTest introduced
@@ -15,6 +16,34 @@ Get notified when a new version is available. Send me an e-mail ellen.wasbo(-the
 * [1.002: Published 03.01.2017](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-1002)
 * [1.001: Published 12.12.2016](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-1001)(Version logging starts)
 * 1.0:   actually many subversions
+
+## Version 1.42
+
+### General
+* "Check for update" in Help menu with link to the versions page on GitHub.
+* Removed filename written on image-display as this was more often annoying than informative
+* Moved some GUI elements to more logical places
+
+### Xray
+* Removed ROI tab (should be removed in v1.4, but the GUI part was forgotten and caused errors).
+* Fixed error when importing images where EI saved as BYTARR[6]. Seen for one old CareStream lab
+
+### NM planar
+* Uniformity-test recoded
+ * Option to correct for Point-source - imager distance when performed closer than 5 UFOV
+  * Corrected using inverse square law and differnt pathlength in detectormaterial according to Kappadath et al, Med Phys 36(6), 2009 pp1947-1955
+  * For NaI(Tl) linear attenuation coefficient ~2.2/cm could be used
+ * Fixed error when resizing image to 6.4 mm+/- 30% pixels. From version 1.3 this resizeing were incorrectly performed. Now it is a sum of (2xn)x(2xn) pixels down to matrixsize fulfilling the pixelsize 6.4mm+/-30% (i.e. closer to NEMA-NU1-2007) .
+* SNI: Same correction for point-source-imager distance as for uniformity possible.
+* ROI for Uniformity and SNI found for each image separately (previous versions assumed similar images in stack). Based on nonzero part of image.
+* SNI: ROI text labels added to better visualize which area the ROIs corresponds to
+
+### NM SPECT
+* Fixed error when opening multiframe planar rawdata for SPECT
+
+### PET
+* Added button to retrieve administered activity and time from DICOM header for the crosscalibration test.
+
 
 ## Fixes Version 1.41
 * Fixed error when saving first QuickTemp.
