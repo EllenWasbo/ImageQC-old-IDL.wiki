@@ -1,4 +1,4 @@
-The active image is fitted to the 500x500 window. This window has limited options when it comes to visualization of the data and in some situations alias-artefacts is caused by the not showing the original resolution. To change the size of the image and use more sofisticated visualization tools open the image in another visualizer. What you can do directly in the ImageQC-display is change window level, change colortable and hide annotations.
+The active image is fitted to the 500x500 window. This window has limited options when it comes to visualization of the data and in some situations alias-artefacts is caused by not showing the original resolution. To change the size of the image and use more sofisticated visualization tools open the image in another visualizer. What you can do directly in the ImageQC-display is change window level, change colortable and hide annotations.
 
 # Window level
 Window level found from the header in first loaded DICOM image is used for all loaded images. If window level is not set in the DICOM header window min and max is set to [-200, 200].
