@@ -8,7 +8,7 @@ The following can be specified in the automation template:
 * Option to include last date images only - based on file creation date (not necessarily equal to acquisition date)
 * [Parameterset](https://github.com/EllenWasbo/ImageQC/wiki/Parameterset) to use with the images
 * [QuickTest](https://github.com/EllenWasbo/ImageQC/wiki/QuickTest) template to use on the images
-* If QuickTest template is not specified - all images matching the previous selections will open (all acquisition dates)
+* If QuickTest template is not specified - all images matching the previous selections will open
 * Path for result-file (txt) to append the exported results for each aquistion date in image-set
    * If QuickTest template is not specified this path is ignored
    * If QuickTest template is specified, but path is empty the program will stop between each acquisition date to give the oportunity to paste the results from clipboard into Excel or txt-file manually.
