@@ -2,7 +2,7 @@ Constancy tests have a repetitive nature. The Automation-template option is crea
 
 The following can be specified in the automation template:
 * Path where the images are located
-* Sorting of the images found in the path based on a selection information from the header
+* Sorting of the images found in the path based on a selection of information from the header
    * Always sorted by acquistion date as first level
 * Including images in subfolders
 * Only including last date images - based on file creation date
