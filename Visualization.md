@@ -21,12 +21,12 @@ For the different tests there will be ROI displayed as annotations. For tomograp
 # Open in another visualizer
 
 ## iImage
-Both the active image and the image in the "Image Result" tab can be sent to the IDL tool iImage.
-For the full image stack (with tomographic images) a saggital or coronal image corresponding to the crosshair-center can be sent to iImage.
-In some situations one might want to visualize a sum of several images. The sum of all marked images can then be sent to iImage.
+Both the active image and the image in the "Image Result" tab can be sent to the IDL tool iImage. ![ax](https://github.com/EllenWasbo/ImageQC/blob/master/images/ax.bmp)
+For the full image stack (with tomographic images) a saggital ![sag](https://github.com/EllenWasbo/ImageQC/blob/master/images/sag.bmp) or coronal ![cor](https://github.com/EllenWasbo/ImageQC/blob/master/images/cor.bmp) image corresponding to the crosshair-center can be sent to iImage.
+In some situations one might want to visualize a sum of several images. The sum of all marked images can then be sent to iImage. ![BW](https://github.com/EllenWasbo/ImageQC/blob/master/images/sum.bmp)
 
 ## 3D using Slicer3
 For tomographic images there is 3d visualization options throught the IDL tool [Slicer3](https://www.harrisgeospatial.com/docs/slicer3.html). This is not a very intuitive tool to use so go to the link to read more on how to use it.
 
 ## Movie
-To visualize all loaded images as a movie was created with the rotating MIP in mind, but this could be used for any images if desirable.
+The option to visualize all loaded images as a movie was added with the rotating MIP in mind, but this could be used for any images if desirable. ![play](https://github.com/EllenWasbo/ImageQC/blob/master/images/play.bmp)
