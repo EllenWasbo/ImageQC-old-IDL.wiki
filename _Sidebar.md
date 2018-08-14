@@ -10,6 +10,7 @@
   * [.dat files](https://github.com/EllenWasbo/ImageQC/wiki/Saving-and-manipulating-.dat-files)
   * [QuickTest](https://github.com/EllenWasbo/ImageQC/wiki/QuickTest)
   * [Automation templates](https://github.com/EllenWasbo/ImageQC/wiki/Automation)
+  * [Visualization](https://github.com/EllenWasbo/ImageQC/wiki/Visualization)
   * [CT tests](https://github.com/EllenWasbo/ImageQC/wiki/CT-tests)
   * [Xray tests](https://github.com/EllenWasbo/ImageQC/wiki/Xray-tests)
   * [NM planar tests](https://github.com/EllenWasbo/ImageQC/wiki/NM-planar-tests)
