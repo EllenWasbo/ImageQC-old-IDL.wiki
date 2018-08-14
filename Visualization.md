@@ -10,6 +10,10 @@ Window level can be changed by
 
 # Colortable
 As default the colortable is grayscala black (min value) to white (max value). Mouseclick on the colorbar to get the other options (reversed grayscale and colors typically used in nuclear medicine).
+![BW](https://github.com/EllenWasbo/ImageQC/blob/master/images/ctGrayScale.bmp)
+![Hot Iron](https://github.com/EllenWasbo/ImageQC/blob/master/images/ctHotIron.bmp)
+![Hot Metal Blue](https://github.com/EllenWasbo/ImageQC/blob/master/images/ctHotMetalBlue.bmp)
+![PET colors](https://github.com/EllenWasbo/ImageQC/blob/master/images/ctPETcolors.bmp)
 
 # Annotations
 For the different tests there will be ROI displayed as annotations. For tomographic images also the z-position is displayed as an annotation. To view the images without annotations chech the "Hide annotations" box.
