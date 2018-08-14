@@ -14,4 +14,4 @@ If you don't have IDL, I guess you have to contact your local system admin to pr
 
 When upgrading you might want to backup the config file (data/config.dat) before replacing the program. Then restore the old config file from the File-menu.
 
- 
+Get notified when a new version is available. Send me an e-mail ellen.wasbo(-the-curly-a-)sus.no and I'll put you on the notify-list.
