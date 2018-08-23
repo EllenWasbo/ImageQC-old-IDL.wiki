@@ -4,6 +4,6 @@ Use the mulitmark option to mark the images for the different tests. Some images
 
 All results are calculated as the QuickTest-button is pressed.
 
-The results from the tests can be exported (copied to clipboard) as a table and can be pasted directly into Excel. The first time you should use export with headers, and for next control you could export without headers if you trust the formatting to be same.
+The results from the tests can be exported (copied to clipboard) as a table and can be pasted directly into Excel. The first time exporting use export with headers, and later you could export without headers. NB - no guarantee that the formatting is the same after an upgrade to a newer version.
 
 NB: for the MTF test (Xray and CT) the center of the ROI can be set separately.
