@@ -1,1 +1,1 @@
-I have seen examples of DICOM images missing pixel size information. I guess some other reasons to change something might come up. You can edit all parameters read by ImageQC and save this for later use via a .dat file.
+I have seen examples of DICOM images missing pixel size information. I guess some other reasons to change something might come up. You can edit all parameters read by ImageQC and save this for later use via a [.dat file](https://github.com/EllenWasbo/ImageQC/wiki/Saving-and-manipulating-.dat-files).
