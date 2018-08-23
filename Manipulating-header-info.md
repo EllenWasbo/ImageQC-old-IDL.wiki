@@ -1,1 +1,3 @@
+![](https://user-images.githubusercontent.com/16964680/44523318-bafc2180-a6d9-11e8-85d9-669d9222b207.png)
+
 I have seen examples of DICOM images missing pixel size information. I guess some other reasons to change something might come up. You can edit all parameters read by ImageQC and save this for later use via a [.dat file](https://github.com/EllenWasbo/ImageQC/wiki/Saving-and-manipulating-.dat-files).
