@@ -7,6 +7,7 @@
   * [Centering](https://github.com/EllenWasbo/ImageQC/wiki/Centering)
   * [Exporting results](https://github.com/EllenWasbo/ImageQC/wiki/Exporting-results)
   * [Parametersets](https://github.com/EllenWasbo/ImageQC/wiki/Parametersets)
+  * [Manipulating DICOM info](https://github.com/EllenWasbo/ImageQC/wiki/Manipulating-header-info)
   * [.dat files](https://github.com/EllenWasbo/ImageQC/wiki/Saving-and-manipulating-.dat-files)
   * [QuickTest](https://github.com/EllenWasbo/ImageQC/wiki/QuickTest)
   * [Automation templates](https://github.com/EllenWasbo/ImageQC/wiki/Automation)
