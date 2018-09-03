@@ -29,3 +29,17 @@ Similar equipment with the same type and number of images could use the same Qui
 
 ### Result files
 For each equipment have text file and an Excel-file. The text-file recieves the results and these are pasted into Excel where plots are updated. We make Excel-templates that could be reused for similar equipment.
+
+## Walk-trough on how to setup automation template from scratch
+* Acquire the images supposed to be in the image set for the lab.
+* Open the images in ImageQC
+* Decide which tests should be performed and the parameters to be used (default-settings).
+* Select transpose table for the Export.
+* Save a new parameter set. This could be reused for similar labs/setups.
+* Look for DICOM-header data that can be used to sort the images in a unique order. See the available sorting parameters through the edit parameters option.
+* Create an automation template with this sorting with last date images only, and the newly created parameter set.
+* Test the template to check the sorting working as expected.
+* Define and save the QuickTest template.
+* Test the output of the QuickTest template (include headers for the export to establish the headers of the output).
+* When satisfied with the QuickTest template - edit the automation template by including the QuickTest template selection.
+* When the automation template is established the last date option might be removed and one could have a .txt file for the results and use the Archive option.
