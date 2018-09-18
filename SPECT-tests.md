@@ -5,7 +5,7 @@
 ## MTF
 MTF can be calulated from
 * Point-source (one image)
-* Line-source (search for line in z-direction)
+* [Line-source (in ~z-direction)](https://github.com/EllenWasbo/ImageQC/wiki/MTF-from-wire-or-capillary-tube)
 * Edge (see no use for this in SPECT, but has kept it for simplicity copied from NM planar)
 * [Circular edge](https://github.com/EllenWasbo/ImageQC/wiki/MTF-from-circular-edge-on-CT-images) might be useful for a cylindrical homogeneos phantom or cylindrical object in phantom.
 
