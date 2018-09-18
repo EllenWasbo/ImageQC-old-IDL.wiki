@@ -42,7 +42,7 @@ Acceptable settings for the GE phantom:
 ## MTF
 MTF can be calculated from
 * Bead
-* (Wire - not ready yet, but the code is practically finished, though not verified)
+* Wire - read practical warning [here](https://github.com/EllenWasbo/ImageQC/wiki/MTF-from-wire-or-capillary-tube)
 * [Circular edge](https://github.com/EllenWasbo/ImageQC/wiki/MTF-from-circular-edge-on-CT-images)
 
 If you are using the bead option with sharp kernels inspect the xy-profiles to check whether the image is generated with high enough HU-values. In my experience, to get the correct MTF for sharp kernels, you will need to have an extended CT scale (possible, but not default for Siemens scanners).
