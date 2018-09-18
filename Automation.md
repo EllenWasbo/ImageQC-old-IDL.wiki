@@ -22,13 +22,13 @@ We serve two centers with different PACS and they have different options on how 
 ### Setup on Conquest server
 The dicom.ini file is adjusted to forward images having the specified trigger patient name or referring physician name. The path is now a path that can be reached by both the Conquest server and ImageQC. The dicom.ini is setup to create folders named by the Patient id. We try to let the ID describe the equipment (e.g. 'CT lab1','X lab5')
 
-### Automation templates in ImageQC
+## Automation templates in ImageQC
 Similar equipment with the same type and number of images could use the same QuickTest template. Then an automation template is specified for each equipment.
 
 ### Result files
 For each equipment have text file and an Excel-file. The text-file recieves the results and these are pasted into Excel where plots are updated. We make Excel-templates that could be reused for similar equipment.
 
-## Walk-trough on how to setup automation template from scratch
+### Walk-trough on how to setup automation template from scratch
 * Acquire the images supposed to be in the image set for the lab.
 * Open the images in ImageQC
 * Decide which tests should be performed and the parameters to be used (default-settings).
