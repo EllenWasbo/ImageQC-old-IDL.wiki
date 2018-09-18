@@ -1,11 +1,13 @@
 Constancy tests have a repetitive nature. The Automation-template option is created to facilitate an effective analysis to minimize time spent on repetitive tasks.
 
 In brief how we use ImageQC to automate analysis of constancy-tests in Stavanger:
-* For each lab: 
+
+For each lab: 
  * the images are automatically sent to a specified path via PACS and Conquest.
  * an automation template is specified in ImageQC
  * the results are pasted into an Excel-spreadsheet to easily display trends
-* When performing the analysis for a lab we select the automation template and then:
+
+When performing the analysis for a lab we select the automation template and then:
  * new images is found from the specified path and sorted by acquistiont date
  * if a specified sorting of the images is defined in automation-template, this will enable the same sorting for each event
  * the analysis for each acquisition date will be performed given the specified [parameter-set](https://github.com/EllenWasbo/ImageQC/wiki/Parameterset) and [QuickTest](https://github.com/EllenWasbo/ImageQC/wiki/QuickTest)-template
