@@ -1,21 +1,17 @@
 Constancy tests have a repetitive nature. The Automation-template option is created to facilitate an effective analysis to minimize time spent on repetitive tasks.
 
-The following can be specified in the automation template:
-* Path where the images are located
-* Sorting of the images found in the path based on information from the DICOM-header
-   * Always sorted by acquistion date as first level
-* Option to include images in subfolders
-* Option to include last date images only - based on file creation date (not necessarily equal to acquisition date)
-* [Parameterset](https://github.com/EllenWasbo/ImageQC/wiki/Parameterset) to use with the images
-* [QuickTest](https://github.com/EllenWasbo/ImageQC/wiki/QuickTest) template to use on the images for each acquisition date found in the image-set matching the previous selections
-* If QuickTest template is not specified - all images matching the previous selections will open
-* Path for result-file (txt) to add the exported results for each aquistion date in image-set
-   * If QuickTest template is not specified this path is ignored
-   * If QuickTest template is specified, but path is empty the program will stop between each acquisition date to give the oportunity to paste the results from clipboard into Excel or txt-file manually.
-* Option to automatically move analysed images to folder \Archive\<aquisition date>
+In brief how we use ImageQC to automate analysis of constancy-tests in Stavanger:
+* For each lab: 
+ * the images are automatically sent to a specified path via PACS and Conquest.
+ * an automation template is specified in ImageQC
+ * the results are pasted into an Excel-spreadsheet to easily display trends
+* When performing the analysis for a lab we select the automation template and then:
+ * new images is found from the specified path and sorted by acquistiont date
+ * if a specified sorting of the images is defined in automation-template, this will enable the same sorting for each event
+ * the analysis for each acquisition date will be performed given the specified [parameter-set](https://github.com/EllenWasbo/ImageQC/wiki/Parameterset) and [QuickTest](https://github.com/EllenWasbo/ImageQC/wiki/QuickTest)-template
+ * the user will be prompted to paste results into the Excel-spreadsheet if a txt-file for the results is not defined.
 
-## How we use this at our location (Stavanger University Hospital)
-(PS - this is per se the intention - a full test of the workflow is not yet finished).
+## Automatic routing of images
 Constancy tests are defined for each imager with a specified test-patient and test-protocol. To get the DICOM files available the images are sent automatically to a path that ImageQC can reach. To do this we send the images via PACS.
 
 ### Setup on PACS
