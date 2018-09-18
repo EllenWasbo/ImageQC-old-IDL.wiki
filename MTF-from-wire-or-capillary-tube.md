@@ -12,7 +12,7 @@ When analysing it is a good idea to verify the data used looking at the sorted p
 Notice the sorted pixel values below. There are some regular zigzag-pattern on the curve. This is because the values of all three images are sorted by distance to center of peak and alternate between the values (black dots) of the two similar images and the one image that differs.
 ![image](https://user-images.githubusercontent.com/16964680/45679805-afb1df80-bb39-11e8-8ed3-16b103c79fb2.png)
 
-Now the first image is deselected and the analysis is performed on only two images (a strangly small number for analysing a wire, but we will leave it so for this example). Now the sorted pixel values are still alternating, but at a much lower extent. Notice that the scale is also lower according to the lower values of the first graph. The constancy of the results are also much higher (at least for the very few results I have at hand at the moment).
+Now the first image is deselected and the analysis is performed on only two images (a strangly small number for analysing a wire, but we will leave it so for this example). Now the sorted pixel values are still alternating, but at a much lower extent. Notice that the scale is also lower, corresponding to the lower values of the graph above. The constancy of the results are also much higher (at least for the very few results I have at hand at the moment).
 ![image](https://user-images.githubusercontent.com/16964680/45680178-8e9dbe80-bb3a-11e8-8891-03a7b21092c0.png)
 
 I would leave such differing images out of the selection. I guess this would be less of a problem for example with helical images.
