@@ -1,5 +1,4 @@
-Many user-definable settings can be saved to the config-file. All settings are saved as a parameterset. More than one named parametersets can be defined. Use the options in the Settings-menu or edit/manange the parameter-sets with the ![gears](https://user-images.githubusercontent.com/16964680/37992086-11c337d6-320b-11e8-8391-8735d1a15974.png)
- button.
+Many user-definable settings can be saved to the config-file. All settings are saved as a parameterset. More than one named parametersets can be defined. Reach the manager from the Settings-menu.
 
 When upgrading to a new version you could backup your old config file to be able to keep your preferred settings.
 
