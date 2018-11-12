@@ -22,7 +22,7 @@ We serve two centers with different PACS and they have different options on how 
 ### Setup on Conquest server
 The dicom.ini file is adjusted to forward images having the specified trigger patient name or referring physician name. The path is now a path that can be reached by both the Conquest server and ImageQC. The dicom.ini is setup to create folders named by the Patient id. We try to let the ID describe the equipment (e.g. 'CT lab1','X lab5'). Here is the extra importconverters we define:
 
-`# If patientname starts with Konstanstest, make directory with name=PatientID and save images to this folder, then destroy the input'
+`# If patientname starts with Konstanstest, make directory with name=PatientID and save images to this folder, then destroy the input`
 `ImportConverter0  = ifequal "%V0010,0010[0,11]","KONSTANSTEST"; {mkdir C:\conquestdicomserver\data\Konstanskontroller\%i\; save to C:\conquestdicomserver\data\Konstanskontroller\%i\%o.dcm;destroy;}`
 `# If referring physician (DICOM tag 00008,0090) is Konstanstest.... like above\`
 `ImportConverter1  = ifequal "%V0008,0090","Konstanstest"; {mkdir C:\conquestdicomserver\data\Konstanskontroller\%i\; save to C:\conquestdicomserver\data\Konstanskontroller\%i\%o.dcm; destroy;}`
