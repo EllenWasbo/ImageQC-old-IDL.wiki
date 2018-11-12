@@ -1,0 +1,6 @@
+![image](https://user-images.githubusercontent.com/16964680/48353614-27127400-e690-11e8-94ed-8a2912108a7c.png)
+
+A default setup for which results to export when using QuickTest templates is defined, but this is customizable by creating additional QuickTest output templates.
+
+Which output template to use is defined in the parameter-set.
+
