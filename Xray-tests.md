@@ -4,7 +4,7 @@ With QuickTest option:
 * [Signal transfer properties (STP)](https://github.com/EllenWasbo/ImageQC/wiki/Xray-tests#stp)
 * [Homogeneity](https://github.com/EllenWasbo/ImageQC/wiki/Xray-tests#homogeneity)
 * [Noise](https://github.com/EllenWasbo/ImageQC/wiki/Xray-tests#noise)
-* [EI](https://github.com/EllenWasbo/ImageQC/wiki/Xray-tests#noise)
+* [Exposure](https://github.com/EllenWasbo/ImageQC/wiki/Xray-tests#exposure)
 * [MTF](https://github.com/EllenWasbo/ImageQC/wiki/Xray-tests#mtf)
 
 Without QuickTest option:
@@ -24,8 +24,8 @@ A rectangle covering 90 % of the image is used as the ROI to calculated mean and
 
 ![xnoise](https://cloud.githubusercontent.com/assets/16964680/21641498/7cbb0676-d27c-11e6-886c-f5ba74360679.png)
 
-## EI
-Nothing is calculated from the pixel-values in the images for this test. The test is to get easy access to the EI values and the mAs values from the DICOM header to see wether there is a linear relationship according to the IEC standard. 
+## Exposure
+Nothing is calculated from the pixel-values in the images for this test. The test is to get easy access to the kVp, mAs, EI and DAP values from the DICOM header. 
 
 ## MTF
 MTF is calculated from slanted edge. To minimize effect of noise the LSF can be fitted to a gaussian or exponential. The discrete MTF is still visualized to evaluate how well the fitting works. Also the tails of the LSF can be cut to reduce noise outside the edge in addition to set a narrow ROI width (slanted edge may restrict the narrowing of the ROI).
