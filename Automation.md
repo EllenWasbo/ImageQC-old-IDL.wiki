@@ -17,10 +17,10 @@ When performing the analysis for a lab we select the automation template and the
 Constancy tests are defined for each imager with a specified test-patient and test-protocol. To get the DICOM files available the images are sent automatically to a path that ImageQC can reach. To do this we send the images via PACS.
 
 ### Setup on PACS
-We serve two centers with different PACS and they have different options on how to automatically forward images. For one of the PACS systems we have a standard patient name to trigger automatic forwarding. For the other PACS system we have a standard Referring Physician name to trigger the automatic forwarding. We already use automated forwarding from PACS to [OpenREM](https://openrem.org/). We could probably send the images to the Conquest server directly, but the each modality would need to be set up to do that. To us it was easier to go via PACS which always will be set up on all modalities. 
+We serve two centers with different PACS and they have different options on how to automatically forward images. For one of the PACS systems we have a standard patient name to trigger automatic forwarding. For the other PACS system we have a standard Referring Physician name to trigger the automatic forwarding. We already use automated forwarding from PACS to [OpenREM](https://openrem.org/). We could probably send the images to the Conquest server directly, but then each modality would need to be set up to do that and maintained. To us it was easier to go via PACS which always will be set up on all modalities. 
 
 ### Setup on Conquest server
-The dicom.ini file is adjusted to forward images having the specified trigger patient name or referring physician name. The path is now a path that can be reached by both the Conquest server and ImageQC. The dicom.ini is setup to create folders named by the Patient id. We try to let the ID describe the equipment (e.g. 'CT lab1','X lab5'). Here is the extra importconverters we define:
+The dicom.ini file is adjusted to forward images having the specified trigger patient name or referring physician name. The path is now a path that can be reached by both the Conquest server and ImageQC. The dicom.ini is setup to create folders named equal to the Patient ID. We try to let the ID describe the equipment (e.g. 'CT lab1','X lab5'). Here is the extra importconverters we define:
 
 `# If patientname starts with Konstanstest, make directory with name=PatientID and save images to this folder, then destroy the input`
 
@@ -35,7 +35,7 @@ The dicom.ini file is adjusted to forward images having the specified trigger pa
 `ImportConverter1a  = ifequal "%V0008,0090","KONSTANSTEST"; {mkdir C:\conquestdicomserver\data\Konstanskontroller\%i\; save to C:\conquestdicomserver\data\Konstanskontroller\%i\%o.dcm; destroy;}`
 
 ## Automation templates in ImageQC
-Similar equipment with the same type and number of images could use the same QuickTest template. Then an automation template is specified for each equipment.
+Similar equipment with the same type and number of images could use the same QuickTest template and parameterset. Then an automation template is specified for each equipment.
 
 ### Result files
 For each equipment one could specify a target-text file for the output or just paste from clipboard to Excel-file. In Excel one could create templates with extra calculations and plots to watch the trends as time goes. These Excel-templates could be reused for similar equipment.
@@ -43,8 +43,8 @@ For each equipment one could specify a target-text file for the output or just p
 ### Walk-trough on how to setup automation template from scratch
 * Acquire the images supposed to be in the image set for the lab.
 * Open the images in ImageQC
-* Decide which tests should be performed and the parameters to be used (default-settings).
-* Select transpose table for the Export.
+* Decide which tests should be performed and the parameters to be used.
+* Select transpose table for the Export (find this option in the upper right corner).
 * Save a new parameter set. This could be reused for similar labs/setups.
 * Look for DICOM-header data that can be used to sort the images in a unique order. See the available sorting parameters through the edit parameters option (button in lower left corner).
 * Create an automation template with this sorting with last date images only, and the newly created parameter set.
