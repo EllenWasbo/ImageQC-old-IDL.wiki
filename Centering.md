@@ -9,3 +9,5 @@ The spyglass-button gives the opportunity to search for the center based on a th
 The arrow-button sets the center to the position of your last mouseclick in the image.
 
 ![](https://user-images.githubusercontent.com/16964680/37991145-aff9a460-3208-11e8-885f-4aec3bbe82d3.png)
+
+A separate center-offset can be defined for MTF calculations as this often differs from the image center.
