@@ -1,6 +1,6 @@
 ## Current version
 
-Current version [1.50: Published 11.12.2018](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-150)
+Current version [1.50: Published 11.12.2018](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-150) Customizable QuickTest output introduced
 
 Get notified when a new version is available. Send me an e-mail ellen.wasbo(-the-curly-a-)sus.no and I'll put you on the notify-list.
 
