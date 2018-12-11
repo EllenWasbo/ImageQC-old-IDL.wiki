@@ -2,7 +2,7 @@ The QuickTest option is created to speed up testing in a repetitive setting wher
 
 Use the mulitmark option to mark the images for the different tests. Some images might be subject to several tests and some just for one test. The pattern of the marking can be saved as a named template.
 
-All results are calculated as the QuickTest-button is pressed or automatically when an automation template is used.
+All results are calculated as the QuickTest-button is pressed or automatically when an [automation template](https://github.com/EllenWasbo/ImageQC/wiki/Automation) is used.
 
 The results from the tests can be exported (copied to clipboard) as a table and can be pasted directly into Excel. The first time exporting use export with headers, and later you could export without headers.
 
