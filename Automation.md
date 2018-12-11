@@ -3,7 +3,7 @@ Constancy tests have a repetitive nature. The Automation-template option is crea
 In brief how we use ImageQC to automate analysis of constancy-tests in Stavanger:
 
 For each lab: 
- * the images are automatically sent to a specified path via PACS and [Conquest](https://ingenium.home.xs4all.nl/dicom.html).
+ * the images are automatically sent to a specified path via PACS to a separate DICOM server [Conquest](https://ingenium.home.xs4all.nl/dicom.html).
  * an automation template is specified in ImageQC
  * the results are pasted into an Excel-spreadsheet to easily display trends
 
