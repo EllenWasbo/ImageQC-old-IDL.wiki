@@ -1,10 +1,11 @@
 ## Current version
 
-Current version [1.43: Published 14.08.2018](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-143)
+Current version [1.50: Published 11.12.2018](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-150)
 
 Get notified when a new version is available. Send me an e-mail ellen.wasbo(-the-curly-a-)sus.no and I'll put you on the notify-list.
 
 ## Version history
+* [1.43: Published 14.08.2018](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-143)
 * [1.42: Published 14.08.2018](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-142)
 * [1.41: Published 14.05.2018](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-141)
 * [1.40: Published 27.04.2018](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-140) Automation introduced
@@ -17,6 +18,48 @@ Get notified when a new version is available. Send me an e-mail ellen.wasbo(-the
 * [1.002: Published 03.01.2017](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-1002)
 * [1.001: Published 12.12.2016](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-1001)(Version logging starts)
 * 1.0:   actually many subversions
+
+## Version 1.50
+Version 1.50 
+(new version-number-jump due to customizable output from QuickTemp + a lot of small fixes)
+
+### Display main window
+* Marking/selection options now moved to pop-up menu by right mouse clicking the file-list.
+* Window level can be set by right-clicking and drag/release two corners of a rectangle in the image. Window level is then set to min/max in this area.
+* When opening files from multiple folders a trick is done to use the normal file-browser-window with its abilities.
+* Added "Supplement table" for additional quantitative information from the calculations - this will gradually be filled with contents in later versions
+
+### Image information more modality specific
+* Export of image information to clipboard is now adjusted to current selected modality (automatic or manually adjusted by selecting another tab). Not all parameters are interesting for all modalities (fx slicethickness not actual for xray).
+* When manipulating the header info (Edit parameters…. Lower left corner) only parameters actual for the current selected modality is visible.
+
+### Automation templates
+* Auto-delete  of files that are not accepted in the analysis are now possible. E.g. SR files and files with no acquisition date like Patient Protocol screenshots.
+* Automation templates can now also be run from the automation setup dialog.
+
+### QuickTest output-templates
+* Which values from the tables to export for the QuickTest option is now customizable and can be saved together with the paremeterset. The template manager is found from the settings menu.
+
+### Bugfixes
+* Import more flexible to different datatypes in DICOM i.e. hopefully reduced number of errors when opening files
+* Fix when opening old .dat files saved in previous versions of ImageQC.
+* Fix when sorting across negativ/positive values in automation templates.
+* And more
+
+### Code-structure fixes
+* All analyseStrings put into analyseStringsAll to more easily add modalities and remove some tedious code
+
+### CT
+* MTF 3d display a warning if the kernel do not match for all images in the selection.
+* MTF option - show tabular results from discrete or gaussian MTF
+* Fixed error in discrete MTF when calculating from bead where bead is not ~centrally located in ROI and cut LSF is used. (LSFy used to be cut similar to LSFx, this is now corrected).
+
+### Xray
+* Now also readout AEC-information, detectorID and filtermaterial
+* Rearranged information in lower left window to make room for  AEC, DAP, detectorID, filterMaterial
+* Reading uA/uAs instead of mA/mAs (NB -some vendors only express some of these values as integers mA*time(s) might not equal mAs)
+* Changed test '4. EI' to '4. Exposure' and adding kVp and DAP to the result-table. This is to extract these parameters for example with the purpose to do constancy-testing of AEC.
+* MTF option - show tabular results from discrete or analytical MTF
 
 ## Version 1.43
 
