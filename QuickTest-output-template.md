@@ -4,4 +4,4 @@ A default setup for which results to export when using QuickTest templates is de
 
 Which output template to use is defined in the parameter-sets. Both template managers can be reached from the Settings-menu.
 
-![image](https://user-images.githubusercontent.com/16964680/48353872-b455c880-e690-11e8-848a-e6463e93f314.png)
+![image](https://user-images.githubusercontent.com/16964680/49792175-57ead500-fd32-11e8-8c25-6f486e503f6a.png)
