@@ -19,7 +19,7 @@ Get notified when a new version is available. Send me an e-mail ellen.wasbo(-the
 * [1.001: Published 12.12.2016](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-1001)(Version logging starts)
 * 1.0:   actually many subversions
 
-## Version 1.50
+## Fixes Version 1.50
 Version 1.50 
 (new version-number-jump due to customizable output from QuickTemp + a lot of small fixes)
 
@@ -61,13 +61,13 @@ Version 1.50
 * Changed test '4. EI' to '4. Exposure' and adding kVp and DAP to the result-table. This is to extract these parameters for example with the purpose to do constancy-testing of AEC.
 * MTF option - show tabular results from discrete or analytical MTF
 
-## Version 1.43
+## Fixes Version 1.43
 
 * Fixed errors when restoring old config-file. Added option to backup config file from menu Settings.
 * Fixed error when deleting 1 of 1 automation templates.
 
 
-## Version 1.42
+## Fixes Version 1.42
 
 ### General
 * "Check for update" in Help menu with link to the versions page on GitHub.
