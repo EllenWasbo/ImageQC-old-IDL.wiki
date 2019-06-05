@@ -4,7 +4,7 @@ With QuickTest option:
 * [Signal transfer properties (STP)](https://github.com/EllenWasbo/ImageQC/wiki/Xray-tests#stp)
 * [Homogeneity](https://github.com/EllenWasbo/ImageQC/wiki/Xray-tests#homogeneity)
 * [Noise](https://github.com/EllenWasbo/ImageQC/wiki/Xray-tests#noise)
-* [Exposure](https://github.com/EllenWasbo/ImageQC/wiki/Xray-tests#exposure)
+* [Header info](https://github.com/EllenWasbo/ImageQC/wiki/Xray-tests#header-info)
 * [MTF](https://github.com/EllenWasbo/ImageQC/wiki/Xray-tests#mtf)
 
 Without QuickTest option:
@@ -24,11 +24,15 @@ A rectangle covering 90 % of the image is used as the ROI to calculated mean and
 
 ![xnoise](https://cloud.githubusercontent.com/assets/16964680/21641498/7cbb0676-d27c-11e6-886c-f5ba74360679.png)
 
-## Exposure
-Nothing is calculated from the pixel-values in the images for this test. The test is to get easy access to the kVp, mAs, EI and DAP values from the DICOM header. 
+## Header info
+Nothing is calculated from the pixel-values in the images for this test. The test is to get easy access to the kVp, mAs, EI, DAP, SDD and detector ID from the DICOM header. 
 
 ## MTF
-MTF is calculated from slanted edge. To minimize effect of noise the LSF can be fitted to a gaussian or exponential. The discrete MTF is still visualized to evaluate how well the fitting works. Also the tails of the LSF can be cut to reduce noise outside the edge in addition to set a narrow ROI width (slanted edge may restrict the narrowing of the ROI).
+MTF is calculated from slanted edge. 
+
+Note that the position of the MTF-ROI may have an extra offset.
+
+To minimize effect of noise the LSF can be fitted to a gaussian or exponential. The discrete MTF is still visualized to evaluate how well the fitting works. Also the tails of the LSF can be cut to reduce noise outside the edge in addition to set a narrow ROI width (slanted edge may restrict the narrowing of the ROI).
 
 Using smoothed curves for the sorted pixel values (edge spread function ESF) and extracting from this the smoothed line spread function (LSF) will degrade the true LSF. But the smoothing is performed with at known filter and can thus be corrected for in the final modulation transfer function (MTF).
 
