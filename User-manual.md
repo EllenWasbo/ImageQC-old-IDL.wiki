@@ -3,7 +3,7 @@ General functionalities
  * [Marking images](https://github.com/EllenWasbo/ImageQC/wiki/Marking-images)
  * [Centering](https://github.com/EllenWasbo/ImageQC/wiki/Centering)
  * [Exporting results](https://github.com/EllenWasbo/ImageQC/wiki/Exporting-results)
- * [Parametersets](https://github.com/EllenWasbo/ImageQC/wiki/Parametersets)
+ * [Parameter sets](https://github.com/EllenWasbo/ImageQC/wiki/Parameter-sets)
  * [Manipulating DICOM info](https://github.com/EllenWasbo/ImageQC/wiki/Manipulating-header-info)
  * [Saving and manipulating .dat files](https://github.com/EllenWasbo/ImageQC/wiki/Saving-and-manipulating-.dat-files)
  * [QuickTest](https://github.com/EllenWasbo/ImageQC/wiki/QuickTest)
