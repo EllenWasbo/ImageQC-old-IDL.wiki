@@ -1,4 +1,4 @@
-Many user-definable settings can be saved to the config-file. All settings are saved as a parameterset. More than one named parametersets can be defined. Reach the manager from the Settings-menu.
+Many user-definable settings can be saved to the config-file. More than one named parameter sets can be saved. Reach the manager from the Settings-menu.
 
 When upgrading to a new version you could backup your old config file to be able to keep your preferred settings.
 
