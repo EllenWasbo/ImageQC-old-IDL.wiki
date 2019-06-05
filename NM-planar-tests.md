@@ -3,7 +3,8 @@
 With QuickTest option:
 * [Uniformity](https://github.com/EllenWasbo/ImageQC/wiki/NM-planar-tests#uniformity)
 * [Structured Noise Index (SNI)](https://github.com/EllenWasbo/ImageQC/wiki/NM-planar-tests#sni)
-* [Acquisition](https://github.com/EllenWasbo/ImageQC/wiki/NM-planar-tests#acquisition)
+* [Header info](https://github.com/EllenWasbo/ImageQC/wiki/NM-planar-tests#header-info)
+* [Bar phantom](https://github.com/EllenWasbo/ImageQC/wiki/NM-planar-tests#bar-phantom)
 
 Without QuickTest option:
 * [Energy spectrum](https://github.com/EllenWasbo/ImageQC/wiki/NM-planar-tests#energy-spectrum)
@@ -24,10 +25,13 @@ The maximum value of all SNI values is calculated as the SNI value for the image
 
 See also [this link about the SNI metric.](https://www.aapm.org/MedPhys30/articles/QCNuclearImaging.asp)
 
-## Acquisition
-Made for automation of constancy-testing. Retrieve acquisition parameters
+## Header info
+Made for automation of constancy-testing logging sensitivity of the detectors based on expected frame duration of a sheet source covering the entire detector. Retrieve DICOM header information
 * frame duration from the DICOM header
 * total counts from the total of pixelvalues in the image
+
+## Bar phantom
+Calculating FWHM from the bar phantom. Based on Hander et al. Med Phys 24(2) 1997; 327-334
 
 ## Energy spectrum
 Probably for Siemens e-cam/symbia only: Load text file (.txt) with energy curve to calculate the energy resolution.
