@@ -5,10 +5,11 @@ With QuickTest option:
 * [Noise](https://github.com/EllenWasbo/ImageQC/wiki/CT-tests#noise)
 * [Slice thickness](https://github.com/EllenWasbo/ImageQC/wiki/CT-tests#slice-thickness)
 * [MTF](https://github.com/EllenWasbo/ImageQC/wiki/CT-tests#mtf)
+* [CT number linearity](https://github.com/EllenWasbo/ImageQC/wiki/CT-tests#ct-number-linearity)
+* [Header info](https://github.com/EllenWasbo/ImageQC/wiki/CT-tests#header-info)
 
 Without QuickTest option:
 * [NPS](https://github.com/EllenWasbo/ImageQC/wiki/CT-tests#nps)
-* [CT number linearity](https://github.com/EllenWasbo/ImageQC/wiki/CT-tests#ct-number-linearity)
 * [Linear dimensions](https://github.com/EllenWasbo/ImageQC/wiki/CT-tests#linear-dimensions)
 * [FWHM](https://github.com/EllenWasbo/ImageQC/wiki/CT-tests#fwhm)
 
@@ -46,15 +47,18 @@ MTF can be calculated from
 
 If you are using the bead option with sharp kernels inspect the xy-profiles to check whether the image is generated with high enough HU-values. In my experience, to get the correct MTF for sharp kernels, you will need to have an extended CT scale (possible, but not default for Siemens scanners).
 
-## NPS
-Noise Power Spectrum is calculated from ROIs at a given distance from center. See fx ICRU87 for more details on how this is calculated. The user can set the ROI size, number of ROIs and distance from center. The user can also add smoothing to the NPS curve (careful) and set the sampling frequncy of the curve. There is also an option to plot the average of NPS for all slices or to have the results slice by slice.
-
-<img src="https://cloud.githubusercontent.com/assets/16964680/21609611/b2184a2c-d1c3-11e6-9cc1-a24fb4444c2e.png" width="200">
-
 ## CT number linearity
 Calculate mean value in user-defined ROIs. The material, size, position and density can be set by the user. The mean values are plotted against the user-defined density. The defined positions sets a search ROI and then the center of the cylinders is fine-tuned based on the sum of all (or selected) images. This fine-tuning can optionally be avoided.
 
 <img src="https://cloud.githubusercontent.com/assets/16964680/21638714/d65c4164-d26c-11e6-8010-84e4f420fc99.png" width="200">
+
+## Header info
+Extract information from the DICOM header. Currently these tags are listed: kVp, mAs, CTDIvol and software version. This list might seem random and strange, but has been developed to meet specific tasks that we have found useful. F.x. mAs to plot mAs profile for AEC protocols. Software version for constancy tests to detect changes when our engineers forget to tell us. 
+
+## NPS
+Noise Power Spectrum is calculated from ROIs at a given distance from center. See fx ICRU87 for more details on how this is calculated. The user can set the ROI size, number of ROIs and distance from center. The user can also add smoothing to the NPS curve (careful) and set the sampling frequncy of the curve. There is also an option to plot the average of NPS for all slices or to have the results slice by slice.
+
+<img src="https://cloud.githubusercontent.com/assets/16964680/21609611/b2184a2c-d1c3-11e6-9cc1-a24fb4444c2e.png" width="200">
 
 ## Linear dimensions
 CatPhan module CTP401 or CTP404 is used to measure the distance between the air and Teflon rods. The actual distance is 50mm. Also the diagonal distance is calculated (actual distance=sqrt(2*50mm^2)=70.71mm).
