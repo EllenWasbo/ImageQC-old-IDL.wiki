@@ -1,10 +1,15 @@
 ## Current version
 
-Current version [1.50: Published 11.12.2018](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-150) Customizable QuickTest output introduced
+Current version [1.60: Published 28.06.2019](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-160) 
+Biggest news:
+* added advanced open files option
+* automatic MTF/NPS task based analysis (File -> Run MTF/NPS….)
+* Added more automation to the automation templates
 
 Get notified when a new version is available. Send me an e-mail ellen.wasbo(-the-curly-a-)sus.no and I'll put you on the notify-list.
 
 ## Version history
+* [1.50: Published 11.12.2018](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-150) Customizable QuickTest output introduced
 * [1.43: Published 14.08.2018](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-143)
 * [1.42: Published 14.08.2018](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-142)
 * [1.41: Published 14.05.2018](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-141)
@@ -18,6 +23,54 @@ Get notified when a new version is available. Send me an e-mail ellen.wasbo(-the
 * [1.002: Published 03.01.2017](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-1002)
 * [1.001: Published 12.12.2016](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-1001)(Version logging starts)
 * 1.0:   actually many subversions
+
+
+## Fixes Version 1.60
+Version 1.60
+Biggest news:
+* added advanced open files option
+* automatic MTF/NPS task based analysis (File -> Run MTF/NPS….)
+* Added more automation to the automation templates
+
+General
+* The previous open files from multiple folders is now more advanced and interactive. Primarily attempted for (but not restricted to) tomographic images.
+* Automation:
+ * Added option to extract files and move these to the corresponding path based on station-name (station name and path coupled in the automation template) NB - if more than one template correspond to the same stationname (lab), one would still need to do some sorting manually).
+ * Number of unanalysed files are visible in the dialog box for automation
+ * All templates can be run by one click (still require pushing Yes in between the templates)
+* Added template manager for the QuickTest templates (renaming, reordering possible)
+* NB! Header from quick-tests now one line (works better with PowerBI). Empty columns removed. As a consequence the output structure will be somewhat changed. Sorry if this is inconvenient.
+* formatCode when numbers extremely high/low - added number of decimals of exponetial numbers
+* Added maximum of absolute value to the output template for quicktest (typically for largest difference regardless of +/- difference)
+* Added option to include/exclude filenames from the export for QuickTest.
+* Added option to select images within range of img numbers (DICOM img number). Rightclick loaded images list and this option can be found among other selection-options.
+* Double-clicking a file in the filelist will no longer mark that image as this causes trouble when scrolling through images with arrow-keys
+* Option to define default path in parametersets is removed. Last used path is set as default path for subsequent file/folder-selections.
+	
+Bugfixes
+* Fixed error with multimark message telling that template need validation. Save template (overwrite) while used with a "good" dataset to avoid further error-messages from old templates.
+* Fixed error when deleting automation template if there is only one template
+* Better avoiding crashes due to non-image files such as SR and directory files
+* Fixed error when adding new QuickTemp output templates if only the simple All columns is set as default output for a test.
+* Fixed error when seaching for files in address containing blank spaces
+* Fixed error where sometimes images are not updating
+	
+CT
+* Position of ROI for bead or wire with MTF now possible to automate with search of max in full image.
+* MTF can be displayed as cy/mm (default) or cy/cm.
+* File -> Run MTF/NPS auto-analysis program (circular edge based analysis of MTF from multi materials as defined in the CT Number test, MTF results sorted on kernel, mAs(dose) and material (contrast), NPS results sorted on kernel and mAs)
+* Added HU water as test (QuickTest option) - does the same as the Noise test, but less. Added to be able to select different images for the noise test and the HU of water test when using the QuickTest option.
+* CT number test added as quicktest option.
+* Header info added as quicktest option (listing: kVp, mAs, CTDIvol, software version)
+* Noise (avg diff and avg HU) now per series in dataset
+
+Xray
+* Changed name of test Exposure to 'Header info' to better include more header info and better describe the test
+ * Added SDD and detector ID to the 'Header info' test
+ * NB! Default output structure changed due to this so if you are appending old results columns will not match.
+
+NM planar
+* Added test MTF/FWHM from barphantom, also as quicktest option
 
 ## Fixes Version 1.50
 Version 1.50 
