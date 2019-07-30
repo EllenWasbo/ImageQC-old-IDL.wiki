@@ -1,14 +1,11 @@
 ## Current version
 
-Current version [1.60: Published 28.06.2019](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-160) 
-Biggest news:
-* added advanced open files option
-* automatic MTF/NPS task based analysis (File -> Run MTF/NPS….)
-* Added more automation to the automation templates
+Current version [1.61: Published 30.07.2019](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-161)
 
 Get notified when a new version is available. Send me an e-mail ellen.wasbo(-the-curly-a-)sus.no and I'll put you on the notify-list.
 
 ## Version history
+* [1.60: Published 28.06.2019](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-160) Advanced open files option, automatic MTF/NPS task based analysis, more automation
 * [1.50: Published 11.12.2018](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-150) Customizable QuickTest output introduced
 * [1.43: Published 14.08.2018](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-143)
 * [1.42: Published 14.08.2018](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-142)
@@ -24,6 +21,10 @@ Get notified when a new version is available. Send me an e-mail ellen.wasbo(-the
 * [1.001: Published 12.12.2016](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-1001)(Version logging starts)
 * 1.0:   actually many subversions
 
+## Fixes Version 1.61
+* Fixed error when trying to open files using the new advanced option.
+* Fixed error when copying the Supplement table
+* CT homogeneity test: Added stdev values to the supplement table.
 
 ## Fixes Version 1.60
 Version 1.60
