@@ -9,7 +9,7 @@ To calculate MTF from a wire (in CT) or a capillary tube (SPECT) the following m
 
 When analysing it is a good idea to verify the data used looking at the sorted pixel values. Below is an example where an axial (not helical) CT series of a wire is aquired. There are 3 images in total and they should all be quite similar, but for some reason one of the outer images have lower values in general (~ 2 HU lower) and higher maximum (5850 HU vs 5630 and 5620 HU). This is an interesting issue in itself which could be further analysed, but we will leave the why and consentrate on how this affects the analysis, and how it can be discovered.
 
-Remember to chech that the maximum value is not 3071 HU (set window level to min/max to easily check this). If the maximum is 3071 HU, you should use an extended CT scale (typically required for sharp filters). Or else the LSF will be degraded and your MTF measurements will be wrong.
+Remember to control that the maximum value is not 3071 HU (set window level to min/max to easily check this). If the maximum is 3071 HU, you should use an extended CT scale (typically required for sharp filters). Or else the LSF will be degraded and your MTF measurements will be wrong.
 
 Notice the sorted pixel values below. There are some regular zigzag-pattern on the curve. This is because the values of all three images are sorted by distance to center of peak and alternate between the values (black dots) of the two similar images and the one image that differs.
 ![image](https://user-images.githubusercontent.com/16964680/45679805-afb1df80-bb39-11e8-8ed3-16b103c79fb2.png)
