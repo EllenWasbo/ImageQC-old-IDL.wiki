@@ -19,3 +19,4 @@ Modality specific tests
  * [NM planar tests](https://github.com/EllenWasbo/ImageQC/wiki/NM-planar-tests)
  * [SPECT tests](https://github.com/EllenWasbo/ImageQC/wiki/SPECT-tests)
  * [PET tests](https://github.com/EllenWasbo/ImageQC/wiki/PET-tests)
+ * [MR tests](https://github.com/EllenWasbo/ImageQC/wiki/MR-tests)
