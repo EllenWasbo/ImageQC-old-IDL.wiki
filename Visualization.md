@@ -5,8 +5,10 @@ Window level found from the header in first loaded DICOM image is used for all l
 Window level can be changed by 
 * editing directly the min/max or center/width values
 * draging the left mouse-button (left/right = increasing/decreasing width, up/down = increasing/decreasing center value)
+* use right mouse-button to drag a rectangle in which min/max define the window level
 * ![button](https://github.com/EllenWasbo/ImageQC/blob/master/images/minmax.bmp) to set min/max to min/max in active image
 * ![button](https://github.com/EllenWasbo/ImageQC/blob/master/images/meanstdev.bmp) to set center to mean in active image and width to 2 x stdev in active image
+* DCM button to set center and width as defined in the DICOM header of the currently active image
 
 # Colortable
 As default the colortable is grayscala black (min value) to white (max value). Mouseclick on the colorbar to get the other options (reversed grayscale and colors typically used in nuclear medicine).
