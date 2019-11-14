@@ -4,20 +4,21 @@ In brief how we use ImageQC to automate analysis of constancy-tests in Stavanger
 
 For each lab: 
  * the images are automatically sent to a specified path via PACS to a separate DICOM server [Conquest](https://ingenium.home.xs4all.nl/dicom.html).
- * an automation template is specified in ImageQC
- * the results are pasted into an Excel-spreadsheet to easily display trends (Edit: now the results append to txt-files that are read by Power BI where reports are created an published on the intranet - available to all involved.)
+ * an automation template is specified in ImageQC where all tests are automated and results are sent to txt files
+ * these txt-files can work as a data-source in Excel or Power BI. We use Power BI to create and publish reports that become available to all involved on our intranet.
 
-When performing the analysis for a lab we select the automation template and then:
+When performing the analysis for a lab:
  * new images is found from the path specified in the template and sorted by acquistion date
  * if a specified sorting of the images is defined in the automation-template, this will enable the same sorting for each event
  * the analysis for each acquisition date will be performed given the specified [parameter-set](https://github.com/EllenWasbo/ImageQC/wiki/Parameter-set) and [QuickTest](https://github.com/EllenWasbo/ImageQC/wiki/QuickTest)-template
+ * analysed files can automatically be placed in an Archive folder with one subfolder for each date
  * the user will be prompted to paste results into the Excel-spreadsheet if a txt-file for the results is not defined.
 
 ## Automatic routing of images
 Constancy tests are defined for each lab with a specified test-patient and test-protocol. To get the DICOM files available the images are sent automatically to a path that ImageQC can reach. To do this we send the images via PACS.
 
 ### Autorouting from PACS
-We serve two centers that used to have different PACS with different options on how to automatically forward images. For one of the PACS systems we had a standard patient name to trigger automatic forwarding. For the other PACS system we had a standard Referring Physician name to trigger the automatic forwarding. We already use automated forwarding from PACS to [OpenREM](https://openrem.org/). We could probably send the images to the Conquest server directly, but then each modality would need to be set up to do that and maintained. To us it was easier to go via PACS which always will be set up on all modalities. The autorouting on Referring Physician have its limitations and this is the only option we now have with our new PACS so now we are hoping to set up for query-retrieve PACS for our images (probably based on patient name).
+We serve two centers that used to have different PACS with different options on how to automatically forward images. For one of the PACS systems (Carestream) we had a standard patient name to trigger automatic forwarding. For the other PACS system (Siemens) we had a standard Referring Physician name to trigger the automatic forwarding. We already use automated forwarding from PACS to [OpenREM](https://openrem.org/). We could probably send the images to the Conquest server directly, but then each modality would need to be set up to do that and maintained. To us it was easier to go via PACS which always will be set up on all modalities. The autorouting on Referring Physician have its limitations and this is the only option we now have with our new PACS (Sectra), but we are working on alternative solutions hoping to get the autorouting work somehow again. One solution might be to set up for query-retrieve PACS for our images (probably based on patient name).
 
 ### Setup on Conquest server
 When using the autorouting from PACS solution: The dicom.ini file was adjusted to forward images having the specified trigger patient name or referring physician name. The dicom.ini was setup to create folders named equal to the Patient ID. We try to let the ID describe the equipment (e.g. 'CT lab1','X lab5'). Here are the extra importconverters we defined:
@@ -51,7 +52,7 @@ For each equipment one could specify a target-text file for the output or just p
 * Test the automation template to check the sorting working as expected.
 * Define and save the QuickTest template.
 * Test the output of the QuickTest template (include headers for the export to establish the headers of the output).
-* One could also customize the output using the QuickTest Output manager from the Settings menu.
+* One could also customize the output using the QuickTest Output manager.
 * When satisfied with the QuickTest template - edit the automation template by including the QuickTest template selection.
 * When the automation template is established the last date option might be removed and one could have a .txt file for the results and use the Archive option.
 
