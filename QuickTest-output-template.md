@@ -1,5 +1,6 @@
 A default setup for which results to export when using QuickTest templates is defined, but this is customizable by creating additional QuickTest output templates. Reach the QuickTest output manager from the Settings menu or from the gears-buttons. Which output template to use is defined in the parameter-sets.
 
+![image](https://user-images.githubusercontent.com/16964680/68898705-44a96c00-0730-11ea-9ad4-7b0736b221fa.png)
 
 "Alternative" - refers to which alternatives (mostly just one) are available for this test (the column headers will change)
 
