@@ -1,4 +1,6 @@
-Constancy tests have a repetitive nature. The Automation-template option is created to facilitate an effective analysis to minimize time spent on repetitive tasks.
+Constancy tests have a repetitive nature. The Automation-template option is created to facilitate an effective analysis to minimize time spent on repetitive tasks. The Automation template manager can be found from the Settings-menu or the gears-buttons.
+
+![image](https://user-images.githubusercontent.com/16964680/68898889-b5e91f00-0730-11ea-9585-b2acc1ae0a43.png)
 
 In brief how we use ImageQC to automate analysis of constancy-tests in Stavanger:
 
