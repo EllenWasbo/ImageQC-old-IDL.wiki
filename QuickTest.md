@@ -2,6 +2,10 @@ The QuickTest option is created to speed up testing in a repetitive setting wher
 
 Use the mulitmark option to mark the images for the different tests. Some images might be subject to several tests and some just for one test. The pattern of the marking can be saved as a named template.
 
+![image](https://user-images.githubusercontent.com/16964680/68897753-6ace0c80-072e-11ea-8d51-2cb8bce76c43.png)
+
+The templates can be deleted, duplicated, resorted and overviewed in the QuickTest manager (Settings).
+
 The output is customizable and can be edited using the [QuickTest output manager](https://github.com/EllenWasbo/ImageQC/wiki/QuickTest-output-template).
 
 All results are calculated as the QuickTest-button is pressed or automatically when an [automation template](https://github.com/EllenWasbo/ImageQC/wiki/Automation) is used.
@@ -10,4 +14,3 @@ The results from the tests can be exported (copied to clipboard) as a table and 
 
 NB: for the MTF test (Xray and CT) the center of the ROI can be set separately.
 
-![image](https://user-images.githubusercontent.com/16964680/49792432-fecf7100-fd32-11e8-8475-fe69fd5fca21.png)
