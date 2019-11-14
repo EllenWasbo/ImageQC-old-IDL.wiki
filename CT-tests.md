@@ -6,6 +6,7 @@ With QuickTest option:
 * [Slice thickness](https://github.com/EllenWasbo/ImageQC/wiki/CT-tests#slice-thickness)
 * [MTF](https://github.com/EllenWasbo/ImageQC/wiki/CT-tests#mtf)
 * [CT number linearity](https://github.com/EllenWasbo/ImageQC/wiki/CT-tests#ct-number-linearity)
+* [HU water](https://github.com/EllenWasbo/ImageQC/wiki/CT-tests#hu-water)
 * [Header info](https://github.com/EllenWasbo/ImageQC/wiki/CT-tests#header-info)
 
 Without QuickTest option:
@@ -53,6 +54,9 @@ If you are using the bead option with sharp kernels inspect the xy-profiles to c
 Calculate mean value in user-defined ROIs. The material, size, position and density can be set by the user. The mean values are plotted against the user-defined density. The defined positions sets a search ROI and then the center of the cylinders is fine-tuned based on the sum of all (or selected) images. This fine-tuning can optionally be avoided.
 
 <img src="https://cloud.githubusercontent.com/assets/16964680/21638714/d65c4164-d26c-11e6-8010-84e4f420fc99.png" width="200">
+
+## HU water
+For this test the avarage HU in a circular ROI in a water phantom can be found.
 
 ## Header info
 Extract information from the DICOM header. Currently these tags are listed: kVp, mAs, CTDIvol and software version. This list might seem random and strange, but has been developed to meet specific tasks that we have found useful. F.x. mAs to plot mAs profile for AEC protocols. Software version for constancy tests to detect changes when our engineers forget to tell us. 
