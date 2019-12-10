@@ -1,7 +1,4 @@
 ## Current version
-
-NB! Coming up version 1.7 (pr 14.11.2019 I would say "soon")
-
 Current version [1.7: Published 10.12.2019](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-17) - Rebuild on user settings. Hopefully more user friendly.
 
 Get notified when a new version is available. Send me an e-mail ellen.wasbo(-the-curly-a-)sus.no and I'll put you on the notify-list.
