@@ -29,23 +29,23 @@ Get notified when a new version is available. Send me an e-mail ellen.wasbo(-the
 * QuickTest and automation templates are separated into the different modality types. First time with new version the user will be asked to sort existing QuickTest  and automation templates into modality types.
 * Saving changes to config-file (user settings) prevented when multiple sessions. Blocked by first session.
 
-General details
+**General details**
 * Automation template - when importing/renaming images Patient ID is added to the filename
  * Stationname_patientID_protocol_seriesNmb_imgNmb
 * Window level from DICOM header added as option
 * Change of option "Include filename" in QuickTest export now works without recalculating test tests.
 
-CT
-MTF: Option to center ROI for circular edge changed from search for max to optimize center of ROI. Seen that this reduce variance of results.
+**CT**
+* MTF: Option to center ROI for circular edge changed from search for max to optimize center of ROI. Seen that this reduce variance of results.
 
-Xray
+**Xray**
 * Variance image test - much faster algorithm and functionalities more similar to other tests
 * DAP read from tag 0018,9473 (Acquired Image Area Dose Product) if not found at 0018,115
 
-MR
+**MR**
 Added MR modality and one test (imaging frequency found from DICOM header)
 
-Bug-fixes
+**Bug-fixes**
 * Writing comma as decimal separtor should be translated to point when pressing enter or if the text field is loosing keyboard focus. Loosing keyboard focus part was missing for quite a few text fields. Now this is fixed.
 * ROI now updating when (de)selecting avoid search (CT number) and changing position with last mouseclick in image.
 If results present when new files appended - crash now avoided
