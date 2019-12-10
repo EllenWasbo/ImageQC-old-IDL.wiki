@@ -2,11 +2,12 @@
 
 NB! Coming up version 1.7 (pr 14.11.2019 I would say "soon")
 
-Current version [1.61: Published 30.07.2019](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-161) - Quick fix of some errors of v1.60
+Current version [1.7: Published 10.12.2019](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-17) - Rebuild on user settings. Hopefully more user friendly.
 
 Get notified when a new version is available. Send me an e-mail ellen.wasbo(-the-curly-a-)sus.no and I'll put you on the notify-list.
 
 ## Version history
+* [1.61: Published 30.07.2019](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-161) - Quick fix of some errors of v1.60
 * [1.60: Published 28.06.2019](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-160) Advanced open files option, automatic MTF/NPS task based analysis, more automation
 * [1.50: Published 11.12.2018](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-150) Customizable QuickTest output introduced
 * [1.43: Published 14.08.2018](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-143)
@@ -22,6 +23,32 @@ Get notified when a new version is available. Send me an e-mail ellen.wasbo(-the
 * [1.002: Published 03.01.2017](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-1002)
 * [1.001: Published 12.12.2016](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-1001)(Version logging starts)
 * 1.0:   actually many subversions
+
+## Fixes Version 1.7
+* All user settings (parameter sets, QuickTest, output and automation templates) are now in one dialog window for better overview and to be more user friendly.
+* QuickTest and automation templates are separated into the different modality types. First time with new version the user will be asked to sort existing QuickTest  and automation templates into modality types.
+* Saving changes to config-file (user settings) prevented when multiple sessions. Blocked by first session.
+
+General details
+* Automation template - when importing/renaming images Patient ID is added to the filename
+ * Stationname_patientID_protocol_seriesNmb_imgNmb
+* Window level from DICOM header added as option
+* Change of option "Include filename" in QuickTest export now works without recalculating test tests.
+
+CT
+MTF: Option to center ROI for circular edge changed from search for max to optimize center of ROI. Seen that this reduce variance of results.
+
+Xray
+* Variance image test - much faster algorithm and functionalities more similar to other tests
+* DAP read from tag 0018,9473 (Acquired Image Area Dose Product) if not found at 0018,115
+
+MR
+Added MR modality and one test (imaging frequency found from DICOM header)
+
+Bug-fixes
+* Writing comma as decimal separtor should be translated to point when pressing enter or if the text field is loosing keyboard focus. Loosing keyboard focus part was missing for quite a few text fields. Now this is fixed.
+* ROI now updating when (de)selecting avoid search (CT number) and changing position with last mouseclick in image.
+If results present when new files appended - crash now avoided
 
 ## Fixes Version 1.61
 * Fixed error when trying to open files using the new advanced option.
