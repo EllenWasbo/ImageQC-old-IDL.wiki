@@ -43,7 +43,7 @@ Get notified when a new version is available. Send me an e-mail ellen.wasbo(-the
 * DAP read from tag 0018,9473 (Acquired Image Area Dose Product) if not found at 0018,115
 
 **MR**
-Added MR modality and one test (imaging frequency found from DICOM header)
+* Added MR modality and one test (imaging frequency found from DICOM header)
 
 **Bug-fixes**
 * Writing comma as decimal separtor should be translated to point when pressing enter or if the text field is loosing keyboard focus. Loosing keyboard focus part was missing for quite a few text fields. Now this is fixed.
