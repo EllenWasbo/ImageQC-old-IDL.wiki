@@ -1,9 +1,10 @@
 ## Current version
-Current version [1.7: Published 10.12.2019](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-17) - Rebuild on user settings. Hopefully more user friendly.
+Current version [1.71: Published 31.01.2020](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-171) - Bugfixes related to MR as new modality option
 
 Get notified when a new version is available. Send me an e-mail ellen.wasbo(-the-curly-a-)sus.no and I'll put you on the notify-list.
 
 ## Version history
+* [1.7: Published 10.12.2019](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-17) - Rebuild on user settings
 * [1.61: Published 30.07.2019](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-161) - Quick fix of some errors of v1.60
 * [1.60: Published 28.06.2019](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-160) Advanced open files option, automatic MTF/NPS task based analysis, more automation
 * [1.50: Published 11.12.2018](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-150) Customizable QuickTest output introduced
@@ -20,6 +21,14 @@ Get notified when a new version is available. Send me an e-mail ellen.wasbo(-the
 * [1.002: Published 03.01.2017](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-1002)
 * [1.001: Published 12.12.2016](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-1001)(Version logging starts)
 * 1.0:   actually many subversions
+
+## Fixes Version 1.71
+
+**Bugfixes**
+* Fixed errors related to MR as new modality available
+* Output template lists now updates in paramater sets when edited
+* Fixed crash when selecting Help -> About ImageQC…
+* Fixed crash when importing/renaming for automation - files given same name now avoided
 
 ## Fixes Version 1.7
 * All user settings (parameter sets, QuickTest, output and automation templates) are now in one dialog window for better overview and to be more user friendly.
