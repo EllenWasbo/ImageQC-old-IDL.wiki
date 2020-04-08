@@ -1,4 +1,10 @@
-Constancy tests have a repetitive nature. The Automation-template option is created to facilitate an effective analysis to minimize time spent on repetitive tasks. The Automation template manager can be found from the Settings-menu or the gears-buttons.
+Constancy tests have a repetitive nature. The Automation-template option is created to facilitate an effective analysis to minimize time spent on repetitive tasks. 
+
+As automation templates are defined they will appear in the list of templates when using the "Open files with automation template" option.
+
+![image](https://user-images.githubusercontent.com/16964680/78745402-5c45f300-7964-11ea-8291-9ff584fb4165.png)
+
+The Automation template manager can be found from the Settings-menu or the gears-buttons.
 
 ![image](https://user-images.githubusercontent.com/16964680/68898889-b5e91f00-0730-11ea-9585-b2acc1ae0a43.png)
 
