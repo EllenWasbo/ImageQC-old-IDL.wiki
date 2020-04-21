@@ -26,6 +26,7 @@ Get notified when a new version is available. Send me an e-mail ellen.wasbo(-the
 ## Fixes Version 1.74
 
 **QuickTest**
+
 Until now the program would give a warning when number of images in dataset do not match the number of images there when the template was created. Now the program will only warn if there is less images than needed to perform all tests. The QuickTest template is created ignoring images after the last image marked for testing. In automation templates it is also possible to delete the images that exceed the number of images to test. (i.e. minimizing the size of the archive). 
 
 **Automation**
@@ -43,12 +44,15 @@ Until now the program would give a warning when number of images in dataset do n
 * Settings automation: Adding automation template start with empty template, not a copy or error if path not defined. Duplication is possible as before with the duplicate button. Warning if trying to close/switch without saving.
 
 **Export**
+
 Fixed error when exporting dicom information to clipboard. Elements with more than one text/number now combined with |. Used to be first text/number only, but caused program crash in some specific situations.
 
 **Sorting**
+
 Multi-level sort order by DICOM header element, as previously available in automation templates, now also available in main window for selected (or all) images. Added ascending/descending option for both. Sort pattern can be imported from automation templates or saved to automation templates.
 
 **Other**
+
 * If mAs not given in DICOM header, this is calculated from mA and exposure time if present.
 * Images of the same series might have different series time registered. Recognizing images as same series previously sorted by acq.number + series.nmb  + series.time. Now images of one series is identified by series UID.
 * DICOM-dump file deleted when program stopped.
