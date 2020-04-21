@@ -1,9 +1,10 @@
 ## Current version
-Current version [1.71: Published 31.01.2020](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-171) - Bugfixes related to MR as new modality option
+Current version [1.74: Published 21.04.2020](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-174) - Updates on Automation templates, sorting options and bugfixes.
 
 Get notified when a new version is available. Send me an e-mail ellen.wasbo(-the-curly-a-)sus.no and I'll put you on the notify-list.
 
 ## Version history
+* [1.71: Published 31.01.2020](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-171) - Bugfixes related to MR as new modality option
 * [1.7: Published 10.12.2019](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-17) - Rebuild on user settings
 * [1.61: Published 30.07.2019](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-161) - Quick fix of some errors of v1.60
 * [1.60: Published 28.06.2019](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-160) Advanced open files option, automatic MTF/NPS task based analysis, more automation
@@ -21,6 +22,38 @@ Get notified when a new version is available. Send me an e-mail ellen.wasbo(-the
 * [1.002: Published 03.01.2017](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-1002)
 * [1.001: Published 12.12.2016](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-1001)(Version logging starts)
 * 1.0:   actually many subversions
+
+## Fixes Version 1.74
+
+**QuickTest**
+Until now the program would give a warning when number of images in dataset do not match the number of images there when the template was created. Now the program will only warn if there is less images than needed to perform all tests. The QuickTest template is created ignoring images after the last image marked for testing. In automation templates it is also possible to delete the images that exceed the number of images to test. (i.e. minimizing the size of the archive). 
+
+**Automation**
+* See comment above on QuickTests - deleting images exceeding the range of tested images now possible.
+* Rebuild on user interface for the automation dialog for better functionality and speed.
+* Changed button 'Run this' to 'Run selected' and opened up for selecting more than one template.
+* Added button 'Pick files' where analysis on selected files can be performed using the selected template. This option can be used when a reanalysis for a specific dataset should be performed.
+* Added button to open result-file directly from the dialog.
+* Added button to put files in Archive back to parent folder to re-run analysis
+* When files are put into archive and there is only one image to archive per date, the file is not put into a subfolder named by the date, but directly under the Archive folder with a prefix equal to the date-string.
+* Better report after end of analysis.
+* Added option to set default path for import of files for analysis. Editable in settings.
+* SR- and Patient Protocol files renamed during import/rename process to better identify these.
+* Option to delete empty folders after the import/rename process.
+* Settings automation: Adding automation template start with empty template, not a copy or error if path not defined. Duplication is possible as before with the duplicate button. Warning if trying to close/switch without saving.
+
+**Export**
+Fixed error when exporting dicom information to clipboard. Elements with more than one text/number now combined with |. Used to be first text/number only, but caused program crash in some specific situations.
+
+**Sorting**
+Multi-level sort order by DICOM header element, as previously available in automation templates, now also available in main window for selected (or all) images. Added ascending/descending option for both. Sort pattern can be imported from automation templates or saved to automation templates.
+
+**Other**
+* If mAs not given in DICOM header, this is calculated from mA and exposure time if present.
+* Images of the same series might have different series time registered. Recognizing images as same series previously sorted by acq.number + series.nmb  + series.time. Now images of one series is identified by series UID.
+* DICOM-dump file deleted when program stopped.
+* Several small bugfixes.
+
 
 ## Fixes Version 1.71
 
