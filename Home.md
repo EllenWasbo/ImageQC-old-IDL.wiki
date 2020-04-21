@@ -1,5 +1,5 @@
 ImageQC - a software-tool for the medical physicist in Quality Control of medical images.
-Tests for CT, Xray, nuclear medicine (planar, SPECT, PET) are implementet.
+Tests for CT, Xray, nuclear medicine (planar, SPECT, PET) are implementet. MR is at present only implemented with extracting DICOM header parameters.
 
 Use the sidebar to navigate to the different wiki-pages.
 
