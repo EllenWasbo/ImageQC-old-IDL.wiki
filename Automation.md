@@ -1,6 +1,6 @@
 Constancy tests have a repetitive nature. The Automation-template option is created to facilitate an effective analysis to minimize time spent on repetitive tasks. 
 
-As automation templates are defined they will appear in the list of templates when using the "Open files with automation template" option.
+As automation templates are defined they will appear in the list of templates when using the "Open files with automation template" option. ![Open with automation](https://user-images.githubusercontent.com/16964680/39289441-7278996c-492c-11e8-9475-a19030d692c1.png)
 
 ![image](https://user-images.githubusercontent.com/16964680/78745402-5c45f300-7964-11ea-8291-9ff584fb4165.png)
 
