@@ -27,6 +27,7 @@ Get notified when a new version is available. Send me an e-mail ellen.wasbo(-the
 ## Version 1.81
 
 **RenameDICOM included in ImageQC**
+
 RenameDICOM was a standalone application, but now included in ImageQC for your convenience. DICOM files often have names that do not reflect the content. Use RenameDICOM to name the files based on the header information. Build templates for automation of renaming for different tasks. Find RenameDICOM in the File menu and as a separat tab in the Settings dialog box.
 
 **Fix of errors introduced in previous version (v1.74)**
@@ -35,6 +36,7 @@ RenameDICOM was a standalone application, but now included in ImageQC for your c
 * Fixed bug in Automation dialog on option to put all files from Archive back into top folder to re-run analysis.
 
 **Import of image and dicom-header as txt**
+
 IDL do not accept unprocessed (raw) dicom files from Carestream. ImageJ do. Images exported from ImageJ by Save as -> Text Image. Also header info was saved as text, then imported to ImageQC. Find from the File menu "Read image and header as txt". Header info will be asked for in the process. Image and header information can be saved together as .dat file. Dat files can be opened in ImageQC the same way as dicom files can.
 
 **Miscellaneuos**
