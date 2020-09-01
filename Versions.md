@@ -1,9 +1,10 @@
 ## Current version
-Current version [1.74: Published 21.04.2020](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-174) - Updates on Automation templates, sorting options and bugfixes.
+Current version [1.81: Published 01.09.2020](https://github.com/EllenWasbo/ImageQC/wiki/Versions#version-181) - Included RenameDICOM. Bugfixes.
 
 Get notified when a new version is available. Send me an e-mail ellen.wasbo(-the-curly-a-)sus.no and I'll put you on the notify-list.
 
 ## Version history
+* [1.74: Published 21.04.2020](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-174) - Updates on Automation templates, sorting options and bugfixes.
 * [1.71: Published 31.01.2020](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-171) - Bugfixes related to MR as new modality option
 * [1.7: Published 10.12.2019](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-17) - Rebuild on user settings
 * [1.61: Published 30.07.2019](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-161) - Quick fix of some errors of v1.60
@@ -22,6 +23,27 @@ Get notified when a new version is available. Send me an e-mail ellen.wasbo(-the
 * [1.002: Published 03.01.2017](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-1002)
 * [1.001: Published 12.12.2016](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-1001)(Version logging starts)
 * 1.0:   actually many subversions
+
+## Version 1.81
+
+**RenameDICOM included in ImageQC**
+RenameDICOM was a standalone application, but now included in ImageQC for your convenience. DICOM files often have names that do not reflect the content. Use RenameDICOM to name the files based on the header information. Build templates for automation of renaming for different tasks. Find RenameDICOM in the File menu and as a separat tab in the Settings dialog box.
+
+**Fix of errors introduced in previous version (v1.74)**
+* From version 1.74 series UID replaced datetime and seriesNmb to group images of same series during QuickTest. This did not work for all datasets. Now special treatment to GE CT is performed. Might not always work….
+* Fixed bugs in the multi-level sorting option fixed. Errors seen especially with use of descending sorting order.
+* Fixed bug in Automation dialog on option to put all files from Archive back into top folder to re-run analysis.
+
+**Import of image and dicom-header as txt**
+IDL do not accept unprocessed (raw) dicom files from Carestream. ImageJ do. Images exported from ImageJ by Save as -> Text Image. Also header info was saved as text, then imported to ImageQC. Find from the File menu "Read image and header as txt". Header info will be asked for in the process. Image and header information can be saved together as .dat file. Dat files can be opened in ImageQC the same way as dicom files can.
+
+**Miscellaneuos**
+* When output-template set up to "pr series" and not all images in that series was included for quicktest this might cause errors (including empty results for those images not marked). Fixed this error.
+* Ctrl+A now available to select all images in list
+* Table view now better in sync with active image in file list.
+* Added MR tags (receive and transmit coil name) + test for object center in image
+* Added option to export config file as XML to view content in fx Excel
+
 
 ## Fixes Version 1.74
 
