@@ -42,7 +42,7 @@ Acceptable settings for the GE phantom:
 
 ## MTF
 MTF can be calculated from
-* Bead
+* Bead - based on [J Appl Clin Med Phys, Vol 14. No4, 2013, pp216..](https://aapm.onlinelibrary.wiley.com/doi/full/10.1120/jacmp.v14i4.3905)
 * [Wire](https://github.com/EllenWasbo/ImageQC/wiki/MTF-from-wire-or-capillary-tube)
 * [Circular edge](https://github.com/EllenWasbo/ImageQC/wiki/MTF-from-circular-edge-on-CT-images)
 
