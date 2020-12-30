@@ -16,7 +16,7 @@ If the template returns the same name for more than one subfolder or file _NNN w
 
 Sometimes Xs will appear if the format don't fit e.g. number 22222 and format code i03 (3 digits) gives XXX. Try changing the format code (see below or in test formats in the Settings window (Rename DICOM).
 
-##Renaming files and folders
+## Renaming files and folders
 
 If you are not sure which name format that will work for you, the 'Test 10 first' button might be useful to get a quick test on the current name format.
 
@@ -34,32 +34,32 @@ The IDL format codes is used. For details you will be referred to the [IDL manua
 
 Some of the default format codes will be explained here to give examples of how to change them:
 
-###i04
+### i04
 'i' means integer
 '0' means zero padding
 '4' means 4 digits
 Ex: 2 becomes 0002, 2222 becomes 2222, 22222 becomese XXXX (too many digits)
 
-###a
+### a
 'a' means text as is
 Adding a number means taking the first characters of the string.
 Ex: format a4 of string 'bananas' becomes 'bana'
 
-###f0.1
+### f0.1
 'f' means floating number
 '0' means as many integer-digits as needed
 '.1' means one decimal
 Ex: 222.222 becomes 222.2, 2 becomes 2.0
 
-###f2.1
+### f2.1
 '2' means 2 digits before comma
 Ex: 2 becomes 02.0, 22.222 becomes 22.2, 222.22 becomes XX
 
-###"hello",f2.1
+### "hello",f2.1
 Quoted text separated by comma before the number format may help to remember which number was what. Avoid characters that will not work in filenames.
 Ex: 2 becomes hello02.0
 
-##Save templates
+## Save templates
 It is possible to save a name format as a template for a specific purpose. The template will save the named elements from the list and the format codes. If the DICOM tag-list is changed and saved to config file (Settings) this may corrupt other templates.
 
 At least one template is required so to delete the default template you need to create a new first and then delete the default.
