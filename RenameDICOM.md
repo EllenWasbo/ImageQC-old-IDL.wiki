@@ -14,7 +14,7 @@ To test the name format with a few files (the process might take a while with ma
 
 If the template returns the same name for more than one subfolder or file _NNN will be added to the name (NNN represents a number). 
 
-Sometimes Xs will appear if the format don't fit e.g. number 22222 and format code i03 (3 digits) gives XXX. Try changing the format code (see below or in test formats in the Settings window (Rename DICOM).
+Sometimes Xs will appear if the format don't fit e.g. number 22222 and format code i03 (3 digits) gives XXX. Try changing the format code (see [below](https://github.com/EllenWasbo/ImageQC/wiki/RenameDICOM#how-to-set-the-format-code-for-an-element) or in test formats in the Settings window (Rename DICOM).
 
 ## Renaming files and folders
 
