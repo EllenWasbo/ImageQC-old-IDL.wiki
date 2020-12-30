@@ -3,4 +3,4 @@ Tests for CT, Xray, nuclear medicine (planar, SPECT, PET) are implementet. For M
 
 Use the sidebar to navigate to the different wiki-pages.
 
-![image](https://user-images.githubusercontent.com/16964680/79854190-5ff86180-83c9-11ea-96ae-16945183d738.png)
+![image](https://user-images.githubusercontent.com/16964680/103351159-959a3200-4aa2-11eb-8f76-157699c9f7c5.png)
