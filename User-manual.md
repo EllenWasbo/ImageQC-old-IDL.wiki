@@ -4,6 +4,7 @@ General functionalities
  * [Centering](https://github.com/EllenWasbo/ImageQC/wiki/Centering)
  * [Exporting results](https://github.com/EllenWasbo/ImageQC/wiki/Exporting-results)
  * [Visualization](https://github.com/EllenWasbo/ImageQC/wiki/Visualization)
+ * [RenameDICOM](https://github.com/EllenWasbo/ImageQC/wiki/RenameDICOM)
  * [Manipulating DICOM info](https://github.com/EllenWasbo/ImageQC/wiki/Manipulating-header-info)
  * [Saving and manipulating .dat files](https://github.com/EllenWasbo/ImageQC/wiki/Saving-and-manipulating-.dat-files)
 
