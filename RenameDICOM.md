@@ -34,28 +34,28 @@ The IDL format codes is used. For details you will be referred to the [IDL manua
 
 Some of the default format codes will be explained here to give examples of how to change them:
 
-<i04>
+`i04`
 'i' means integer
 '0' means zero padding
 '4' means 4 digits
 Ex: 2 becomes 0002, 2222 becomes 2222, 22222 becomese XXXX (too many digits)
 
-<a0>
+`a0`
 'a' means text as is
 Adding a number means taking the first characters of the string. a0 = all characters
 Ex: format a4 of string 'bananas' becomes 'bana'
 
-<f0.1>
+`f0.1`
 'f' means floating number
 '0' means as many integer-digits as needed
 '.1' means one decimal
 Ex: 222.222 becomes 222.2, 2 becomes 2.0
 
-<f2.1>
+`f2.1`
 '2' means 2 digits before comma
 Ex: 2 becomes 02.0, 22.222 becomes 22.2, 222.22 becomes XX
 
-<"hello",f2.1>
+`"hello",f2.1`
 Quoted text separated by comma before the number format may help to remember which number was what. Avoid characters that will not work in filenames.
 Ex: 2 becomes hello02.0
 
