@@ -12,5 +12,5 @@ All results are calculated as the QuickTest-button is pressed or automatically w
 
 The results from the tests can be exported (copied to clipboard) as a table and can be pasted directly into Excel. The first time exporting use export with headers, and later you could export without headers.
 
-NB: for the MTF test (Xray and CT) the center of the ROI can be set separately.
+Note that for some tests there is an option to set an extra offset for the ROI.
 
