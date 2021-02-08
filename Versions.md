@@ -25,8 +25,8 @@ Get notified when a new version is available. Send me an e-mail ellen.wasbo(-the
 * [1.001: Published 12.12.2016](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-1001)(Version logging starts)
 * 1.0:   actually many subversions
 
-## Version 1.85 (1.82..1.85)
-
+## Version 1.85
+Versions 1.82..1.85
 ### General / performance
 **Extra offset**
 Previously extra offset only for MTF and same for CT and Xray - now split so that the same parameter set can have separate values for CT and Xray. Added option to define offset by mm, not only by pix
