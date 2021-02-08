@@ -1,3 +1,1 @@
-Currently only one test for MR is implementet. This test extract the imaging frequency from the DICOM header as this is used as a constancy test for MR.
-
-Do you have specific tests in mind that you wish for? Find the [issues](https://github.com/EllenWasbo/ImageQC/issues) tab here on github and tell me about it.
+This part must be regarded as under construction. Currently only two test for MR is implementet. One for extracting the imaging frequency from the DICOM header as this is used as a constancy test for MR and one for evaluationg the positioning of the phantom to test whether it affected the results. Probably more tests will come, but if you have specific tests in mind that you wish for you could find the [issues](https://github.com/EllenWasbo/ImageQC/issues) tab here on github and tell me about it.
