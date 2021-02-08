@@ -1,10 +1,10 @@
 ## Current version
-Current version [1.81: Published 01.09.2020](https://github.com/EllenWasbo/ImageQC/wiki/Versions#version-181) - Included RenameDICOM. Bugfixes.
-(v1.85 coming up in a few days...)
+Current version [1.85: Published 08.02.2021](https://github.com/EllenWasbo/ImageQC/wiki/Versions#version-185)
 
 Get notified when a new version is available. Send me an e-mail ellen.wasbo(-the-curly-a-)sus.no and I'll put you on the notify-list.
 
 ## Version history
+* [1.81: Published 01.09.2020](https://github.com/EllenWasbo/ImageQC/wiki/Versions#version-181) - Included RenameDICOM. Bugfixes.
 * [1.74: Published 21.04.2020](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-174) - Updates on Automation templates, sorting options and bugfixes.
 * [1.71: Published 31.01.2020](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-171) - Bugfixes related to MR as new modality option
 * [1.7: Published 10.12.2019](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-17) - Rebuild on user settings
@@ -24,6 +24,49 @@ Get notified when a new version is available. Send me an e-mail ellen.wasbo(-the
 * [1.002: Published 03.01.2017](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-1002)
 * [1.001: Published 12.12.2016](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-1001)(Version logging starts)
 * 1.0:   actually many subversions
+
+## Version 1.85 (1.82..1.85)
+
+### General / performance
+**Extra offset**
+Previously extra offset only for MTF and same for CT and Xray - now split so that the same parameter set can have separate values for CT and Xray. Added option to define offset by mm, not only by pix
+
+**Avoid crash on save**
+Now checking for writing permissions before executing SAVE and PRINTF (instead of crashing….). Config file can now have any location. The location information will be saved in file on C:\Temp
+
+**Blocking functionality**
+To prevent saving to config by several users at the same time blocking is used. The functionality is updated.
+* Moved blockingstamp to config structure (not a txt file anymore)
+* Username and time of last update to config-file shown in settings (lower left corner)
+* Button 'Reset blocking' changed to 'Claim permission to save' same effect as before.
+* Also option to autodelete blocking after x hours (default 8 hours).
+
+**Bugfixes including**
+Among the bugfixes are:
+* RenameDICOM now saving templates properly
+* RenameDICOM now handle input as multiframe files already open in ImageQC
+* QuickTest - delete templates now work
+* Fixed error on sorting images (linked to automation templates not existing with fresh config file)
+* MultiMark selection now kept after a visit to the Settings-window (restore option)
+* Saving/restoring to config file with lost contact to file-path now with error message
+* Accepting DAP as byte(4) - please tell if you see similar issues with byte-error and ImageQC crashing. It's a quick fix, but I would have to know about it and test.
+		
+### Settings
+* Importing selected templates from other config file now possible
+* Now possible to add DICOM information to QuickTest output exceeding those predefined in 'Header info' test. Define these in Settings -> QuickTest Output templates (lower right corner)
+* Option to test RenameDICOM template output on DICOM file.
+
+### Automation-templates
+* Any DICOM information can be added as criterion for importing/sorting DICOM files from the image pool.
+* Better information dialog after import/sorting from the image pool.
+	
+### CT
+* Better search for max of MTF CT bead - previously failed with smooth filters
+* Added test ROI with option for extra offset - useful for additional tests with automation template. ROI can be circular, rectangular (optionally rotated).
+
+### NM
+* Added possibility to view and save geometric mean images (as .dat) from AP/PA images. Per se it is assumed that the frames is in one file with all images from both detectors combined - first half of imagestack = first detector, second half of imagestack is opposite detector. (Works with one file from Siemens - not tested for any other filetypes - please tell if you want to test with another filetype/vendor).
+
 
 ## Version 1.81
 
