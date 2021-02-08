@@ -38,7 +38,7 @@ Now checking for writing permissions before executing SAVE and PRINTF (instead o
 To prevent saving to config by several users at the same time blocking is used. The functionality is updated.
 * Moved blockingstamp to config structure (not a txt file anymore)
 * Username and time of last update to config-file shown in settings (lower left corner)
-* Button 'Reset blocking' changed to 'Claim permission to save' same effect as before.
+* Button 'Remove blocking' changed to 'Claim permission to save' same effect as before.
 * Also option to autodelete blocking after x hours (default 8 hours).
 
 **Bugfixes including**
