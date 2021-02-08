@@ -8,6 +8,7 @@ With QuickTest option:
 * [CT number linearity](https://github.com/EllenWasbo/ImageQC/wiki/CT-tests#ct-number-linearity)
 * [HU water](https://github.com/EllenWasbo/ImageQC/wiki/CT-tests#hu-water)
 * [Header info](https://github.com/EllenWasbo/ImageQC/wiki/CT-tests#header-info)
+* [ROI](https://github.com/EllenWasbo/ImageQC/wiki/CT-tests#roi)
 
 Without QuickTest option:
 * [NPS](https://github.com/EllenWasbo/ImageQC/wiki/CT-tests#nps)
@@ -48,7 +49,7 @@ MTF can be calculated from
 
 Note that the position of the MTF-ROI may have an extra offset or the center of the ROI may be found from the maximum value ine the image (useful for finding the bead/wire automatically).
 
-If you are using the bead option with sharp kernels inspect the xy-profiles to check whether the image is generated with high enough HU-values. In my experience, to get the correct MTF for sharp kernels, you will need to have an extended CT scale (possible, but not default for Siemens scanners).
+If you are using the bead option with sharp kernels inspect the xy-profiles to check whether the image is generated with high enough HU-values. In my experience, to get the correct MTF for sharp kernels, you will need to have an extended CT scale (possible, but not default for Siemens scanners - NB - turn of iterative reconstruction to make it available).
 
 ## CT number linearity
 Calculate mean value in user-defined ROIs. The material, size, position and density can be set by the user. The mean values are plotted against the user-defined density. The defined positions sets a search ROI and then the center of the cylinders is fine-tuned based on the sum of all (or selected) images. This fine-tuning can optionally be avoided.
@@ -60,6 +61,9 @@ For this test the avarage HU in a circular ROI in a water phantom can be found.
 
 ## Header info
 Extract information from the DICOM header. Currently these tags are listed: kVp, mAs, CTDIvol and software version. This list might seem random and strange, but has been developed to meet specific tasks that we have found useful. F.x. mAs to plot mAs profile for AEC protocols. Software version for constancy tests to detect changes when our engineers forget to tell us. 
+
+## ROI
+Define a rectangular or circular ROI optionally with a rotation and optionally with an extra offset.
 
 ## NPS
 Noise Power Spectrum is calculated from ROIs at a given distance from center. See fx ICRU87 for more details on how this is calculated. The user can set the ROI size, number of ROIs and distance from center. The user can also add smoothing to the NPS curve (careful) and set the sampling frequncy of the curve. There is also an option to plot the average of NPS for all slices or to have the results slice by slice.
