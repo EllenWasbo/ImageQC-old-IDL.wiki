@@ -1,4 +1,4 @@
-Data in tables, plots and DICOM header data can by exported by the copy-to-clipboard function using the copy-button ![](https://github.com/EllenWasbo/ImageQC/blob/master/images/copy.bmp). The data can be pasted directly into Excel.
+Data in tables, plots and DICOM header data can by exported by the copy-to-clipboard function using the copy-button ![](https://github.com/EllenWasbo/ImageQC/blob/master/images/copy.bmp). The data can be pasted directly into Excel. See also more advanced export settings using [QuickTest](https://github.com/EllenWasbo/ImageQC/wiki/QuickTest-output-template).
 
 The export settings (upper right corner) define the decimal mark. 
 
