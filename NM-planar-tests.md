@@ -10,6 +10,7 @@ Without QuickTest option:
 * [Energy spectrum](https://github.com/EllenWasbo/ImageQC/wiki/NM-planar-tests#energy-spectrum)
 * [Scan speed](https://github.com/EllenWasbo/ImageQC/wiki/NM-planar-tests#scan-speed)
 * [MTF](https://github.com/EllenWasbo/ImageQC/wiki/NM-planar-tests#mtf)
+* [Geometric Mean](https://github.com/EllenWasbo/ImageQC/wiki/NM-planar-tests#geometric-mean)
 
 ## Uniformity
 Calculate uniformity according to NEMA NU-1 2007.
@@ -47,3 +48,6 @@ MTF can be calulated from
 * Line-source
 * Edge (similar to what we do for Xray-detectors)
 * [Circular edge](https://github.com/EllenWasbo/ImageQC/wiki/MTF-from-circular-edge-on-CT-images) - have used this experimentally for the petri-dish we use for the sensitivity test.
+
+## Geometric mean
+With this test you can view or save the geometric mean of AP + PA images. NB - this is only tested with images from our Siemens Intevo system with our protocol. Please verify. 
