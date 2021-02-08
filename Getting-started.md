@@ -5,7 +5,7 @@ The software is licensed under the terms of [GPL v2](http://choosealicense.com/l
 The project is coded in IDLv8.5+.
 
 ### How to run the executable ImageQC without coding skills
-Download [ImageQC.zip (current version 1.81)](https://dl.orangedox.com/lfSdUuVtciOBLRypk1), unzip and run ImageQC.exe (.sav if you have IDL installed).
+Download [ImageQC.zip (current version 1.85)](https://dl.orangedox.com/KN86vWiUIBzuL5NNkd), unzip and run ImageQC.exe (.sav if you have IDL installed).
 
 **If running exe files is prohibited by your system:**
 If you have IDL installed on your computer (I guess IDL VM will be sufficient) you can simply run the ImageQC.sav instead.  The only thing the .exe file does is to run the ImageQC.sav.
