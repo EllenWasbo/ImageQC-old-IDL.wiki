@@ -4,7 +4,7 @@ Use the mulitmark option to mark the images for the different tests. Some images
 
 ![image](https://user-images.githubusercontent.com/16964680/68897753-6ace0c80-072e-11ea-8d51-2cb8bce76c43.png)
 
-The templates can be deleted, duplicated, resorted and overviewed in the QuickTest manager (Settings).
+The templates can also be created, edited, deleted, duplicated, resorted and overviewed in the QuickTest manager (Settings).
 
 The output is customizable and can be edited using the [QuickTest output manager](https://github.com/EllenWasbo/ImageQC/wiki/QuickTest-output-template).
 
