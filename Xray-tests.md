@@ -6,6 +6,7 @@ With QuickTest option:
 * [Noise](https://github.com/EllenWasbo/ImageQC/wiki/Xray-tests#noise)
 * [Header info](https://github.com/EllenWasbo/ImageQC/wiki/Xray-tests#header-info)
 * [MTF](https://github.com/EllenWasbo/ImageQC/wiki/Xray-tests#mtf)
+* [ROI](https://github.com/EllenWasbo/ImageQC/wiki/Xray-tests#roi)
 
 Without QuickTest option:
 * [NPS](https://github.com/EllenWasbo/ImageQC/wiki/Xray-tests#nps)
@@ -37,6 +38,9 @@ To minimize effect of noise the LSF can be fitted to a gaussian or exponential. 
 Using smoothed curves for the sorted pixel values (edge spread function ESF) and extracting from this the smoothed line spread function (LSF) will degrade the true LSF. But the smoothing is performed with at known filter and can thus be corrected for in the final modulation transfer function (MTF).
 
 ![xmtf](https://cloud.githubusercontent.com/assets/16964680/21641502/81d7ede0-d27c-11e6-8f4c-9513fffb8f56.png)
+
+## ROI
+Define a rectangular or circular ROI optionally with a rotation and optionally with an extra offset.
 
 ## NPS
 Calculate noise power spectrum and optionally variance image.
