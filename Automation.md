@@ -2,11 +2,11 @@ Constancy controls have a repetitive nature. The Automation-template option is c
 
 When automation templates are defined they will appear in the list of templates when using the "Open files with automation template" option. ![Open with automation](https://user-images.githubusercontent.com/16964680/39289441-7278996c-492c-11e8-9475-a19030d692c1.png)
 
-![image](https://user-images.githubusercontent.com/16964680/107222282-01ae7500-6a15-11eb-8567-343b78f055ff.png)
+![image](https://user-images.githubusercontent.com/16964680/113826633-b13c6500-9782-11eb-9dce-9749f503d9d9.png)
 
 The Automation template manager can be found from the Settings-menu or any of the gears-buttons.
 
-![image](https://user-images.githubusercontent.com/16964680/113826633-b13c6500-9782-11eb-9dce-9749f503d9d9.png)
+
 
 In brief how we use ImageQC to automate analysis of constancy controls in Stavanger:
 
