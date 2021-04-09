@@ -1,9 +1,10 @@
 ## Current version
-Current version [1.85: Published 08.02.2021](https://github.com/EllenWasbo/ImageQC/wiki/Versions#version-185). Download [link](https://dl.orangedox.com/KN86vWiUIBzuL5NNkd) for zip with executable file.
+Current version [1.89: Published 08.02.2021](https://github.com/EllenWasbo/ImageQC/wiki/Versions#version-189). Download [link](https://dl.orangedox.com/NFS4qS2rvuqQQtx01F) for zip with executable file.
 
 Get notified when a new version is available. Send me an e-mail ellen.wasbo(-the-curly-a-)sus.no and I'll put you on the notify-list.
 
 ## Version history
+* [1.85: Published 08.02.2021](https://github.com/EllenWasbo/ImageQC/wiki/Versions#version-185)
 * [1.81: Published 01.09.2020](https://github.com/EllenWasbo/ImageQC/wiki/Versions#version-181) - Included RenameDICOM. Bugfixes.
 * [1.74: Published 21.04.2020](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-174) - Updates on Automation templates, sorting options and bugfixes.
 * [1.71: Published 31.01.2020](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-171) - Bugfixes related to MR as new modality option
@@ -24,6 +25,38 @@ Get notified when a new version is available. Send me an e-mail ellen.wasbo(-the
 * [1.002: Published 03.01.2017](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-1002)
 * [1.001: Published 12.12.2016](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-1001)(Version logging starts)
 * 1.0:   actually many subversions
+
+## Version 1.89
+
+### General / performance
+- Alternative save path if writing permission missing on ImageQC\data = C:\Users\<username>\Documents\ 
+- Bugfixes 
+
+### Automation templates
+- Removed option include data in subfolders and only analyse last date as newer/better options have replaced the need for these. (Run automation for selected files and move all files out of archive).
+- Included visual feedback on output template linked to parameter set.
+
+### CT
+- Added tag 0053,1042 to kernel informaiton when GE CT = IR or AI strength
+- Image number from GE DICOM is string - converted to number to work with the automated MTF_NPS analysis
+- Added Filtertype and spot size to the information-fields (below the image)
+
+### Xray 
+- Added option to read GE Xray QAP result files using automation template
+- Added more options on table output for the homogeneity test (calculated difference from average)
+- Added test ROI with option for extra offset - useful for additional tests with automation template
+	- ROI can be circular, rectangular (optionally rotated)
+- Added option to change the ROI size for the noise test (default is equal to old preset)
+- Added focal spot size to the information-fields (below the image)
+
+### Automated MTF-NPS calculations (from File menu)
+- Added info-tab describing the expected input and how it is treated
+- Added option to split series selecting z-ranges for MTF and NPS
+- Bugfixes
+
+### RenameDICOM 
+- Browse folder text field now editable
+
 
 ## Version 1.85
 Versions 1.82..1.85
