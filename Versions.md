@@ -1,9 +1,10 @@
 ## Current version
-Current version [1.89: Published 09.04.2021](https://github.com/EllenWasbo/ImageQC/wiki/Versions#version-189). Download [link](https://dl.orangedox.com/NFS4qS2rvuqQQtx01F) for zip with executable file.
+Current version [1.89: Published 22.04.2021](https://github.com/EllenWasbo/ImageQC/wiki/Versions#version-1891). Download [link](https://dl.orangedox.com/GZy6ohnc7gR1hcMsiH) for zip with executable file.
 
 Get notified when a new version is available. Send me an e-mail ellen.wasbo(-the-curly-a-)sus.no and I'll put you on the notify-list.
 
 ## Version history
+* [1.89: Published 09.04.2021](https://github.com/EllenWasbo/ImageQC/wiki/Versions#version-189)
 * [1.85: Published 08.02.2021](https://github.com/EllenWasbo/ImageQC/wiki/Versions#version-185)
 * [1.81: Published 01.09.2020](https://github.com/EllenWasbo/ImageQC/wiki/Versions#version-181) - Included RenameDICOM. Bugfixes.
 * [1.74: Published 21.04.2020](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-174) - Updates on Automation templates, sorting options and bugfixes.
@@ -25,6 +26,17 @@ Get notified when a new version is available. Send me an e-mail ellen.wasbo(-the
 * [1.002: Published 03.01.2017](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-1002)
 * [1.001: Published 12.12.2016](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-1001)(Version logging starts)
 * 1.0:   actually many subversions
+
+## Version 1.89.1
+
+### Bugfix: 
+Introduced GE DICOM info about IR/AI strength and with that introduced error for some older GE. Fixed.
+
+### NM - Uniformity and SNI
+* Option to view the curvature corrected image in the Image Result tab
+* Option to plot the curvature correction to verify the correction (only in the Uniformity tab)
+* SNI - more options to change parameters and to visualize steps in the calculation
+* SNI - estimated quantum noise now corrected by the mean value of the correction matrix within the ROI. (Saw that this was needed when watching the NPS curves and corresponding estimated quantum noise portion).
 
 ## Version 1.89
 
