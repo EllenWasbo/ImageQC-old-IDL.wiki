@@ -1,9 +1,10 @@
 ## Current version
-Current version [1.89: Published 22.04.2021](https://github.com/EllenWasbo/ImageQC/wiki/Versions#version-1891). Download [link](https://dl.orangedox.com/GZy6ohnc7gR1hcMsiH) for zip with executable file.
+Current version [1.89.1: Published 22.04.2021](https://github.com/EllenWasbo/ImageQC/wiki/Versions#version-1891). Download [link](https://dl.orangedox.com/GZy6ohnc7gR1hcMsiH) for zip with executable file.
 
 Get notified when a new version is available. Send me an e-mail ellen.wasbo(-the-curly-a-)sus.no and I'll put you on the notify-list.
 
 ## Version history
+* [1.89.1: Published 22.04.2021](https://github.com/EllenWasbo/ImageQC/wiki/Versions#version-1891) - updates on visualization NM planar SNI and Uniformity
 * [1.89: Published 09.04.2021](https://github.com/EllenWasbo/ImageQC/wiki/Versions#version-189)
 * [1.85: Published 08.02.2021](https://github.com/EllenWasbo/ImageQC/wiki/Versions#version-185)
 * [1.81: Published 01.09.2020](https://github.com/EllenWasbo/ImageQC/wiki/Versions#version-181) - Included RenameDICOM. Bugfixes.
