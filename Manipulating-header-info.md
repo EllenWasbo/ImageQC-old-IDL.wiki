@@ -1,3 +1,3 @@
 ![](https://user-images.githubusercontent.com/16964680/44523376-e252ee80-a6d9-11e8-98f7-14dba1f3d9a5.png)
 
-I have seen examples of DICOM images missing pixel size information. I guess some other reasons to change something might come up. You can edit all parameters read by ImageQC and save this for later use via a [.dat file](https://github.com/EllenWasbo/ImageQC/wiki/Saving-and-manipulating-.dat-files).
+I have seen examples of DICOM images missing pixel size information. I guess some other reasons to change something might come up. You can edit all parameters read by ImageQC and save this for later use via a [.dat file](https://github.com/EllenWasbo/ImageQC/wiki/Saving-and-manipulating-.dat-files). Find the edit button in the lower left toolbar (left of the image info box). Make sure to press enter when edited some information and Use to apply the change.
