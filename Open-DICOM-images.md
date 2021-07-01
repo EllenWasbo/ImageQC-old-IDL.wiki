@@ -5,3 +5,12 @@
 ![Open with automation](https://user-images.githubusercontent.com/16964680/39289441-7278996c-492c-11e8-9475-a19030d692c1.png) Open files using automation-templates for effectively analysing images on a routine basis (constancy controls). Read more about this [here](https://github.com/EllenWasbo/ImageQC/wiki/Automation).
 
 DICOM images can also be saved as .dat files, manipulated and opened in ImageQC. Read more about this [here](https://github.com/EllenWasbo/ImageQC/wiki/Saving-and-manipulating-.dat-files).
+
+Some DICOM images seem corrupt to IDL, but will open in ImageJ. Examples: Carestream harvested unprocessed images, Siemens Gamma Kamera curvature corrected images. To be able to view and analyse these images in ImageQC you can export image and header from ImageJ by the following steps:
+- Open the DICOM image in ImageJ
+- File - Save as - Text image - make sure the result file is .txt 
+- Select Image - Show Info (Ctrl+I) to view the header
+- File - Save as - make sure the result file is .txt 
+Now you have two txt files, one with the image and one with the header.
+- From ImageQC File-menu select 'Read image (and header) from text file'
+- Select the txt file with the image, then select the txt file with the header and third name the .dat file in which the image and header combination will be saved for using this further in ImageQC. Next time you will open this image just open the .dat file like any DICOM file. 
