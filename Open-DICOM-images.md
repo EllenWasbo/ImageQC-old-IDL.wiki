@@ -16,3 +16,4 @@ Now you have two txt files, one with the image and one with the header.
 - Select the txt file with the image, then select the txt file with the header and third name the .dat file in which the image and header combination will be saved for using this further in ImageQC. Next time you will open this image just open the .dat file like any DICOM file. 
 
 NB - for multiframe images like for the curvature corrected images from Siemens dual head gamma camera, each frame need to be saved separately, but the dicom header txt file can be reused for both.
+NB 2 - for the curvature corrected images from Siemens the original pixel size of 0.6 mm is kept even though the matrix is resized. Edit the pixel size to analyse f.x. the uniformity correctly. 
