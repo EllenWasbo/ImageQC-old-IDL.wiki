@@ -6,6 +6,8 @@
 
 DICOM images can also be saved as .dat files, manipulated and opened in ImageQC. Read more about this [here](https://github.com/EllenWasbo/ImageQC/wiki/Saving-and-manipulating-.dat-files).
 
+***
+
 Some DICOM images seem corrupt to IDL, but will open in ImageJ. Examples: Carestream harvested unprocessed images, Siemens gamma camera curvature corrected images. To be able to view and analyse these images in ImageQC you can export image and header from ImageJ by the following steps:
 - Open the DICOM image in ImageJ and File-Save as - Text image - make sure the result file is .txt 
 - Select 'Show Info' from the Image-menu (Ctrl+I) to view the header and File Save as - make sure the result file is .txt
@@ -15,4 +17,5 @@ Now you have two txt files, one with the image and one with the header.
 - Select the txt file with the image, then select the txt file with the header and third name the .dat file in which the image and header combination will be saved for using this further in ImageQC. Next time you will open this image just open the .dat file like any DICOM file. 
 
 NB - for multiframe images like for the curvature corrected images from Siemens dual head gamma camera, each frame need to be saved separately, but the dicom header txt file can be reused for both.
+
 NB 2 - for the curvature corrected images from Siemens the original pixel size of 0.6 mm is kept even though the matrix is resized. Edit the pixel size to analyse f.x. the uniformity correctly. See [here](https://github.com/EllenWasbo/ImageQC/wiki/Manipulating-header-info) how to manipulate the pixel size info.
