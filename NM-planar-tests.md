@@ -15,6 +15,8 @@ Without QuickTest option:
 ## Uniformity
 Calculate uniformity according to NEMA NU-1 2007.
 
+For Siemens equipment you might have point source images at short distance. ImageQC allow for a curvature correction before calculating the uniformity. Read more about this curvature correction here.
+
 ## SNI
 Structured Noise Index (SNI) is a measure of structured noise calculated from NPS. The test is based on the works by [_Nelson et al., J Nucl Med 2014; 55:169-174_](https://www.ncbi.nlm.nih.gov/pubmed/24212975)
 
