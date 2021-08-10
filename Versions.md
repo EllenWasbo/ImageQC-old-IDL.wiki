@@ -1,5 +1,5 @@
 ## Current version
-Current version [1.89.5: Published 10.08.2021](https://github.com/EllenWasbo/ImageQC/wiki/Versions#version-1895). Download [link]() for zip with executable file.
+Current version [1.89.5: Published 10.08.2021](https://github.com/EllenWasbo/ImageQC/wiki/Versions#version-1895). Download [link](https://dl.orangedox.com/obKDxjAvKUWBJI62lg) for zip with executable file.
 
 Get notified when a new version is available. Send me an e-mail ellen.wasbo(-the-curly-a-)sus.no and I'll put you on the notify-list.
 
@@ -29,7 +29,7 @@ Get notified when a new version is available. Send me an e-mail ellen.wasbo(-the
 * [1.001: Published 12.12.2016](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-1001)(Version logging starts)
 * 1.0:   actually many subversions
 
-## Version 1.89.2..5
+## Version 1.89.5
 (Added surface.bmp to images so replacing only ImageQC.sav will not be enough unless surface.bmp is added manually).
 
 ### General
