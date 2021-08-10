@@ -1,9 +1,10 @@
 ## Current version
-Current version [1.89.1: Published 22.04.2021](https://github.com/EllenWasbo/ImageQC/wiki/Versions#version-1891). Download [link](https://dl.orangedox.com/GZy6ohnc7gR1hcMsiH) for zip with executable file.
+Current version [1.89.5: Published 10.08.2021](https://github.com/EllenWasbo/ImageQC/wiki/Versions#version-1895). Download [link]() for zip with executable file.
 
 Get notified when a new version is available. Send me an e-mail ellen.wasbo(-the-curly-a-)sus.no and I'll put you on the notify-list.
 
 ## Version history
+* [1.89.5: Published 10.08.2021](https://github.com/EllenWasbo/ImageQC/wiki/Versions#version-1895)
 * [1.89.1: Published 22.04.2021](https://github.com/EllenWasbo/ImageQC/wiki/Versions#version-1891) - updates on visualization NM planar SNI and Uniformity
 * [1.89: Published 09.04.2021](https://github.com/EllenWasbo/ImageQC/wiki/Versions#version-189)
 * [1.85: Published 08.02.2021](https://github.com/EllenWasbo/ImageQC/wiki/Versions#version-185)
@@ -27,6 +28,32 @@ Get notified when a new version is available. Send me an e-mail ellen.wasbo(-the
 * [1.002: Published 03.01.2017](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-1002)
 * [1.001: Published 12.12.2016](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-1001)(Version logging starts)
 * 1.0:   actually many subversions
+
+## Version 1.89.2..5
+(Added surface.bmp to images so replacing only ImageQC.sav will not be enough unless surface.bmp is added manually).
+
+### General
+* Added visualizer - surface plot (new button in toolbar to the lower left of the image display)
+* Code for reading DICOM header rewritten to be more robust
+* Added instructions in manual for how to read images via ImageJ if IDL do not accept the DICOM (e.g. Carestream harvested unprocessed images, curvature corrected images from Siemens gamma camera). See description here: https://github.com/EllenWasbo/ImageQC/wiki/Open-DICOM-images)
+* Layout of settings: bottom buttons moved to left - better on small screen.
+
+### Automation templates
+* The function for moving files out of the Archive to rerun the analysis will now have the option to select start date for this process.
+* More options to stop/continue/skip to next when looping through multiple templates (default setting to auto-continue can be found in Automation settings)
+
+### NM - barphantom
+* Fixed error in test BarPhantom when the order of barwidths differ between the images (used to be locked to the active image).
+
+### NM - Uniformity and SNI 
+* Curvature correction for point source images at short distance changed from parameter based to a curvefit. The fitted parameters are listed in the supplement table which is also possible to add to the QuickTest output. Read more about this in the user manual. Also the save corrected image as dat is removed as the options to view and verify the corrected image was improved in v1.89.1
+Speeded up SNI calculation by averaging not only by equal distances from center but also close to equal distances from center (1/10th of the defined smoothing width regarded as close enough) 
+
+### PET
+* Uniformity - values from center ROI no longer missing in visual plot.
+
+### MR
+* Set fixed number of decimals for center frequency to 6 due to a fix in a previous version optimizing number of digits in general that did not work well for this parameter.
 
 ## Version 1.89.1
 
