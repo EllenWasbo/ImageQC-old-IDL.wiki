@@ -6,7 +6,7 @@ Use the mulitmark option to mark the images for the different tests. Some images
 
 The templates can also be created, edited, deleted, duplicated, resorted and overviewed in the QuickTest manager (Settings).
 
-The output is customizable and can be edited using the [QuickTest output manager](https://github.com/EllenWasbo/ImageQC/wiki/QuickTest-output-template).
+The output is customizable and can be edited using the [QuickTestOutput manager](https://github.com/EllenWasbo/ImageQC/wiki/QuickTestOutput-template).
 
 All results are calculated as the QuickTest-button is pressed or automatically when an [automation template](https://github.com/EllenWasbo/ImageQC/wiki/Automation) is used.
 
