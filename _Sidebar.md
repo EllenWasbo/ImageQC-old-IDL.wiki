@@ -12,7 +12,7 @@
   * [.dat files](https://github.com/EllenWasbo/ImageQC/wiki/Saving-and-manipulating-.dat-files)
   * [Parameter sets](https://github.com/EllenWasbo/ImageQC/wiki/Parameter-sets)
   * [QuickTest](https://github.com/EllenWasbo/ImageQC/wiki/QuickTest)
-  * [QuickTest output](https://github.com/EllenWasbo/ImageQC/wiki/QuickTest-output-template)
+  * [QuickTestOutput](https://github.com/EllenWasbo/ImageQC/wiki/QuickTest-output-template)
   * [Automation templates](https://github.com/EllenWasbo/ImageQC/wiki/Automation)
   * [CT tests](https://github.com/EllenWasbo/ImageQC/wiki/CT-tests)
   * [Xray tests](https://github.com/EllenWasbo/ImageQC/wiki/Xray-tests)
