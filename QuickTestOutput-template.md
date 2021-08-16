@@ -1,4 +1,4 @@
-A default setup for which results to export when using QuickTest templates is defined, but this is customizable by creating additional QuickTest output templates. Reach the QuickTest output manager from the Settings menu or from the ![image](https://user-images.githubusercontent.com/16964680/68898365-96052b80-072f-11ea-8fb9-c8a7bb9ba1e9.png)-buttons. Which output template to use is defined in the parameter-sets.
+A default setup for which results to export when using QuickTest templates is defined, but this is customizable by creating additional QuickTestOutput templates. Reach the QuickTestOutput manager from the Settings menu or from the ![image](https://user-images.githubusercontent.com/16964680/68898365-96052b80-072f-11ea-8fb9-c8a7bb9ba1e9.png)-buttons. Which output template to use is defined in the parameter-sets.
 
 ![image](https://user-images.githubusercontent.com/16964680/107221777-61585080-6a14-11eb-8ee2-5ca3410d4d69.png)
 
