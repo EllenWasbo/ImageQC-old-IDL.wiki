@@ -20,7 +20,7 @@ What happens during the automatic analysis in ImageQC:
  * if a specified sorting of the images is defined in the automation-template, this will enable the same sorting for each date
  * the analysis for each acquisition date will be performed given the specified [parameter-set](https://github.com/EllenWasbo/ImageQC/wiki/Parameter-set) and [QuickTest](https://github.com/EllenWasbo/ImageQC/wiki/QuickTest)-template
  * analysed files can automatically be placed in an Archive folder with one subfolder for each date
- * the results are appended to a txt file or if this txt file is not specified the user will be prompted to paste results from clipboard to txt-file or Excel-spreadsheet. The format of this output is specified in the [QuickTest Output](https://github.com/EllenWasbo/ImageQC/wiki/QuickTest-output-template)-template via the Parameter set.
+ * the results are appended to a txt file or if this txt file is not specified the user will be prompted to paste results from clipboard to txt-file or Excel-spreadsheet. The format of this output is specified in the [QuickTestOutput](https://github.com/EllenWasbo/ImageQC/wiki/QuickTestOutput-template)-template via the Parameter set.
  * there is also an option for non-image input like vendor test reports. These will not be imported and sorted as the DICOM images and one will have to place these reports in the input folder for the specific equipment manually or with some sort of auto-transfer. Per se this option is available for GE Xray QAP reports. There is a plan to expand this for other types of vendor specific reports in the future.
 
 ## Automatic routing of images
@@ -54,12 +54,12 @@ For each equipment one could specify a target-text file for the output or just p
 * Acquire the images supposed to be in the image set for the lab.
 * Open the images in ImageQC. If the order of the images might differ you might have to find a unique sorting for the images. Use the sort-button(A-Z) and build a robust sort template based on DICOM tags.
 * Decide which tests should be performed: Turn on the MultiMark option and select the test tabs and then mark the images (right click in file list) to be analysed with the selected test tab. When satisfied with your selection - save the selection as an QuickTest template.
-* Optionally create a new QuickTest Output template or reuse the default or existing template. 
+* Optionally create a new QuickTestOutput template or reuse the default or existing template. 
 * Decide which parameters to be used (or reuse an existing parameter set that fits the purpose). Export options transpose table and include headers will be ignored (output will always be in one row for each acquisition date and with headers only if file is empty).
-* Save the settings/parameters as a new parameter set (connect to the QuickTest Output template before saving).
+* Save the settings/parameters as a new parameter set (connect to the QuickTestOutput template before saving).
 * Go to Settings -> automation templates: Create an empty automation template by adding (+) and naming the template.
 * Define station name (select DICOM file to extract it) and folder path (where the images is sorted into from the image pool).
-* Define the sorting of the images if needed. Select parameter set (including QuickTest Output template) and QuickTest template.
+* Define the sorting of the images if needed. Select parameter set (including QuickTestOutput template) and QuickTest template.
 * Wait defining the txt-file for the output and turning on archiving until the template is tested and verified.
 * Import the images to the folder manually or using the import button.
 * Run the automation template and turn on the include headers temporary. Copy (button right to the QuickTest button) and paste to a txt file or Excel to evaluate the output format. Optionally customize an output template and connect to the parameter set.
