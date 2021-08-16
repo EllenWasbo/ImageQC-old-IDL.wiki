@@ -11,7 +11,7 @@ General functionalities
 User settings
  * [Parameter sets](https://github.com/EllenWasbo/ImageQC/wiki/Parameter-sets)
  * [QuickTest](https://github.com/EllenWasbo/ImageQC/wiki/QuickTest)
- * [QuickTestOutput](https://github.com/EllenWasbo/ImageQC/wiki/QuickTest-output-template)
+ * [QuickTestOutput](https://github.com/EllenWasbo/ImageQC/wiki/QuickTestOutput-template)
  * [Automation templates](https://github.com/EllenWasbo/ImageQC/wiki/Automation)
 
 Modality specific tests
