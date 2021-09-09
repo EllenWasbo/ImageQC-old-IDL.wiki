@@ -1,10 +1,11 @@
 ## Current version
 (v2.0 coming up soon)
-Current version [1.89.5: Published 10.08.2021](https://github.com/EllenWasbo/ImageQC/wiki/Versions#version-1895). Download [link](https://dl.orangedox.com/obKDxjAvKUWBJI62lg) for zip with executable file.
+Current version [2.0: Published 09.09.2021](https://github.com/EllenWasbo/ImageQC/wiki/Versions#version-20). Download [link](https://dl.orangedox.com/iUEo2R2PQaLTp1c0Ew) for zip with executable file.
 
 Get notified when a new version is available. Send me an e-mail ellen.wasbo(-the-curly-a-)sus.no and I'll put you on the notify-list.
 
 ## Version history
+* [2.0: Published 09.09.2021](https://github.com/EllenWasbo/ImageQC/wiki/Versions#version-20) - added MR tests, reading vendor QC reports, zoom
 * [1.89.5: Published 10.08.2021](https://github.com/EllenWasbo/ImageQC/wiki/Versions#version-1895)
 * [1.89.1: Published 22.04.2021](https://github.com/EllenWasbo/ImageQC/wiki/Versions#version-1891) - updates on visualization NM planar SNI and Uniformity
 * [1.89: Published 09.04.2021](https://github.com/EllenWasbo/ImageQC/wiki/Versions#version-189)
@@ -29,6 +30,41 @@ Get notified when a new version is available. Send me an e-mail ellen.wasbo(-the
 * [1.002: Published 03.01.2017](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-1002)
 * [1.001: Published 12.12.2016](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-1001)(Version logging starts)
 * 1.0:   actually many subversions
+
+## Version 2.0
+Version 2.0
+### Main changes: 
+* More options to read vendor test files (pdf,txt,xml) - included as automation templates
+* MR tests for ACR phantom (and others)
+* Added zoom option
+
+The list of loaded files can now show filenames, as before, or be set to show a string according to the RenameDICOM file template with template name equal to the modalityname. This is a quick option when actually renaming the files is not what you want.
+RenameDICOM - Added a few buttons for ease of use + fixed a bug when trying to save empty templates
+
+### Bugfixes
+* openMulti (the double-folder button) now also handle multiframe DICOM files
+* Setting offset for ROI-test with Xray now respond as intended
+
+### User settings
+* Some layout adjustments in Settings - hopefully to better understand how to use it.
+* Finished import option to import selected templates from existing config-files (easier to share templates)
+
+### Automation templates
+* Added option to read vendor test results from pdf and txt via automation templates. Currently these vendor result files handled: 
+ * Siemens CT Constancy and Siemens PET Daily QC (copied code from getSiemensQC to automate this process further)
+ * Added option to read PET Daily QC for newer models (VG76/VG80 at least)
+ * Option to read PET Daily QC xml files from Siemens PET-MR (QC…xml)
+ * Philips MR ACR and PIQT (read transmit gain and central frequency)
+ * GE QAP (xray)
+* Prompted to create empty resultfile for Automation template if path points to a file that do not exist.
+* Progress messages (top row main window) now show more information also when software is very busy (used to get white).
+
+### PET
+Changed Uniformity to be the first test and activate QuickTest and automation templates (primarily to include option to read PDF from Siemens Daily QC without using getSiemensQC as a standalone software)
+
+### MR
+Removed the temporary position test (nr.2) and replaced with SNR, PUI, Ghosting Ratio, Geometric Distortion, Slice Thickness and userdefined ROI. I'm not myself an MR physicist so please tell if I have done something stupid or not optimal.
+
 
 ## Version 1.89.5
 (Added surface.bmp to images so replacing only ImageQC.sav will not be enough unless surface.bmp is added manually).
