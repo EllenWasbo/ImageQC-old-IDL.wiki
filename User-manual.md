@@ -21,3 +21,4 @@ Modality specific tests
  * [SPECT tests](https://github.com/EllenWasbo/ImageQC/wiki/SPECT-tests)
  * [PET tests](https://github.com/EllenWasbo/ImageQC/wiki/PET-tests)
  * [MR tests](https://github.com/EllenWasbo/ImageQC/wiki/MR-tests)
+ * [Reading vendor QC report files](https://github.com/EllenWasbo/ImageQC/wiki/Reading-vendor-QC-report-files)
