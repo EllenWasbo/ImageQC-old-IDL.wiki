@@ -1,4 +1,5 @@
 ## Current version
+(v2.0 coming up soon)
 Current version [1.89.5: Published 10.08.2021](https://github.com/EllenWasbo/ImageQC/wiki/Versions#version-1895). Download [link](https://dl.orangedox.com/obKDxjAvKUWBJI62lg) for zip with executable file.
 
 Get notified when a new version is available. Send me an e-mail ellen.wasbo(-the-curly-a-)sus.no and I'll put you on the notify-list.
