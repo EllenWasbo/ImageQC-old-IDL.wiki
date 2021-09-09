@@ -2,4 +2,4 @@ Many user-definable settings can be saved to the config-file. More than one name
 
 When upgrading to a new version you could backup your old config file before replacing the software to be able to keep your preferred settings.
 
-![image](https://user-images.githubusercontent.com/16964680/68898479-d19ff580-072f-11ea-9882-4d9b19312933.png)
+![image](https://user-images.githubusercontent.com/16964680/132755597-151a7886-e28a-4452-988e-9a43eb520b39.png)
