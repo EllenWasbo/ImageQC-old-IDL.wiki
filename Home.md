@@ -5,4 +5,4 @@ The goal is to implement the tests quite flexible with visualization options to 
 
 Use the sidebar to navigate to the different wiki-pages.
 
-![image](https://user-images.githubusercontent.com/16964680/103351159-959a3200-4aa2-11eb-8f76-157699c9f7c5.png)
+![image](https://user-images.githubusercontent.com/16964680/132755262-d58ebbb3-af59-4d2f-8da5-5e24fce85565.png)
