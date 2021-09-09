@@ -6,7 +6,7 @@ When automation templates are defined they will appear in the list of templates 
 
 The Automation template manager can be found from the Settings-menu or any of the gears-buttons.
 
-![image](https://user-images.githubusercontent.com/16964680/113847313-a5a76900-9797-11eb-8472-873f66107cd0.png)
+![image](https://user-images.githubusercontent.com/16964680/132755856-d8d25f6a-907d-48c8-935f-009d76773987.png)
 
 In brief how we use ImageQC to automate analysis of constancy controls in Stavanger:
 
