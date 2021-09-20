@@ -3,7 +3,7 @@
 With QuickTest option:
 * [Header info](https://github.com/EllenWasbo/ImageQC/wiki/MR-tests#header-info)
 * [SNR - Signal Noise Ratio](https://github.com/EllenWasbo/ImageQC/wiki/MR-tests#snr)
-* [PUI - Percent Uniformity I](https://github.com/EllenWasbo/ImageQC/wiki/MR-tests#pui)
+* [PIU - Percent Integral Uniformity](https://github.com/EllenWasbo/ImageQC/wiki/MR-tests#pui)
 * [Ghosting Ratio](https://github.com/EllenWasbo/ImageQC/wiki/MR-tests#ghosting-ratio)
 * [Geometric Distortion](https://github.com/EllenWasbo/ImageQC/wiki/MR-tests#geometric-distortion)
 * [Slice thickness](https://github.com/EllenWasbo/ImageQC/wiki/MR-tests#slice-thickness)
@@ -21,7 +21,7 @@ Difference image is calculated from two consecutive images (image2-image1, image
 
 Center and size of phantom will be found from maximum x and y profiles to generate the ROI.
 
-## PUI
+## PIU
 Based on NEMA MS-3 2008
 
 Center and size of phantom will be found from maximum x and y profiles to generate the ROI.
