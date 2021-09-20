@@ -55,9 +55,9 @@ Ex: 222.222 becomes 222.2, 2 becomes 2.0
 '2' means 2 digits before comma
 Ex: 2 becomes 02.0, 22.222 becomes 22.2, 222.22 becomes XX
 
-`"hello",f2.1`
-Quoted text separated by comma before the number format may help to remember which number was what. Avoid characters that will not work in filenames.
-Ex: 2 becomes hello02.0
+`f2.1, "kVp"`
+Quoted text separated by comma before or after the number format may help to remember which number was what. Avoid characters that will not work in filenames.
+Ex: 2 becomes 02.0kVp
 
 ## Save templates
 It is possible to save a name format as a template for a specific purpose. The template will save the named elements from the list and the format codes. If the DICOM tag-list is changed and saved to config file (Settings) this may corrupt other templates.
