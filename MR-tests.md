@@ -4,7 +4,7 @@ With QuickTest option:
 * [Header info](https://github.com/EllenWasbo/ImageQC/wiki/MR-tests#header-info)
 * [SNR - Signal Noise Ratio](https://github.com/EllenWasbo/ImageQC/wiki/MR-tests#snr)
 * [PIU - Percent Integral Uniformity](https://github.com/EllenWasbo/ImageQC/wiki/MR-tests#pui)
-* [Ghosting Ratio](https://github.com/EllenWasbo/ImageQC/wiki/MR-tests#ghosting-ratio)
+* [Percent Signal Ghosting](https://github.com/EllenWasbo/ImageQC/wiki/MR-tests#precent-signal-ghosting)
 * [Geometric Distortion](https://github.com/EllenWasbo/ImageQC/wiki/MR-tests#geometric-distortion)
 * [Slice thickness](https://github.com/EllenWasbo/ImageQC/wiki/MR-tests#slice-thickness)
 * [ROI](https://github.com/EllenWasbo/ImageQC/wiki/MR-tests#roi)
@@ -27,8 +27,8 @@ Based on NEMA MS-3 2008
 Center and size of phantom will be found from maximum x and y profiles to generate the ROI.
 <img src="https://user-images.githubusercontent.com/16964680/132752766-feb3c201-348b-46ab-97e6-227e4a6520c8.png" width="200">
 
-## Ghosting ratio
-Ghosting Ratio = abs[ (left + right) - (top+bottom) ] / (2 * center)
+## Percent Signal Ghosting
+Percent Signal Ghosting (PSG) = 100. * abs[ (left + right) - (top+bottom) ] / (2 * center)
 Center of phantom will be found from maximum x and y profiles if marked for optimizing (else center of image).
 <img src="https://user-images.githubusercontent.com/16964680/132752910-012b1f76-1de0-470c-b81b-375a6909df78.png" width="200">
 
