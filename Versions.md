@@ -56,8 +56,8 @@ Added customizable templates to save selected image information as table (to cli
 ### Bugfixes:
 * Lower part of file-list disappearing now fixed
 * RenameDICOM:
- * Renaming files on USB-disk now fixed due to the hidden folder often found there
- * Renaming files where no information found for the chosen tags now handled
+    * Renaming files on USB-disk now fixed due to the hidden folder often found there
+    * Renaming files where no information found for the chosen tags now handled
 * openMulti (the double-folder button) handled multiframe DICOM files from version 2.0, but selecting single frames was not working properly. Now this is fixed.
 * And more…
 
