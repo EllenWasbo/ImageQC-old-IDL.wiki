@@ -1,10 +1,10 @@
 ## Current version
-(v2.0 coming up soon)
-Current version [2.0: Published 09.09.2021](https://github.com/EllenWasbo/ImageQC/wiki/Versions#version-20). Download [link](https://dl.orangedox.com/iUEo2R2PQaLTp1c0Ew) for zip with executable file.
+Current version [2.01: Published 15.10.2021](https://github.com/EllenWasbo/ImageQC/wiki/Versions#version-201). Download [link](https://dl.orangedox.com/6XwHhrcLnCsPVX8teZ) for zip with executable file.
 
 Get notified when a new version is available. Send me an e-mail ellen.wasbo(-the-curly-a-)sus.no and I'll put you on the notify-list.
 
 ## Version history
+* [2.01: Published 15.10.2021](https://github.com/EllenWasbo/ImageQC/wiki/Versions#version-201) - bugfixes and customizable DICOM info export
 * [2.0: Published 09.09.2021](https://github.com/EllenWasbo/ImageQC/wiki/Versions#version-20) - added MR tests, reading vendor QC reports, zoom
 * [1.89.5: Published 10.08.2021](https://github.com/EllenWasbo/ImageQC/wiki/Versions#version-1895)
 * [1.89.1: Published 22.04.2021](https://github.com/EllenWasbo/ImageQC/wiki/Versions#version-1891) - updates on visualization NM planar SNI and Uniformity
@@ -31,8 +31,39 @@ Get notified when a new version is available. Send me an e-mail ellen.wasbo(-the
 * [1.001: Published 12.12.2016](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-1001)(Version logging starts)
 * 1.0:   actually many subversions
 
+## Version 2.01
+
+### Config file
+* Added option to restore from existing config file at startup screen (when new version).
+* Added option to locate existing config file from User settings for easier access to redo the locate config file. (Locate config file differ from restore config file. Locate config file point to the path for the config file. Restore config file replace ImageQC\data\config.dat. Locate is useful when there are no writing permission to ImageQC\data or you have multiple installations sharing one config file. NB - those installations need to use the same version.) 
+* Added option to view the current config path as information from User settings ('View config path')
+
+### Automation templates
+Updated to also read Siemens CT constancy pdf files after upgrade to VB48A to VB20A
+
+### QuickTest
+When running QuickTest manually a finished-message will be displayed with option to copy to clipboard
+
+### Exporting DICOM info
+Added customizable templates to save selected image information as table (to clipboard or txt file). Same button as before - the copy button in the lower left corner. Default template having zPos and mAs to export mAs profiles when testing AEC for CT. To get all modality specific information (as default previously) select the 'Fill list…' option.
+
+### Fixes to MR tests introduced in v2.0
+* Changed MR test PUI to PIU :) Saved parameters for this test might be lost. Optionally send me the backup config file and I will fix it (I could not bother to make a general fix for all future for this short term mis-spelling).
+* Ghosting ratio multiplied with 100 to get Percent Signal Ghosting (PSG) according to ACR QC manual
+* Geometric distortion relative to true width and absolute value of difference - according to NEMA MS-2 regarded as a better reference than the one used in version 2.0. Also added red circle to visualize a circle of the actual width specified.
+* The plottet profiles from slice thickness were by error from the first row in each ROI, not the average profile as used in the calculations. This looked strange when considering the max value compared to the profile. Now fixed so that the plottet profile is the average profile too.
+
+### Bugfixes:
+* Lower part of file-list disappearing now fixed
+* RenameDICOM:
+ * Renaming files on USB-disk now fixed due to the hidden folder often found there
+ * Renaming files where no information found for the chosen tags now handled
+* openMulti (the double-folder button) handled multiframe DICOM files from version 2.0, but selecting single frames was not working properly. Now this is fixed.
+* And more…
+
+
 ## Version 2.0
-Version 2.0
+
 ### Main changes: 
 * More options to read vendor test files (pdf,txt,xml) - included as automation templates
 * MR tests for ACR phantom (and others)
