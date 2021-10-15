@@ -82,11 +82,11 @@ RenameDICOM - Added a few buttons for ease of use + fixed a bug when trying to s
 
 ### Automation templates
 * Added option to read vendor test results from pdf and txt via automation templates. Currently these vendor result files handled: 
- * Siemens CT Constancy and Siemens PET Daily QC (copied code from getSiemensQC to automate this process further)
- * Added option to read PET Daily QC for newer models (VG76/VG80 at least)
- * Option to read PET Daily QC xml files from Siemens PET-MR (QC…xml)
- * Philips MR ACR and PIQT (read transmit gain and central frequency)
- * GE QAP (xray)
+    * Siemens CT Constancy and Siemens PET Daily QC (copied code from getSiemensQC to automate this process further)
+    * Added option to read PET Daily QC for newer models (VG76/VG80 at least)
+    * Option to read PET Daily QC xml files from Siemens PET-MR (QC…xml)
+    * Philips MR ACR and PIQT (read transmit gain and central frequency)
+    * GE QAP (xray)
 * Prompted to create empty resultfile for Automation template if path points to a file that do not exist.
 * Progress messages (top row main window) now show more information also when software is very busy (used to get white).
 
