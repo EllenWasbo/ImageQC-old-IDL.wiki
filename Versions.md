@@ -1,9 +1,10 @@
 ## Current version
-Current version [2.01: Published 15.10.2021](https://github.com/EllenWasbo/ImageQC/wiki/Versions#version-201). Download [link](https://dl.orangedox.com/6XwHhrcLnCsPVX8teZ) for zip with executable file.
+Current version [2.04: Published 28.01.2022](https://github.com/EllenWasbo/ImageQC/wiki/Versions#version-204). Download [link](https://dl.orangedox.com/66XQJIJNVEuHm221W8) for zip with executable file.
 
 Get notified when a new version is available. Send me an e-mail ellen.wasbo(-the-curly-a-)sus.no and I'll put you on the notify-list.
 
 ## Version history
+* [2.04: Published 28.01.2022](https://github.com/EllenWasbo/ImageQC/wiki/Versions#version-204)
 * [2.01: Published 15.10.2021](https://github.com/EllenWasbo/ImageQC/wiki/Versions#version-201) - bugfixes and customizable DICOM info export
 * [2.0: Published 09.09.2021](https://github.com/EllenWasbo/ImageQC/wiki/Versions#version-20) - added MR tests, reading vendor QC reports, zoom
 * [1.89.5: Published 10.08.2021](https://github.com/EllenWasbo/ImageQC/wiki/Versions#version-1895)
@@ -30,6 +31,50 @@ Get notified when a new version is available. Send me an e-mail ellen.wasbo(-the
 * [1.002: Published 03.01.2017](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-1002)
 * [1.001: Published 12.12.2016](https://github.com/EllenWasbo/ImageQC/wiki/Versions#fixes-version-1001)(Version logging starts)
 * 1.0:   actually many subversions
+
+## Version 2.04
+
+### File search
+For some users the IDL SPAWN command to run cmd commands do not work correctly. Changed all SPAWN, 'dir… commands to FILE_SEARCH. This might also prevent some issues with special characters.
+
+### File > Read image and header from txt
+This function to accept multiple inputs (select all image-txt files, then all header-txt files). The files will automatically be saved with the same name as the original image name, but as dat. (This functionality is for DICOM files not recognized by IDL, but by ImageJ. This option is to be able to open these in IDL.)
+
+### Zoom
+Zoom reset if new files opened (unless Append i checked)
+
+### Automation templates
+* Added option to ignore station name and use the additional DICOM criteria only. Keep station name in template blank to achieve this. Useful if f.x. PACS changes the station name on export as we experience. Now we use DICOM tag 0018,1000 (Device serial number) for some equipment as a problem solver.
+* Changed summary when importing data - template name shown with number of files imported (used to be station name)
+* Restructured config file - hopefully all old config files from previous versions will be accepted. Pop me an email with your config file if not and I will fix it.
+* If running automation with 'pick files' that are already in Archive will not generate a new Archive if by accident accepting save to Archive. Question on archiving do no longer pop up if Archive is a part of the file path.
+* When importing/sorting images for automation the user can now ignore files older than a specified number of days (and save this to config). We have an issue that our PACS sometimes autosend old images repeatedly. 
+* Analysing images that match filenames already in Archive will be ignored. This is stated in the log. This is to prevent reanalysing the same images and logging this with duplicates.
+
+### Bugfixes
+* QuickTest - results in clipboard message from v2.01 now only is displayed if user select 'Yes' on option to copy to clipboard.
+Current results now reset if ROI type in ROI test changes.
+* Fixed some issues with exposure modulation type and spot size missing as selectable parameter in lists 
+
+### Settings
+Added option to view DICOM header of any file from RenameDICOM settings
+
+### RenameDICOM
+Sort into folders of same series UID - now added series description to this as some vendors use the same series UID for multiple reconstructions.
+
+### CT
+* MTF calculation from wire adjusted to be more robust on ROI size and noisy input data. (Normalization on total dataset, not pr slice and better background subtraction). Sorry if you use this test for constancy. You might consider rerun analysis of old images to get consistent results.
+* Added ring artifact test to start exploring how this could be done. Inputs appreciated
+* Added option to save rotated positions for ROIs of the CT homogeneity test. NB - headers still display 12,15,18,21 oClock referring to 12 oClock for the non-rotated positioning.
+
+### Xray
+Homogeneity test can now be performed with a specified distance (relative to image size) and with a rotation. Headers changed from upper/lower/left/right to numbered ROIs but with the same order as before (default upperleft,lowerleft,upperright,lowerright).
+
+### MR
+* Geometric distortion - now handle asymmetric images and when closing/opening new images the annotations are cleared/refreshed as they should.
+* Ghosting - now handle asymmetric images
+* For SNR, PIU and ghosting the upper part of the circular ROI can be cut by a user defined amount to avoid the structure in the ACR phantom.
+
 
 ## Version 2.01
 
