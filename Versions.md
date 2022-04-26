@@ -40,9 +40,9 @@ Get notified when a new version is available. Send me an e-mail ellen.wasbo(-the
 * Lower right icon in Settings-Automation now correctly showing document
 * Save import path in Open Auto dialog now working
 * Importing with automation
- * fixed bug when calculating days since acquired - had some issues when switching month and year
- * path separator now present when files not regarded as image.
- * Protocols containing signs (eg. ':') now handeled (converted to '_') without errors.
+    * fixed bug when calculating days since acquired - had some issues when switching month and year
+    * path separator now present when files not regarded as image.
+    * Protocols containing signs (eg. ':') now handeled (converted to '_') without errors.
 
 
 ## Version 2.04
