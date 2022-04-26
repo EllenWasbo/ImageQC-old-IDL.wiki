@@ -1,10 +1,10 @@
 ## Current version
-Current version [2.04: Published 26.04.2022](https://github.com/EllenWasbo/ImageQC/wiki/Versions#version-205). Download [link](https://dl.orangedox.com/s79n5zwGiFfe05j2W1) for zip with executable file.
+Current version [2.05: Published 26.04.2022](https://github.com/EllenWasbo/ImageQC/wiki/Versions#version-205). Download [link](https://dl.orangedox.com/s79n5zwGiFfe05j2W1) for zip with executable file.
 
 Get notified when a new version is available. Send me an e-mail ellen.wasbo(-the-curly-a-)sus.no and I'll put you on the notify-list.
 
 ## Version history
-* [2.04: Published 26.04.2022](https://github.com/EllenWasbo/ImageQC/wiki/Versions#version-205) - bugfixes
+* [2.05: Published 26.04.2022](https://github.com/EllenWasbo/ImageQC/wiki/Versions#version-205) - bugfixes
 * [2.04: Published 28.01.2022](https://github.com/EllenWasbo/ImageQC/wiki/Versions#version-204)
 * [2.01: Published 15.10.2021](https://github.com/EllenWasbo/ImageQC/wiki/Versions#version-201) - bugfixes and customizable DICOM info export
 * [2.0: Published 09.09.2021](https://github.com/EllenWasbo/ImageQC/wiki/Versions#version-20) - added MR tests, reading vendor QC reports, zoom
