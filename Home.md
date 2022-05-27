@@ -5,4 +5,6 @@ The goal is to implement the tests quite flexible with visualization options to 
 
 Use the sidebar to navigate to the different wiki-pages.
 
+NB: ImageQC is currently coded in IDL, but convertion to Python has started and hopefully the first Python version will be available in ~december 2022.
+
 ![image](https://user-images.githubusercontent.com/16964680/132755262-d58ebbb3-af59-4d2f-8da5-5e24fce85565.png)
